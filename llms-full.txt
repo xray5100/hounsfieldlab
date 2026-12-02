@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 66 open-source medical AI software tools and 75 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-11-25.
+> Hounsfield Lab is a directory of 66 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-12-02.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -622,7 +622,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-11-30
 - Links: https://github.com/InsightSoftwareConsortium/ITK
 - Page: https://hounsfieldlab.com/tools/itk.html
-- Related datasets: MAMA-MIAAI (Here We Go Again), CT-ICH
+- Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
 
 ### MITK
 - What it is: Medical Imaging Interaction Toolkit for building imaging applications
@@ -649,7 +649,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-11-30
 - Links: https://github.com/SimpleITK/SimpleITK
 - Page: https://hounsfieldlab.com/tools/simpleitk.html
-- Related datasets: MAMA-MIAAI (Here We Go Again), CT-ICH
+- Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
 
 ### Cornerstone3D
 - What it is: JavaScript libraries for web-based medical image rendering, tools and segmentation; the imaging engine behind the OHIF Viewer
@@ -2380,4 +2380,23 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Added: 2026-10-18
 - Last checked: 2026-11-11
 - Page: https://hounsfieldlab.com/datasets/vindr-cxr.html
+
+### WAW-TACE-2
+- What it is: Hepatocellular carcinoma treated with TACE, with pretreatment multiparametric liver MRI, paired expert tumor segmentations, automated organ masks, prognostic scores, and survival
+- Source: https://zenodo.org/records/24542854
+- Area: body
+- Modality: MR
+- Normals included: no
+- Format: NIfTI; NRRD
+- Size: 204 patients. 2,745 RAW NIfTI series and 1,883 CLEAN NIfTI series; 636 expert tumor masks (318 R1 .seg.nrrd and 318 R2 .nii.gz) for 318 lesions; 10,200 automated organ-mask files (50 labels). 1,420 longitudinal imaging and treatment records (729 imaging, 691 treatment). Zenodo lists 16 files totaling 76,146,439,654 bytes (76.1 GB).
+- License: CC BY-NC 4.0
+- Commercial use allowed: no
+- Access: open
+- How to access: Open the Zenodo record for the open release published 25 November 2026 (the record page labels it Version v2; DOI 10.5281/zenodo.24542854; concept DOI 10.5281/zenodo.20544499). The page is open access: anyone can download the 16 files if they follow the license, with no account. Read WAW-TACE-2_dataset_description.md in the file list before use. An earlier version of the same concept (DOI 10.5281/zenodo.20544500, published 31 August 2026) is restricted, contains no files, and quotes different series counts (2,752 RAW, 1,889 coregistered, 318 tumor-mask files). This row describes the November open release.
+- Limitations: NIfTI, not DICOM. MRI, the second-reader tumor masks, and the organ masks are NIfTI. The first-reader tumor masks are 3D Slicer .seg.nrrd. CC BY-NC 4.0, so commercial use is not allowed. The description file says the dataset is for research and education, not individual clinical decision-making. Single-disease cohort: hepatocellular carcinoma treated with TACE, with no healthy controls. Of 301 patients screened, 97 were excluded. The current record and WAW-TACE-2_dataset_description.md do not name a hospital or country. Sequences are included only when acquired: in-phase and opposed-phase T1, precontrast T1, dynamic phases CE01-CE05, a later postcontrast series labeled AFTER05MIN (that label is not the minutes from injection), hepatobiliary phase (94 patients RAW, 89 CLEAN), axial fat-suppressed and coronal T2, plus DWI and ADC in RAW only (662 DWI files from 199 patients and 190 ADC maps). The record page says operationally complete protocols cover 184 patients (90.2%). Contrast agents are Gadovist (105), MultiHance (89), and Primovist (10) in the description file; the record page gives the same counts as gadobutrol, gadobenate dimeglumine, and gadoxetate disodium. CLEAN images do not share one voxel grid, even within a patient. RAW series from one patient can differ in spacing, matrix, orientation, and origin. Phase timing is seconds from the precontrast series, not from contrast injection. Expert masks cover 318 lesions (one in 129 patients, two in 36, three in 39). The readers worked independently (R1: 8 years of abdominal radiology, including 4 years of segmentation; R2: 12 years), but R2 was given lesion localization and numbering. Median Dice between the released masks is 0.933 (IQR 0.897 to 0.949). The record page also states median Dice 0.931 before targeted review and 0.933 after quality control, with median post-review 95th-percentile Hausdorff distance 1.82 mm (the description file's IQR is 1.49 to 2.16 mm). Use the masks with coregistered MRI. Do not copy a mask onto RAW DWI or ADC by array index. Automated organ masks were made with TotalSegmentator MRI (total_mr) from one coregistered contrast series (CE02 in 195 patients, CE01 in 9), were not manually corrected, and 4,210 of the 10,200 files are empty. An empty file does not show whether that structure was in the field of view. Follow-up times are days_from_first_tace. The follow-up tables have no exact calendar dates and no direct identifiers. There were 99 deaths and 105 censored observations. Median overall survival from first TACE was 46.2 months (95% CI 35.0 to 57.0), and median follow-up was 41.5 months. For 11 censored records, the variable definitions say the censoring time was extended to the latest recorded imaging or treatment event. A common registry cutoff is not in the tables.
+- Citation: Yes. Cite Wojtczak, Z., Pierzkała, K., Tsevegmed, B., Łuczak, J., Gibiński, K., Krzysztof, L., Krzysztof, K., Jan, S., Wróblewsk, T., Katarzyna, M., Nyckowski, P., and Bartnik, K. (2026). WAW-TACE-2: A Multiparametric MRI Dataset of Hepatocellular Carcinoma with Tumor Segmentations and Outcomes after Chemoembolization [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24542854 . That wording is the citation Zenodo generates for this version. Several creator names are stored given-name first, and the surname Wróblewsk is truncated on the record, so the initials are not a clean family-name list. CC BY-NC 4.0 requires attribution and does not allow commercial use. The record text also says to cite the associated dataset publication. This version does not link one.
+- Status: VERIFIED
+- Added: 2026-12-02
+- Last checked: 2026-12-02
+- Page: https://hounsfieldlab.com/datasets/waw-tace-2.html
 

@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 66 open-source medical AI software tools and 75 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-11-25.
+> Hounsfield Lab is a directory of 66 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-12-02.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -188,3 +188,4 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - [Vestibular-Schwannoma-MC-RC](https://hounsfieldlab.com/datasets/vestibular-schwannoma-mc-rc.html): Sporadic vestibular schwannoma, longitudinal MRI from multiple UK sites. MR; DICOM; license CC BY 4.0; access open; normals no; VERIFIED. Source: https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-mc-rc/
 - [Vestibular-Schwannoma-SEG](https://hounsfieldlab.com/datasets/vestibular-schwannoma-seg.html): Vestibular schwannoma treated with Gamma Knife, with contours. MR; DICOM; license CC BY 4.0; access open; normals no; VERIFIED. Source: https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/
 - [VinDr-CXR](https://hounsfieldlab.com/datasets/vindr-cxr.html): Adult chest radiographs with radiologist bounding boxes and image-level diagnoses, including no-finding exams. DX, CR; DICOM; license PhysioNet Credentialed Health Data License 1.5.0; access credentialed; normals yes; VERIFIED. Source: https://physionet.org/content/vindr-cxr/
+- [WAW-TACE-2](https://hounsfieldlab.com/datasets/waw-tace-2.html): Hepatocellular carcinoma treated with TACE, with pretreatment multiparametric liver MRI, paired expert tumor segmentations, automated organ masks, prognostic scores, and survival. MR; NIfTI, NRRD; license CC BY-NC 4.0; access open; normals no; VERIFIED. Source: https://zenodo.org/records/24542854
