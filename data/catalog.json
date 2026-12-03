@@ -326,6 +326,25 @@
    ]
   },
   {
+   "name": "FennecSeg",
+   "slug": "fennecseg",
+   "group": "Segmentation & frameworks",
+   "category": "Segmentation",
+   "modality_specialty": "Radiology: CT (abdomen, thorax, spine, ribs)",
+   "what_it_does": "Compact 3D CT segmentation models, one small residual-encoder U-Net (18M parameters, 72 MB) per group of structures: abdomen14 (14 abdominal organs and vessels), thorax7 (five lung lobes, trachea, heart), spine26 (C1 to L6 and sacrum) and ribs26 (24 ribs, sternum, costal cartilages). Runs entirely on the GPU without TotalSegmentator or nnU-Net installed; reads NIfTI, DICOM series, NRRD or MHA at any spacing and orientation, writes labels on the input grid, can emit TotalSegmentator label ids, and loads versioned models by name from Hugging Face. The authors report Dice within 0.005 of TotalSegmentator v3.1 on the 109-scan TotalSegmentator test split at about 1.1 to 1.2 s per scan on an RTX 4070",
+   "license": "Apache-2.0",
+   "license_note": "Repo LICENSE is Apache-2.0, and the README states the released model weights are Apache-2.0 too; the Hugging Face model repo (amine0110/fennecseg) is tagged apache-2.0 and is not gated. The models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default (--min-mm3 0 keeps them). Paper: arXiv 2611.38223 (Nov 27, 2026).",
+   "commercial": "Permissive",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-03",
+   "maintainer": "PYCAD (Mohammed El Amine Mokhtari, Nour Islam Mokhtari)",
+   "urls": [
+    "https://github.com/pycadd/FennecSeg",
+    "https://huggingface.co/amine0110/fennecseg",
+    "https://arxiv.org/abs/2611.38223"
+   ]
+  },
+  {
    "name": "NV-Segment-CT",
    "slug": "nv-segment-ct",
    "group": "Segmentation & frameworks",

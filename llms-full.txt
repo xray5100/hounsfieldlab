@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 66 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-12-02.
+> Hounsfield Lab is a directory of 67 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-12-02.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -295,7 +295,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-11-30
 - Links: https://github.com/neuropoly/totalspineseg, https://link.springer.com/article/10.1007/s00330-026-13008-2
 - Page: https://hounsfieldlab.com/tools/totalspineseg.html
-- Related datasets: Spine-Mets-CT-SEG, TotalSegmentator CT dataset, MRNet, NYU fastMRI, RSNA 2022 Cervical Spine Fracture Detection, RSNA 2024 Lumbar Spine Degenerative Classification
+- Related datasets: Spine-Mets-CT-SEG, MRNet, NYU fastMRI, RSNA 2022 Cervical Spine Fracture Detection, RSNA 2024 Lumbar Spine Degenerative Classification, RSNA Knee Abnormality Detection (2026)
 
 ### CXAS
 - What it is: Chest X-ray anatomy segmentation (Mask2Former models: 187 frontal and 177 lateral classes) plus 132 named landmarks and landmark-based measurements such as cardiothoracic ratio, costophrenic angle, Cobb angle and the Haller index, in mm for DICOM input; cxas_idc writes one multi-segment DICOM SEG and a TID 1500 SR per radiograph; trained on PAXRay++ CT-projected radiographs
@@ -340,6 +340,21 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-11-30
 - Links: https://github.com/yamagishi0824/FlashSegmentator, https://arxiv.org/abs/2611.32208
 - Page: https://hounsfieldlab.com/tools/flashsegmentator.html
+
+### FennecSeg
+- What it is: Compact 3D CT segmentation models, one small residual-encoder U-Net (18M parameters, 72 MB) per group of structures: abdomen14 (14 abdominal organs and vessels), thorax7 (five lung lobes, trachea, heart), spine26 (C1 to L6 and sacrum) and ribs26 (24 ribs, sternum, costal cartilages). Runs entirely on the GPU without TotalSegmentator or nnU-Net installed; reads NIfTI, DICOM series, NRRD or MHA at any spacing and orientation, writes labels on the input grid, can emit TotalSegmentator label ids, and loads versioned models by name from Hugging Face. The authors report Dice within 0.005 of TotalSegmentator v3.1 on the 109-scan TotalSegmentator test split at about 1.1 to 1.2 s per scan on an RTX 4070
+- Type: Segmentation
+- Modality/specialty: Radiology: CT (abdomen, thorax, spine, ribs)
+- Maintainer: PYCAD (Mohammed El Amine Mokhtari, Nour Islam Mokhtari)
+- License: Apache-2.0
+- Commercial use: Permissive
+- License note: Repo LICENSE is Apache-2.0, and the README states the released model weights are Apache-2.0 too; the Hugging Face model repo (amine0110/fennecseg) is tagged apache-2.0 and is not gated. The models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default (--min-mm3 0 keeps them). Paper: arXiv 2611.38223 (Nov 27, 2026).
+- Access: free public source repository
+- Last repository update: 2026-12-03 (Maintained)
+- Last checked: 2026-11-30
+- Links: https://github.com/pycadd/FennecSeg, https://huggingface.co/amine0110/fennecseg, https://arxiv.org/abs/2611.38223
+- Page: https://hounsfieldlab.com/tools/fennecseg.html
+- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 
 ### NV-Segment-CT
 - What it is: CT segmentation built from MONAI VISTA3D: 117 structures automatically, or 132 promptable by point or class. Research use only, not for clinical care. Needs a CUDA GPU; weights are about 872 MB
@@ -408,7 +423,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-11-30
 - Links: https://github.com/TorchIO-project/torchio
 - Page: https://hounsfieldlab.com/tools/torchio.html
-- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, AMOS (abdominal multi-organ segmentation), CFB-GBM, CT-ORG, ISLES'24, IXI
+- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, MAMA-MIAAI (Here We Go Again), OpenNeuro
 
 ### PyRadiomics
 - What it is: Extracts radiomics features from 2D/3D images
@@ -679,7 +694,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-11-30
 - Links: https://github.com/pydicom/pydicom
 - Page: https://hounsfieldlab.com/tools/pydicom.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), C4KC-KiTS, CBIS-DDSM, CMMD, Colorectal-Liver-Metastases
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
 
 ### DCMTK
 - What it is: Comprehensive set of DICOM libraries and tools (C++)
