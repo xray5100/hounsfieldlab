@@ -292,7 +292,7 @@ AREA_TOOLS = {"neuro":["hd-bet","fastsurfer","freesurfer","brainchop","neuro-vl"
  "nuclear medicine":["totalsegmentator","nv-segment-ct","nnu-net","3d-slicer"],
  "ultrasound":["monai","monai-label","3d-slicer"],
  "cardiac":["monai","nnu-net","3d-slicer"]}
-FORMAT_TOOLS = {"DICOM":["pydicom","highdicom","ohif-viewer","orthanc"],"NIfTI":["torchio","simpleitk","itk"]}
+FORMAT_TOOLS = {"DICOM":["pydicom","highdicom","pynetdicom","ohif-viewer","orthanc"],"NIfTI":["torchio","simpleitk","itk"]}
 TOOL_MODS = {"hd-bet":{"MR"},"fastsurfer":{"MR"},"freesurfer":{"MR"},"brainchop":{"MR"},"dcm2niix":{"MR","CT"},
  "torchxrayvision":{"DX","CR"},"chexagent":{"DX","CR"},"medrax":{"DX","CR"},"pillar-0":{"CT","MR"},"merlin":{"CT"},"totalsegmentator":{"CT","MR"},"totalspineseg":{"CT","MR"},"nv-segment-ct":{"CT"},"holoct":{"CT"},"cxas":{"DX","CR"},"neuro-vl":{"CT","MR"},"lingsante-3-1-air-vl":{"DX","CR"},"impact-seg":{"CT","MR"},"fennecseg":{"CT"}}
 TOOL_SLUGS = set()

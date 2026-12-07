@@ -416,6 +416,25 @@
    ]
   },
   {
+   "name": "nnInteractive",
+   "slug": "nninteractive",
+   "group": "Segmentation & frameworks",
+   "category": "Segmentation",
+   "modality_specialty": "3D imaging (CT, MRI, PET and other volumetric modalities)",
+   "what_it_does": "3D promptable (interactive) segmentation from the nnU-Net team at DKFZ: points, scribbles, bounding boxes and lasso prompts drawn on 2D slices produce full 3D masks of any structure. Trained on more than 120 diverse 3D datasets; won first place in the CVPR 2025 Challenge on Interactive 3D Segmentation. Ships as a Python backend with an official napari plugin and MITK integration, plus community 3D Slicer, ITK-SNAP and OHIF integrations, and an HTTP inference server (Docker image) so a GPU-less workstation can drive a remote GPU",
+   "license": "Apache-2.0 (code); CC BY-NC-SA 4.0 (weights)",
+   "license_note": "Repo LICENSE is Apache-2.0, but the README states the official model checkpoint (Hugging Face MIC-DKFZ/nnInteractive, about 400 MB) is CC BY-NC-SA 4.0, so the released weights are for non-commercial use. Local inference needs PyTorch and an NVIDIA GPU (10 GB VRAM recommended); the separate nninteractive-client package runs without a GPU against a remote server. Paper: Isensee, Rokuss, Kr\u00e4mer et al., arXiv 2503.08373 (2025).",
+   "commercial": "Non-commercial",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-02",
+   "maintainer": "DKFZ Division of Medical Image Computing (MIC-DKFZ)",
+   "urls": [
+    "https://github.com/MIC-DKFZ/nnInteractive",
+    "https://huggingface.co/MIC-DKFZ/nnInteractive",
+    "https://arxiv.org/abs/2503.08373"
+   ]
+  },
+  {
    "name": "HD-BET",
    "slug": "hd-bet",
    "group": "Neuroimaging",
@@ -670,6 +689,23 @@
    "maintainer": "pydicom",
    "urls": [
     "https://github.com/pydicom/pydicom"
+   ]
+  },
+  {
+   "name": "pynetdicom",
+   "slug": "pynetdicom",
+   "group": "DICOM/PACS & deployment",
+   "category": "DICOM infrastructure",
+   "modality_specialty": "DICOM networking (all modalities)",
+   "what_it_does": "Pure-Python implementation of the DICOM networking protocol, built on pydicom: write DICOM Service Class Users and Providers (C-ECHO, C-STORE, C-FIND, C-MOVE, C-GET and DIMSE-N services) to send, query and receive studies from a PACS, modality or AI node. Includes ready-made command-line apps such as echoscu, storescu, storescp, findscu, movescu and getscu",
+   "license": "MIT",
+   "license_note": "",
+   "commercial": "Permissive",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-03",
+   "maintainer": "pydicom",
+   "urls": [
+    "https://github.com/pydicom/pynetdicom"
    ]
   },
   {

@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 67 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-02.
+> Hounsfield Lab is a directory of 69 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-02.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -411,6 +411,20 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Links: https://github.com/bowang-lab/MedSAM2
 - Page: https://hounsfieldlab.com/tools/medsam2.html
 
+### nnInteractive
+- What it is: 3D promptable (interactive) segmentation from the nnU-Net team at DKFZ: points, scribbles, bounding boxes and lasso prompts drawn on 2D slices produce full 3D masks of any structure. Trained on more than 120 diverse 3D datasets; won first place in the CVPR 2025 Challenge on Interactive 3D Segmentation. Ships as a Python backend with an official napari plugin and MITK integration, plus community 3D Slicer, ITK-SNAP and OHIF integrations, and an HTTP inference server (Docker image) so a GPU-less workstation can drive a remote GPU
+- Type: Segmentation
+- Modality/specialty: 3D imaging (CT, MRI, PET and other volumetric modalities)
+- Maintainer: DKFZ Division of Medical Image Computing (MIC-DKFZ)
+- License: Apache-2.0 (code); CC BY-NC-SA 4.0 (weights)
+- Commercial use: Non-commercial
+- License note: Repo LICENSE is Apache-2.0, but the README states the official model checkpoint (Hugging Face MIC-DKFZ/nnInteractive, about 400 MB) is CC BY-NC-SA 4.0, so the released weights are for non-commercial use. Local inference needs PyTorch and an NVIDIA GPU (10 GB VRAM recommended); the separate nninteractive-client package runs without a GPU against a remote server. Paper: Isensee, Rokuss, Krämer et al., arXiv 2503.08373 (2025).
+- Access: free public source repository
+- Last repository update: 2026-12-02 (Maintained)
+- Last checked: 2026-12-07
+- Links: https://github.com/MIC-DKFZ/nnInteractive, https://huggingface.co/MIC-DKFZ/nnInteractive, https://arxiv.org/abs/2503.08373
+- Page: https://hounsfieldlab.com/tools/nninteractive.html
+
 ### TorchIO
 - What it is: Medical image loading, preprocessing and augmentation for PyTorch
 - Type: Data / preprocessing
@@ -696,6 +710,20 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Page: https://hounsfieldlab.com/tools/pydicom.html
 - Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
 
+### pynetdicom
+- What it is: Pure-Python implementation of the DICOM networking protocol, built on pydicom: write DICOM Service Class Users and Providers (C-ECHO, C-STORE, C-FIND, C-MOVE, C-GET and DIMSE-N services) to send, query and receive studies from a PACS, modality or AI node. Includes ready-made command-line apps such as echoscu, storescu, storescp, findscu, movescu and getscu
+- Type: DICOM infrastructure
+- Modality/specialty: DICOM networking (all modalities)
+- Maintainer: pydicom
+- License: MIT
+- Commercial use: Permissive
+- Access: free public source repository
+- Last repository update: 2026-12-03 (Maintained)
+- Last checked: 2026-12-07
+- Links: https://github.com/pydicom/pynetdicom
+- Page: https://hounsfieldlab.com/tools/pynetdicom.html
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
+
 ### DCMTK
 - What it is: Comprehensive set of DICOM libraries and tools (C++)
 - Type: DICOM infrastructure
@@ -722,7 +750,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/orthanc-server/orthanc-builder
 - Page: https://hounsfieldlab.com/tools/orthanc.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
+- Related datasets: Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500, RSNA Intracranial Hemorrhage Detection
 
 ### mercure
 - What it is: DICOM orchestrator that routes studies to AI processing pipelines
