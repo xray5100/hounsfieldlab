@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 67 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-11-30; dataset list last updated 2026-12-02.
+> Hounsfield Lab is a directory of 67 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-02.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -33,7 +33,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is Educational Community License 2.0 (Apache 2.0 with a narrowed patent grant). Hugging Face weights (Pillar0-ChestCT, -AbdomenCT, -HeadCT, -BreastMRI) are tagged ecl-2.0.
 - Access: free public source repository
 - Last repository update: 2026-10-12 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/YalaLab/pillar-finetune, https://huggingface.co/collections/YalaLab/pillar-0
 - Page: https://hounsfieldlab.com/tools/pillar-0.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
@@ -48,7 +48,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is Educational Community License 2.0.
 - Access: free public source repository
 - Last repository update: 2026-01-13 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/YalaLab/pillar-pretrain
 - Page: https://hounsfieldlab.com/tools/pillar-0-pretraining.html
 
@@ -62,7 +62,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is Educational Community License 2.0.
 - Access: free public source repository
 - Last repository update: 2026-05-20 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/YalaLab/rate
 - Page: https://hounsfieldlab.com/tools/rate.html
 
@@ -75,7 +75,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-09-24 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/StanfordMIMI/Merlin
 - Page: https://hounsfieldlab.com/tools/merlin.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
@@ -89,8 +89,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Verify
 - License note: Code is Apache-2.0. Weights on Hugging Face are under the Health AI Developer Foundations terms: https://developers.google.com/health-ai-developer-foundations/terms
 - Access: free public source repository
-- Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-03 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/Google-Health/medgemma
 - Page: https://hounsfieldlab.com/tools/medgemma.html
 
@@ -104,7 +104,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is Creative Commons Attribution-NonCommercial-NoDerivatives 4.0.
 - Access: free public source repository
 - Last repository update: 2025-01-07 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/Stanford-AIMI/CheXagent
 - Page: https://hounsfieldlab.com/tools/chexagent.html
 - Related datasets: LIDC-IDRI, MIDRC-RICORD (1A, 1B, 1C), NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge, SIIM-ACR Pneumothorax Segmentation
@@ -118,7 +118,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-11-05 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/bowang-lab/MedRAX
 - Page: https://hounsfieldlab.com/tools/medrax.html
 - Related datasets: LIDC-IDRI, MIDRC-RICORD (1A, 1B, 1C), NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge, SIIM-ACR Pneumothorax Segmentation
@@ -133,7 +133,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is the Microsoft Research License Terms, covering code, models and data. Read the terms before any use beyond research.
 - Access: free public source repository
 - Last repository update: 2025-06-04 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/microsoft/LLaVA-Med
 - Page: https://hounsfieldlab.com/tools/llava-med.html
 
@@ -147,7 +147,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Code is MIT, except files in src/rate/ vendored from YalaLab/rate, which are ECL-2.0. Hugging Face weights (lmb-freiburg/radfinder-2610-full, -refct, -public, -ctrate) are CC BY-NC-SA 4.0 and also subject to the training datasets' licenses (e.g. CT-RATE is CC BY-NC-SA 4.0). Published at MICCAI 2026.
 - Access: free public source repository
 - Last repository update: 2026-10-22 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/lmb-freiburg/radfinder, https://huggingface.co/collections/lmb-freiburg/radfinder
 - Page: https://hounsfieldlab.com/tools/radfinder.html
 
@@ -161,7 +161,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE and the Hugging Face model card (massaki75/medvtok, public, not gated, checkpoint downloaded with hf download) state MIT. Training uses features from several expert encoders and public datasets that carry their own terms. Paper: arXiv 2610.35842 (Oct 26, 2026).
 - Access: free public source repository
 - Last repository update: 2026-10-27 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/Masaaki-75/medvtok, https://huggingface.co/massaki75/medvtok
 - Page: https://hounsfieldlab.com/tools/medvtok.html
 
@@ -175,7 +175,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Code is Apache-2.0. Hugging Face adapters (ramu9703/radkev-27b, radkev-9b) are CC BY-NC-SA 4.0 for non-commercial research; gated access requires accepting those terms. Not a medical device.
 - Access: free public source repository
 - Last repository update: 2026-10-07 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/udiram/RadKev, https://huggingface.co/ramu9703/radkev-27b
 - Page: https://hounsfieldlab.com/tools/radkev.html
 
@@ -189,7 +189,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE and both Hugging Face model cards (Alibaba-DAMO-Academy/HoloCT-4B and HoloCT-8B, public, not gated) state MIT for code and weights. THIRD_PARTY_NOTICES lists components from Med3DVLM (MIT), MONAI VISTA (Apache-2.0) and Transformers/Qwen3-VL (Apache-2.0). Training data (HoloDATA) draws on 73 public datasets with their own terms plus clinical cohorts. Needs an NVIDIA GPU with bfloat16. Paper: arXiv 2611.06471 (Nov 4, 2026).
 - Access: free public source repository
 - Last repository update: 2026-11-07 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/alibaba-damo-academy/HoloCT, https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-4B, https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-8B
 - Page: https://hounsfieldlab.com/tools/holoct.html
 
@@ -203,7 +203,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE and the Hugging Face model card (mlinslab/neuro-vl-8b-thinking, about 34 GB) are CC BY-NC-SA 4.0, non-commercial research only. The weights are gated: you must log in and accept the conditions, and requests are approved manually. The NeuroBench evaluation code (MLNeurosurg/neurobench) is Apache-2.0 and the NeuroBench dataset is CC BY-NC-SA 4.0. Paper: arXiv 2611.15094 (Nov 11, 2026).
 - Access: free public source repository
 - Last repository update: 2026-11-13 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/MLNeurosurg/neuro-vl, https://huggingface.co/mlinslab/neuro-vl-8b-thinking, https://arxiv.org/abs/2611.15094
 - Page: https://hounsfieldlab.com/tools/neuro-vl.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24, IXI
@@ -218,7 +218,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: The Hugging Face model card (inclusionAI/LingSante-3.1-air-VL) lists MIT for the repository. The card states it is a research model and not a medical device; outputs may be incomplete or inaccurate and must not substitute for professional medical advice, diagnosis, or treatment.
 - Access: free public source repository
 - Last repository update: 2026-11-22 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://huggingface.co/inclusionAI/LingSante-3.1-air-VL
 - Page: https://hounsfieldlab.com/tools/lingsante-3-1-air-vl.html
 - Related datasets: NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge, SIIM-ACR Pneumothorax Segmentation, MIMIC-CXR, VinDr-CXR
@@ -233,8 +233,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/Project-MONAI/MONAI
 - Page: https://hounsfieldlab.com/tools/monai.html
 - Related datasets: B-mode-and-CEUS-Liver, Prostate-MRI-US-Biopsy, ReMIND (preoperative MRI and intraoperative ultrasound), Sunnybrook Cardiac Data, COCA, EchoNet-Dynamic
@@ -249,7 +249,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Security: Versions up to 0.8.5 have a critical path-traversal flaw (CVE-2026-133968 (https://osv.dev/vulnerability/CVE-2026-133968), CVSS 9.8) in the datastore and session upload endpoints that allows remote file writes and code execution; authentication is off by default, and it has been exploited in the wild. Upgrade to 0.8.6 (https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6) or later (released Nov 21, 2026; requires Python 3.11+), don't expose the server to untrusted networks, enable authentication, and run it as an unprivileged user.
 - Access: free public source repository
 - Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/Project-MONAI/MONAILabel
 - Page: https://hounsfieldlab.com/tools/monai-label.html
 - Related datasets: B-mode-and-CEUS-Liver, Prostate-MRI-US-Biopsy, EchoNet-Dynamic, Open POCUS, Thyroid Ultrasound Cine-clip
@@ -262,8 +262,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/MIC-DKFZ/nnUNet
 - Page: https://hounsfieldlab.com/tools/nnu-net.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), Breast-Cancer-Screening-DBT (BCS-DBT), C4KC-KiTS, CBIS-DDSM, CMMD, Colorectal-Liver-Metastases
@@ -276,8 +276,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-02 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/wasserth/TotalSegmentator
 - Page: https://hounsfieldlab.com/tools/totalsegmentator.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
@@ -292,7 +292,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is GNU LGPL v3. Trained nnU-Net weights (r20260730) are GitHub release assets in the same repository and are downloaded on first run; no separate weight license is stated. Trained on 1,404 MRIs; the paper reports 96.22% vertebral identification on localizer MRI and 92.87% on CT. Paper: European Radiology, doi:10.1007/s00330-026-13008-2.
 - Access: free public source repository
 - Last repository update: 2026-11-27 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/neuropoly/totalspineseg, https://link.springer.com/article/10.1007/s00330-026-13008-2
 - Page: https://hounsfieldlab.com/tools/totalspineseg.html
 - Related datasets: Spine-Mets-CT-SEG, MRNet, NYU fastMRI, RSNA 2022 Cervical Spine Fracture Detection, RSNA 2024 Lumbar Spine Degenerative Classification, RSNA Knee Abnormality Detection (2026)
@@ -307,7 +307,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE.txt is MIT, and the README states MIT for code and model weights. Weights are public, not gated, on Hugging Face (cmseibold/cxas-models and cmseibold/cxr-landmarks, both tagged MIT) and are tag-pinned and SHA-256 checked on download. v0.1.0 (Nov 13, 2026) added the new models, landmarks and DICOM SEG/SR output; v0.1.3 (Nov 14) fixed landmark measurements under NumPy 2. As of Nov 19, PyPI lists 0.1.2 as the latest version; the 0.1.3 Docker images pin NumPy 1.26. The README states it is a research tool, not a medical device. Papers: BMVC 2022 (PAXRay) and arXiv 2306.03934.
 - Access: free public source repository
 - Last repository update: 2026-11-14 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/ConstantinSeibold/ChestXRayAnatomySegmentation, https://huggingface.co/cmseibold/cxas-models
 - Page: https://hounsfieldlab.com/tools/cxas.html
 - Related datasets: LIDC-IDRI, MIDRC-RICORD (1A, 1B, 1C), NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge, SIIM-ACR Pneumothorax Segmentation
@@ -322,7 +322,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE is Apache-2.0, and the Hugging Face model repo (HCedric/IMPACTSeg) is tagged Apache-2.0 with LICENSE and NOTICE files; weights are public, not gated. The released training dataset (Hugging Face datasets/HCedric/IMPACTSeg) combines public datasets that keep their own licenses, several of them non-commercial, so check those terms before commercial use of models trained on it. The README states research use only, not a clinically validated device. Paper: arXiv 2611.32903 (Nov 24, 2026).
 - Access: free public source repository
 - Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/HEMONCedric/IMPACTSeg, https://huggingface.co/HCedric/IMPACTSeg, https://arxiv.org/abs/2611.32903
 - Page: https://hounsfieldlab.com/tools/impact-seg.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
@@ -336,8 +336,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: Repo LICENSE is Apache-2.0 (a fork of bowang-lab/FastSegmentator, also Apache-2.0; NOTICE attributes the upstream code). It ships no weights of its own: it runs TotalSegmentator's pretrained weights, which the README says are subject to TotalSegmentator's license terms. The README labels it research code, work in progress, covering only the total and total_mr tasks. Optional --body_crop is faster but changes the output slightly, so it is off by default. Paper: arXiv 2611.32208 (Nov 24, 2026).
 - Access: free public source repository
-- Last repository update: 2026-11-20 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-02 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/yamagishi0824/FlashSegmentator, https://arxiv.org/abs/2611.32208
 - Page: https://hounsfieldlab.com/tools/flashsegmentator.html
 
@@ -350,8 +350,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: Repo LICENSE is Apache-2.0, and the README states the released model weights are Apache-2.0 too; the Hugging Face model repo (amine0110/fennecseg) is tagged apache-2.0 and is not gated. The models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default (--min-mm3 0 keeps them). Paper: arXiv 2611.38223 (Nov 27, 2026).
 - Access: free public source repository
-- Last repository update: 2026-12-03 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/pycadd/FennecSeg, https://huggingface.co/amine0110/fennecseg, https://arxiv.org/abs/2611.38223
 - Page: https://hounsfieldlab.com/tools/fennecseg.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
@@ -365,8 +365,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Verify
 - License note: Hugging Face LICENSE applies Apache-2.0 to every file except the weights. Weights (model.pt is 872 MB) are under the NVIDIA Open Model License, which says the models are commercially usable; it is a custom license, not an OSI license (https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/, last modified October 24, 2025). The model card limits use to research and says it is not for clinical use. Inference expects a CUDA GPU (Ampere or Hopper). NV-Segment-CTMR is a different, non-commercial model and is not this listing.
 - Access: free public source repository
-- Last repository update: 2026-10-05 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-04 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://huggingface.co/nvidia/NV-Segment-CT, https://github.com/NVIDIA-Medtech/NV-Segment-CTMR
 - Page: https://hounsfieldlab.com/tools/nv-segment-ct.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
@@ -381,7 +381,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE permits noncommercial scientific research only; commercial use, including products and paid consulting, needs separate written permission. Third-party parts stay Apache-2.0. The Slicer extension code (WHHHHHY822/SlicerSlimFormerPlusPlus) is Apache-2.0 but its model weights follow the noncommercial license. Requires Linux, an NVIDIA GPU and CUDA 12.6 to build. Paper: arXiv 2610.25488.
 - Access: free public source repository
 - Last repository update: 2026-11-21 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/WHHHHHY822/SlimFormerPlusPlus, https://github.com/WHHHHHY822/SlicerSlimFormerPlusPlus, https://huggingface.co/Yang0822/SlimFormerPlusPlus-AMOS2022-CT
 - Page: https://hounsfieldlab.com/tools/slimformer-plus-plus.html
 
@@ -394,7 +394,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2025-05-07 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/bowang-lab/MedSAM
 - Page: https://hounsfieldlab.com/tools/medsam.html
 
@@ -407,7 +407,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2025-07-11 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/bowang-lab/MedSAM2
 - Page: https://hounsfieldlab.com/tools/medsam2.html
 
@@ -420,7 +420,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-11-13 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/TorchIO-project/torchio
 - Page: https://hounsfieldlab.com/tools/torchio.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, MAMA-MIAAI (Here We Go Again), OpenNeuro
@@ -434,7 +434,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2025-10-27 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/AIM-Harvard/pyradiomics
 - Page: https://hounsfieldlab.com/tools/pyradiomics.html
 
@@ -447,7 +447,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-10-09 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/Noah-hjl/ContiLNN
 - Page: https://hounsfieldlab.com/tools/contilnn.html
 
@@ -461,7 +461,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: LICENSE says the main library is Apache-2.0 and that licenses vary by subpackage; check each baseline model's license before use.
 - Access: free public source repository
 - Last repository update: 2026-10-18 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/mlmed/torchxrayvision
 - Page: https://hounsfieldlab.com/tools/torchxrayvision.html
 - Related datasets: LIDC-IDRI, MIDRC-RICORD (1A, 1B, 1C), NCI Imaging Data Commons, NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge
@@ -478,7 +478,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Code is Apache-2.0. Pretrained weights (release_v1.5.0.zip, used by HD-BET v2) are hosted on Zenodo record 14445620 (doi:10.5281/zenodo.14445620) under CC BY 4.0 and download automatically on first run; cite the HD-BET paper if you use them. The weight license was documented in the repository on Nov 11, 2026.
 - Access: free public source repository
 - Last repository update: 2026-11-11 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/MIC-DKFZ/HD-BET, https://zenodo.org/records/14445620
 - Page: https://hounsfieldlab.com/tools/hd-bet.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, Medical Segmentation Decathlon, NCI Imaging Data Commons
@@ -491,8 +491,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: MIT
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-28 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-04 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/neuroneural/brainchop
 - Page: https://hounsfieldlab.com/tools/brainchop.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, Medical Segmentation Decathlon, NCI Imaging Data Commons
@@ -506,8 +506,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Verify
 - License note: Repo LICENSE.txt is the FreeSurfer Software License Agreement v1.0 (MGH), a custom license.
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/freesurfer/freesurfer
 - Page: https://hounsfieldlab.com/tools/freesurfer.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, Medical Segmentation Decathlon, NCI Imaging Data Commons
@@ -520,8 +520,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/nipreps/fmriprep
 - Page: https://hounsfieldlab.com/tools/fmriprep.html
 
@@ -534,8 +534,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: Repo LICENSE is BSD 3-clause unless individual files say otherwise.
 - Access: free public source repository
-- Last repository update: 2026-11-24 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/dipy/dipy
 - Page: https://hounsfieldlab.com/tools/dipy.html
 
@@ -547,8 +547,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: BSD-3-Clause
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/nilearn/nilearn
 - Page: https://hounsfieldlab.com/tools/nilearn.html
 
@@ -560,8 +560,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-29 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/ANTsX/ANTsPy
 - Page: https://hounsfieldlab.com/tools/antspy.html
 
@@ -574,8 +574,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Non-commercial
 - License note: The repo LICENSE points to the UPenn CBICA non-commercial software agreement (https://www.med.upenn.edu/cbica/software-agreement-non-commercial.html). Weights on Hugging Face (cbica/Brain2Vec) are gated with manual approval and tagged CC BY-NC-ND 4.0. Inputs must be skull-stripped and linearly registered to the provided template; the repo added a preprocessing pipeline for this on Oct 27, 2026 (NiChart_DLMUSE skull-stripping, then FSL flirt). Paper: arXiv 2610.28411 (Oct 20, 2026).
 - Access: free public source repository
-- Last repository update: 2026-11-27 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-06 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/CBICA/Brain2Vec, https://huggingface.co/cbica/Brain2Vec
 - Page: https://hounsfieldlab.com/tools/brain2vec.html
 
@@ -588,8 +588,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Verify
 - License note: Repo LICENSE is Apache-2.0. The surface pipeline calls FreeSurfer binaries and needs a FreeSurfer license file (free, separate terms). The README says results are for research and not for clinical decision support.
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-06 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/Deep-MI/FastSurfer
 - Page: https://hounsfieldlab.com/tools/fastsurfer.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, Medical Segmentation Decathlon, NCI Imaging Data Commons
@@ -605,8 +605,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: Repo License.txt describes a BSD-style license with Slicer-specific extensions.
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/Slicer/Slicer
 - Page: https://hounsfieldlab.com/tools/3d-slicer.html
 - Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI, FDG-PET-CT-Lesions (autoPET)
@@ -619,8 +619,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: MIT
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-04 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/OHIF/Viewers
 - Page: https://hounsfieldlab.com/tools/ohif-viewer.html
 - Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
@@ -633,8 +633,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/InsightSoftwareConsortium/ITK
 - Page: https://hounsfieldlab.com/tools/itk.html
 - Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
@@ -647,8 +647,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: BSD-3-Clause
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/MITK/MITK
 - Page: https://hounsfieldlab.com/tools/mitk.html
 
@@ -660,8 +660,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/SimpleITK/SimpleITK
 - Page: https://hounsfieldlab.com/tools/simpleitk.html
 - Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
@@ -674,8 +674,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: MIT
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/cornerstonejs/cornerstone3D
 - Page: https://hounsfieldlab.com/tools/cornerstone3d.html
 
@@ -690,8 +690,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: Repo LICENSE is MIT except for portions listed in the file.
 - Access: free public source repository
-- Last repository update: 2026-11-24 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-06 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/pydicom/pydicom
 - Page: https://hounsfieldlab.com/tools/pydicom.html
 - Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
@@ -705,8 +705,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: COPYRIGHT file is a BSD-style license from OFFIS e.V.; some bundled parts carry other notices.
 - Access: free public source repository
-- Last repository update: 2026-11-29 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/DCMTK/dcmtk
 - Page: https://hounsfieldlab.com/tools/dcmtk.html
 
@@ -718,8 +718,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: AGPL-3.0
 - Commercial use: Copyleft
 - Access: free public source repository
-- Last repository update: 2026-11-26 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-03 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/orthanc-server/orthanc-builder
 - Page: https://hounsfieldlab.com/tools/orthanc.html
 - Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
@@ -732,8 +732,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: MIT
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/mercure-imaging/mercure
 - Page: https://hounsfieldlab.com/tools/mercure.html
 
@@ -745,8 +745,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: AGPL-3.0
 - Commercial use: Copyleft
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/kaapana/kaapana
 - Page: https://hounsfieldlab.com/tools/kaapana.html
 
@@ -759,8 +759,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - License note: license.txt is a BSD-style license (Chris Rorden). Bundled parts such as the NIfTI headers, miniz, OpenJPEG, CharLS, zlib and Jasper carry their own licenses. The file states the software is for research purposes only and is not a clinical tool.
 - Access: free public source repository
-- Last repository update: 2026-11-20 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-03 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/rordenlab/dcm2niix
 - Page: https://hounsfieldlab.com/tools/dcm2niix.html
 - Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24, IXI
@@ -773,8 +773,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: MIT
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-04 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/ImagingDataCommons/highdicom
 - Page: https://hounsfieldlab.com/tools/highdicom.html
 - Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
@@ -790,8 +790,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Verify
 - License note: Code is BSD 3-clause. LICENSE says the model weights are under a different license (see TIAToolbox pretrained-model docs).
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/TissueImageAnalytics/tiatoolbox
 - Page: https://hounsfieldlab.com/tools/tiatoolbox.html
 
@@ -804,7 +804,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Copyleft
 - Access: free public source repository
 - Last repository update: 2026-08-14 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/Dana-Farber-AIOS/pathml
 - Page: https://hounsfieldlab.com/tools/pathml.html
 
@@ -817,7 +817,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Copyleft
 - Access: free public source repository
 - Last repository update: 2025-04-14 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/mahmoodlab/CLAM
 - Page: https://hounsfieldlab.com/tools/clam.html
 
@@ -831,7 +831,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License note: Repo LICENSE and Hugging Face weights (MahmoodLab/UNI) are CC BY-NC-ND 4.0.
 - Access: free public source repository
 - Last repository update: 2025-03-26 (Stale)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/mahmoodlab/UNI
 - Page: https://hounsfieldlab.com/tools/uni.html
 
@@ -843,8 +843,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: GPL-3.0
 - Commercial use: Copyleft
 - Access: free public source repository
-- Last repository update: 2026-11-27 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-03 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/qupath/qupath
 - Page: https://hounsfieldlab.com/tools/qupath.html
 
@@ -859,7 +859,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-11-04 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/apache/ctakes
 - Page: https://hounsfieldlab.com/tools/apache-ctakes.html
 
@@ -872,7 +872,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-06-04 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/medspacy/medspacy
 - Page: https://hounsfieldlab.com/tools/medspacy.html
 
@@ -884,8 +884,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2025-12-04 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2025-12-04 (Stale)
+- Last checked: 2026-12-07
 - Links: https://github.com/allenai/scispacy
 - Page: https://hounsfieldlab.com/tools/scispacy.html
 
@@ -898,7 +898,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-11-26 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/Georgetown-IR-Lab/QuickUMLS
 - Page: https://hounsfieldlab.com/tools/quickumls.html
 
@@ -912,8 +912,8 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - License: Apache-2.0
 - Commercial use: Permissive
 - Access: free public source repository
-- Last repository update: 2026-11-30 (Maintained)
-- Last checked: 2026-11-30
+- Last repository update: 2026-12-07 (Maintained)
+- Last checked: 2026-12-07
 - Links: https://github.com/hapifhir/hapi-fhir
 - Page: https://hounsfieldlab.com/tools/hapi-fhir.html
 
@@ -926,7 +926,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-11-25 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/synthetichealth/synthea
 - Page: https://hounsfieldlab.com/tools/synthea.html
 
@@ -939,7 +939,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-11-23 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/MIT-LCP/mimic-code
 - Page: https://hounsfieldlab.com/tools/mimic-code.html
 
@@ -952,7 +952,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-09-16 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/OHDSI/Atlas
 - Page: https://hounsfieldlab.com/tools/ohdsi-atlas.html
 
@@ -965,7 +965,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use: Permissive
 - Access: free public source repository
 - Last repository update: 2026-10-13 (Maintained)
-- Last checked: 2026-11-30
+- Last checked: 2026-12-07
 - Links: https://github.com/OHDSI/WhiteRabbit
 - Page: https://hounsfieldlab.com/tools/ohdsi-whiterabbit.html
 
