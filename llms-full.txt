@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 69 open-source medical AI software tools and 76 public DICOM and NIfTI imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-02.
+> Hounsfield Lab is a directory of 69 open-source medical AI software tools and 76 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-02.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -14,7 +14,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 ## Pages
 
 - [Tool directory](https://hounsfieldlab.com/directory.html): filterable list of all tools
-- [DICOM datasets](https://hounsfieldlab.com/datasets.html): public imaging datasets with license, access and normals; each has its own page under /datasets/
+- [Imaging datasets](https://hounsfieldlab.com/datasets.html): public imaging datasets with license, access and normals; each has its own page under /datasets/
 - [Pipeline guide](https://hounsfieldlab.com/pipeline-orthanc-mercure.html): Orthanc → mercure → TotalSegmentator → OHIF
 - [About](https://hounsfieldlab.com/about.html): curation method
 - [Full catalog for LLMs](https://hounsfieldlab.com/llms-full.txt)
@@ -997,7 +997,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Links: https://github.com/OHDSI/WhiteRabbit
 - Page: https://hounsfieldlab.com/tools/ohdsi-whiterabbit.html
 
-## DICOM datasets
+## Imaging datasets
 
 ### A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis
 - What it is: Paired preoperative head CT and MRI from 120 neurosurgical patients (pituitary tumors, meningiomas, vestibular schwannomas, and cerebrovascular disease), released for MRI-to-CT image synthesis and skull-base planning
