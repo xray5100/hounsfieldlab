@@ -125,7 +125,7 @@ def head(title, desc, path, root, og_img="assets/og.png", extra=""):
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sitenav" onclick="this.setAttribute('aria-expanded',document.body.classList.toggle('navopen'))">☰</button>
 <nav id="sitenav" aria-label="Main">{nav_links(root, path)}</nav></div></header><main id="main">'''
 
-NAV = [("directory.html","Directory"),("datasets.html","DICOM datasets"),("pipeline-orthanc-mercure.html","Pipeline guide"),("suggest.html","Suggest a tool"),("about.html","About"),("contact.html","Contact"),("newsletter.html","Newsletter")]
+NAV = [("directory.html","Directory"),("datasets.html","Imaging datasets"),("pipeline-orthanc-mercure.html","Pipeline guide"),("suggest.html","Suggest a tool"),("about.html","About"),("contact.html","Contact"),("newsletter.html","Newsletter")]
 def nav_links(root, path):
     sec = "directory.html" if path.startswith("tools/") else "datasets.html" if path.startswith("datasets/") else path
     return "".join(f'<a href="{root}{h}"'+(' aria-current="page"' if h==path else ' class="here"' if h==sec else '')+f'>{t}</a>' for h,t in NAV)
@@ -161,7 +161,7 @@ def tool_page(t, tools, datasets):
     rds=datasets_for_tool(t['slug'], datasets)
     ds_html=('' if not rds else f'<h2 class="h3">Related public imaging datasets</h2><ul class="links">'+"".join(
         f'<li><a href="../datasets/{d["slug"]}.html">{E(d["name"])}</a>: {E(", ".join(d["modalities"]))}, {E(", ".join(AREA_LABEL[a] for a in d["areas"]))} · {E(d["license"])}</li>' for d in rds)
-        +'</ul><p class="note">Browse all <a href="../datasets.html">DICOM datasets</a> with license and access details.</p>')
+        +'</ul><p class="note">Browse all <a href="../datasets.html">imaging datasets</a> with license and access details.</p>')
     repo=next((u for u in t['urls'] if 'github.com' in u), t['urls'][0])
     ld={"@context":"https://schema.org","@type":["SoftwareSourceCode","SoftwareApplication"],"name":t["name"],"description":t["what_it_does"],"codeRepository":repo,
         "url":f"{SITE_URL}/tools/{t['slug']}.html","dateModified":t["last_push_utc"],"applicationCategory":"HealthApplication","applicationSubCategory":t["group"],
@@ -188,7 +188,7 @@ def tool_page(t, tools, datasets):
 def write_llms(tools, datasets):
     updated=max(max(d["date_added"],d["date_last_checked"]) for d in datasets)
     ds_sorted=sorted(datasets, key=lambda d: d["name"].lower())
-    intro=(f"# Hounsfield Lab\n\n> Hounsfield Lab is a directory of {len(tools)} open-source medical AI software tools and {len(datasets)} public DICOM and NIfTI imaging datasets, "
+    intro=(f"# Hounsfield Lab\n\n> Hounsfield Lab is a directory of {len(tools)} open-source medical AI software tools and {len(datasets)} public imaging datasets, "
            f"curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. "
            f"Tool repository metadata last refreshed {SNAPSHOT}; dataset list last updated {updated}.\n\n"
            "Key facts:\n"
@@ -200,14 +200,14 @@ def write_llms(tools, datasets):
            "Badges: LIC = license (license files reviewed by hand where GitHub could not detect them); UPD = last repository push (UTC); "
            "STATUS = Maintained if updated within 12 months of the snapshot, else Stale; COMM = Permissive, Copyleft (GPL/AGPL), Non-commercial, or Verify (custom terms or separate model-weight terms).\n\n")
     pages=("## Pages\n\n"+f"- [Tool directory]({SITE_URL}/directory.html): filterable list of all tools\n"
-           f"- [DICOM datasets]({SITE_URL}/datasets.html): public imaging datasets with license, access and normals; each has its own page under /datasets/\n"
+           f"- [Imaging datasets]({SITE_URL}/datasets.html): public imaging datasets with license, access and normals; each has its own page under /datasets/\n"
            f"- [Pipeline guide]({SITE_URL}/pipeline-orthanc-mercure.html): Orthanc → mercure → TotalSegmentator → OHIF\n"
            f"- [About]({SITE_URL}/about.html): curation method\n- [Full catalog for LLMs]({SITE_URL}/llms-full.txt)\n- [Tool catalog JSON]({SITE_URL}/data/catalog.json)\n- [Dataset JSON]({SITE_URL}/data/datasets.json)\n\n")
     short=pages+"".join(f"## Tools: {g}\n\n"+"".join(f"- [{t['name']}]({SITE_URL}/tools/{t['slug']}.html): {t['what_it_does']} ({t['license']}; {t['maintenance']}; updated {t['last_push_utc']})\n" for t in tools if t['group']==g)+"\n" for g in GROUPS)
     ds_lines="".join(
         f"- [{d['name']}]({ds_url(d)}): {d['pathology']}. {', '.join(d['modalities'])}; {', '.join(d['formats'])}; license {d['license']}; access {d['access']}; normals {d['normals']}; {d['status']}. Source: {d['url']}\n"
         for d in ds_sorted)
-    (ROOT/'llms.txt').write_text(intro+short+f"## DICOM datasets\n\n{ds_lines}")
+    (ROOT/'llms.txt').write_text(intro+short+f"## Imaging datasets\n\n{ds_lines}")
     full="".join(f"## Tools: {g}\n\n"+"".join(
         f"### {t['name']}\n- What it is: {t['what_it_does']}\n- Type: {t['category']}\n- Modality/specialty: {t['modality_specialty']}\n- Maintainer: {t['maintainer']}\n"
         f"- License: {t['license']}\n- Commercial use: {t['commercial']}\n"+(f"- License note: {t['license_note']}\n" if t['license_note'] else "")+
@@ -221,7 +221,7 @@ def write_llms(tools, datasets):
         f"- Limitations: {d['limitations']}\n- Citation: {d['citation']}\n- Status: {d['status']}\n"
         f"- Added: {d['date_added']}\n- Last checked: {d['date_last_checked']}\n- Page: {ds_url(d)}\n\n"
         for d in ds_sorted)
-    (ROOT/'llms-full.txt').write_text(intro+pages+full+f"## DICOM datasets\n\n{ds_full}")
+    (ROOT/'llms-full.txt').write_text(intro+pages+full+f"## Imaging datasets\n\n{ds_full}")
 
 DATASET_FIELDS = ["name","url","area","modality","pathology","normals","format","size","license","commercial","access","how_to_access","limitations","citation","status","date_added","date_last_checked"]
 AREAS = ["neuro","chest","body","msk","breast","nuclear medicine","ultrasound","cardiac"]
@@ -368,15 +368,15 @@ def dataset_page(d, datasets, tools_by_slug):
         "description":trim(f'{d["pathology"]}. Modality: {mods}. Format: {", ".join(d["formats"])}. Size: {d["size"]}. Access: {ACCESS_LABEL[d["access"]]}.',4900),
         "url":ds_url(d),"sameAs":d["url"],"license":lic or d["license"],"keywords":[*(AREA_LABEL[a] for a in d["areas"]),*d["modalities"],"medical imaging","radiology AI"],
         "measurementTechnique":d["modalities"],"dateModified":d["date_last_checked"],"citation":d["citation"],
-        "includedInDataCatalog":{"@type":"DataCatalog","name":"Hounsfield Lab DICOM datasets","url":f"{SITE_URL}/datasets.html"}}
+        "includedInDataCatalog":{"@type":"DataCatalog","name":"Hounsfield Lab imaging datasets","url":f"{SITE_URL}/datasets.html"}}
     if d["access"]=="open": ld["isAccessibleForFree"]=True
     bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Home","item":SITE_URL+"/"},
-        {"@type":"ListItem","position":2,"name":"DICOM datasets","item":f"{SITE_URL}/datasets.html"},
+        {"@type":"ListItem","position":2,"name":"Imaging datasets","item":f"{SITE_URL}/datasets.html"},
         {"@type":"ListItem","position":3,"name":d["name"],"item":ds_url(d)}]}
     lic_html=f'<a href="{lic}" target="_blank" rel="noopener">{E(d["license"])}</a>' if lic else E(d["license"])
     return head(title, desc, f'datasets/{d["slug"]}.html', root, extra=jsonld(ld)+jsonld(bc))+f'''
-<section><div class="wrap prose"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../datasets.html">DICOM datasets</a> › <span aria-current="page">{E(d["name"])}</span></nav>
+<section><div class="wrap prose"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../datasets.html">Imaging datasets</a> › <span aria-current="page">{E(d["name"])}</span></nav>
 <h1 class="tt">{E(d["name"])}</h1>{warn}<p class="lead">{E(d["pathology"])}</p>{ds_pills(d)}{ds_labs(d)}
 <p class="cta" style="margin-top:18px"><a class="btn" href="{E(d["url"])}" target="_blank" rel="noopener">Open the source page ↗</a> <a class="btn ghost" href="../datasets.html#ds-{d["slug"]}">See it in the directory</a></p>
 <h2 class="h3">At a glance</h2>
@@ -387,7 +387,7 @@ def dataset_page(d, datasets, tools_by_slug):
 {f'<h2 class="h3">Related open-source tools</h2><ul class="links">{rel_tools}</ul>' if rel_tools else ''}
 {f'<h2 class="h3">More {E(AREA_LABEL[d["areas"][0]].lower())} datasets</h2><ul class="links">{same_li}</ul>' if same_li else ''}
 <p class="note">Hounsfield Lab links to the source and does not host images. The license and access summary reflects the source page on the last-checked date; terms can change, so read the source before you download. Not legal advice.</p>
-<p><a class="btn ghost" href="../datasets.html">← All DICOM datasets</a></p></div></section>'''+foot(root)
+<p><a class="btn ghost" href="../datasets.html">← All imaging datasets</a></p></div></section>'''+foot(root)
 
 def datasets_page(datasets):
     ordered=sorted(datasets, key=lambda d: d["name"].lower())
@@ -400,21 +400,21 @@ def datasets_page(datasets):
     n_new=sum(d["date_added"]==newest for d in datasets)
     recent_note=(f'<p class="note">{n_new} datasets were added on {pretty_date(newest)}. Showing {len(recent)} below; the full list follows.</p>'
                  if n_new>len(recent) else f'<p class="note">Newest entries, by the date they were added to this directory.</p>')
-    desc="Curated directory of public DICOM and NIfTI imaging datasets for radiology AI, with license, access, and whether normals are included."
-    ld={"@context":"https://schema.org","@type":"CollectionPage","name":"DICOM datasets","url":f"{SITE_URL}/datasets.html",
+    desc="Curated directory of public imaging datasets for radiology AI, with license, access, and whether normals are included."
+    ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Imaging datasets","url":f"{SITE_URL}/datasets.html",
         "description":desc,"isPartOf":{"@type":"WebSite","name":"Hounsfield Lab","url":SITE_URL+"/"},
-        "mainEntity":{"@type":"ItemList","name":"Public DICOM and NIfTI datasets","numberOfItems":len(datasets),
+        "mainEntity":{"@type":"ItemList","name":"Public imaging datasets","numberOfItems":len(datasets),
                       "itemListElement":[{"@type":"ListItem","position":i+1,"name":d["name"],"url":ds_url(d)} for i,d in enumerate(sorted(datasets, key=lambda d: d["name"].lower()))]}}
     bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Home","item":SITE_URL+"/"},
-        {"@type":"ListItem","position":2,"name":"DICOM datasets","item":f"{SITE_URL}/datasets.html"}]}
+        {"@type":"ListItem","position":2,"name":"Imaging datasets","item":f"{SITE_URL}/datasets.html"}]}
     cards="".join(ds_card(d) for d in sorted(datasets, key=lambda d: d["name"].lower()))
     updated=max(max(d["date_added"],d["date_last_checked"]) for d in datasets)
     n_open=sum(d["access"]=="open" for d in datasets); n_comm=sum(d["commercial"]=="yes" for d in datasets)
-    return head("Public DICOM and NIfTI datasets for radiology AI · Hounsfield Lab", desc, "datasets.html", "", extra=jsonld(ld)+jsonld(bc))+f'''
-<section><div class="wrap prose"><h1 class="h2">DICOM datasets</h1>
+    return head("Public imaging datasets for radiology AI · Hounsfield Lab", desc, "datasets.html", "", extra=jsonld(ld)+jsonld(bc))+f'''
+<section><div class="wrap prose"><h1 class="h2">Imaging datasets</h1>
 <p class="note updated">{len(datasets)} datasets · {n_open} open download · {n_comm} with commercial-use licenses · Last updated {pretty_date(updated)}</p>
-<p class="lead">A directory of public DICOM, and a few closely related NIfTI, collections for radiologists and researchers training imaging models.</p>
+<p class="lead">A directory of public imaging collections for radiologists and researchers training imaging models.</p>
 <p>Each card is a link to the source download, plus the license, who can get in, and whether the set includes normals. Hounsfield Lab does not host images. The checked date is the day we loaded the source page. Files and terms change after that. <strong>This is not legal advice.</strong></p>
 <h2 class="h3">How to read a license</h2>
 <ul class="links">
@@ -436,7 +436,7 @@ def datasets_page(datasets):
 <p id="empty" class="note" hidden>No datasets match these filters.</p>
 </div></section>
 <section id="suggest"><div class="wrap prose"><h2>Suggest a dataset</h2>
-<p>Know a public DICOM or NIfTI collection we should list? Send the link. A person reviews every note before anything is added. Nothing is published automatically. If we list it before that review is finished, it is marked UNVERIFIED.</p>
+<p>Know a public imaging collection we should list? Send the link. A person reviews every note before anything is added. Nothing is published automatically. If we list it before that review is finished, it is marked UNVERIFIED.</p>
 <form class="live-form stack" action="{FORM_ENDPOINT}" method="post" data-endpoint="{FORM_ENDPOINT}"><input type="hidden" name="access_key" value="{W3F_KEY}"><input type="hidden" name="subject" value="Hounsfield Lab: dataset suggestion"><input type="hidden" name="form" value="dataset"><div class="hp" aria-hidden="true"><label>Leave this empty<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
 <label>Dataset name<input type="text" name="dataset_name" required maxlength="200"></label>
 <label>URL<input name="url" type="url" placeholder="https://…" required></label>
@@ -495,18 +495,18 @@ def main():
     tiles="".join(f'<a class="card tile" href="directory.html?group={quote(g)}"><h3>{E(g)}</h3><span class="n">n = {n}</span></a>' for g,n in counts.items())
     pages={}
     org={'@context':'https://schema.org','@type':'Organization','name':'Hounsfield Lab','url':SITE_URL+'/','logo':SITE_URL+'/assets/icon-512.png','description':'Open-source medical AI directory, curated by a practicing neuroradiologist.'}
-    pages['index.html']=head('Hounsfield Lab: open-source medical AI tools and DICOM datasets',f'A neuroradiologist-curated directory of {len(tools)} open-source medical AI tools and {len(datasets)} public DICOM imaging datasets, with license, access and maintenance status.','', '', extra=jsonld(org)+jsonld({'@context':'https://schema.org','@type':'WebSite','name':'Hounsfield Lab','url':SITE_URL+'/','description':'Open-source medical AI directory, curated by a practicing neuroradiologist.','potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':SITE_URL+'/directory.html?q={search_term_string}'},'query-input':'required name=search_term_string'}}))+f'''
-<div class="hero"><div class="wrap"><div class="curator">Curated by a practicing neuroradiologist</div><h1>Open-source medical AI, measured like a lab value.</h1><p>A clinician-curated directory of downloadable models, toolkits and infrastructure for building medical AI, with license, update and maintenance status at a glance.</p><p class="cta"><a class="btn" href="directory.html">Browse {len(tools)} tools</a> <a class="btn ghost" href="datasets.html">DICOM datasets</a> <a class="btn ghost" href="pipeline-orthanc-mercure.html">See a pipeline guide</a></p></div></div>
+    pages['index.html']=head('Hounsfield Lab: open-source medical AI tools and imaging datasets',f'A neuroradiologist-curated directory of {len(tools)} open-source medical AI tools and {len(datasets)} public imaging datasets, with license, access and maintenance status.','', '', extra=jsonld(org)+jsonld({'@context':'https://schema.org','@type':'WebSite','name':'Hounsfield Lab','url':SITE_URL+'/','description':'Open-source medical AI directory, curated by a practicing neuroradiologist.','potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':SITE_URL+'/directory.html?q={search_term_string}'},'query-input':'required name=search_term_string'}}))+f'''
+<div class="hero"><div class="wrap"><div class="curator">Curated by a practicing neuroradiologist</div><h1>Open-source medical AI, measured like a lab value.</h1><p>A clinician-curated directory of downloadable models, toolkits and infrastructure for building medical AI, with license, update and maintenance status at a glance.</p><p class="cta"><a class="btn" href="directory.html">Browse {len(tools)} tools</a> <a class="btn ghost" href="datasets.html">Imaging datasets</a> <a class="btn ghost" href="pipeline-orthanc-mercure.html">See a pipeline guide</a></p></div></div>
 <section><div class="wrap"><h2>Featured: Pillar-0</h2><div class="feature"><div><p><strong>An open radiology foundation model from YalaLab.</strong> Pretrained on 42,990 abdomen-pelvis CTs, 86,411 chest CTs, 14,348 head CTs and 11,543 breast MRIs, with RATE, an LLM-based framework that extracts labels for 366 radiologic findings from reports. The authors release code, weights and evaluation tools.</p><p><a href="https://yalalab.github.io/pillar-0/" target="_blank" rel="noopener">Project page</a> · <a href="https://arxiv.org/abs/2511.17803" target="_blank" rel="noopener">Paper</a> · <a href="https://huggingface.co/collections/YalaLab/pillar-0" target="_blank" rel="noopener">Weights</a></p></div><div>{badges(pillar)}<p style="margin-top:16px"><a class="btn" href="tools/pillar-0.html">View details</a></p></div></div></div></section>
 <section><div class="wrap"><h2>Browse by category</h2><div class="grid cats">{tiles}</div></div></section>
-<section><div class="wrap"><h2>DICOM datasets</h2><p>{len(datasets)} public DICOM and NIfTI collections for training and evaluation, with the license, who can download, and whether normals are included. Recently added:</p><ul class="links recent">{recent_ds_li}</ul><p class="cta"><a class="btn" href="datasets.html">Browse {len(datasets)} DICOM datasets</a></p></div></section>'''+newsletter('')+foot('')
+<section><div class="wrap"><h2>Imaging datasets</h2><p>{len(datasets)} public imaging collections for training and evaluation, with the license, who can download, and whether normals are included. Recently added:</p><ul class="links recent">{recent_ds_li}</ul><p class="cta"><a class="btn" href="datasets.html">Browse {len(datasets)} imaging datasets</a></p></div></section>'''+newsletter('')+foot('')
     dir_desc=f'Filter {len(tools)} open-source medical AI tools by category, modality, license and maintenance status.'
     dir_ld={'@context':'https://schema.org','@type':'CollectionPage','name':'Open-source medical AI tools directory','url':f'{SITE_URL}/directory.html','description':dir_desc,
             'isPartOf':{'@type':'WebSite','name':'Hounsfield Lab','url':SITE_URL+'/'},'dateModified':SNAPSHOT.isoformat(),
             'mainEntity':{'@type':'ItemList','name':'Open-source medical AI tools','numberOfItems':len(tools),'itemListElement':[{'@type':'ListItem','position':i+1,'name':t['name'],'url':f"{SITE_URL}/tools/{t['slug']}.html"} for i,t in enumerate(tools)]}}
     dir_bc={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':SITE_URL+'/'},{'@type':'ListItem','position':2,'name':'Directory','item':f'{SITE_URL}/directory.html'}]}
     pages['directory.html']=head('Open-source medical AI tools directory · Hounsfield Lab',dir_desc,'directory.html','', extra=jsonld(dir_ld)+jsonld(dir_bc))+'''
-<section><div class="wrap"><h1 class="h2">Open-source medical AI directory</h1><p class="note">STATUS: “Maintained” = repo updated within 12 months of the '''+SNAP_TXT+''' snapshot. COMM: “Permissive” = permissive open-source license; “Copyleft” = GPL/AGPL obligations; “Non-commercial” = license forbids commercial use; “Verify” = custom terms or separate weight terms. Always read the license yourself. Imaging datasets are listed on the <a href="datasets.html">DICOM datasets</a> page.</p>
+<section><div class="wrap"><h1 class="h2">Open-source medical AI directory</h1><p class="note">STATUS: “Maintained” = repo updated within 12 months of the '''+SNAP_TXT+''' snapshot. COMM: “Permissive” = permissive open-source license; “Copyleft” = GPL/AGPL obligations; “Non-commercial” = license forbids commercial use; “Verify” = custom terms or separate weight terms. Always read the license yourself. Public imaging datasets have their own <a href="datasets.html">directory</a>.</p>
 <div class="filters"><input id="q" type="search" placeholder="Search tools, maintainers…" aria-label="Search"><select id="group" aria-label="Category"><option value="">All categories</option></select><select id="modality" aria-label="Modality"><option value="">All modalities</option></select><select id="commercial" aria-label="License type"><option value="">Any license type</option></select><select id="maintenance" aria-label="Status"><option value="">Any status</option></select><button class="btn ghost small" id="reset" type="button">Reset</button></div>
 <div class="count" id="count" aria-live="polite">'''+f'{len(tools)} of {len(tools)} tools'+'''</div><div class="grid" id="list">'''+''.join(card_html(t,i) for i,t in enumerate(tools))+'''</div><p id="empty" class="note" hidden>No tools match these filters.</p></div></section>'''+foot('','<script>initDirectory()</script>')
     pages['suggest.html']=head('Suggest a tool · Hounsfield Lab','Suggest an open-source medical AI tool or a correction for the Hounsfield Lab directory.','suggest.html','')+'''
