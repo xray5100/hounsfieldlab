@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 69 open-source medical AI software tools and 76 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-02.
+> Hounsfield Lab is a directory of 69 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-09.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -36,7 +36,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/YalaLab/pillar-finetune, https://huggingface.co/collections/YalaLab/pillar-0
 - Page: https://hounsfieldlab.com/tools/pillar-0.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
+- Related datasets: AMOS (abdominal multi-organ segmentation), BREAST-DIAGNOSIS, C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG
 
 ### Pillar-0 pretraining
 - What it is: Vision-language pretraining code for Pillar-0
@@ -266,7 +266,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/MIC-DKFZ/nnUNet
 - Page: https://hounsfieldlab.com/tools/nnu-net.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), Breast-Cancer-Screening-DBT (BCS-DBT), C4KC-KiTS, CBIS-DDSM, CMMD, Colorectal-Liver-Metastases
+- Related datasets: AMOS (abdominal multi-organ segmentation), Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, C4KC-KiTS, CBIS-DDSM, CMMD
 
 ### TotalSegmentator
 - What it is: Segments more than 100 anatomical structures in CT and MR
@@ -623,7 +623,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/Slicer/Slicer
 - Page: https://hounsfieldlab.com/tools/3d-slicer.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI, FDG-PET-CT-Lesions (autoPET)
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI
 
 ### OHIF Viewer
 - What it is: Zero-footprint web DICOM viewer
@@ -637,7 +637,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/OHIF/Viewers
 - Page: https://hounsfieldlab.com/tools/ohif-viewer.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, CPAISD
 
 ### ITK
 - What it is: C++/Python toolkit for segmentation and registration
@@ -708,7 +708,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/pydicom/pydicom
 - Page: https://hounsfieldlab.com/tools/pydicom.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, CPAISD
 
 ### pynetdicom
 - What it is: Pure-Python implementation of the DICOM networking protocol, built on pydicom: write DICOM Service Class Users and Providers (C-ECHO, C-STORE, C-FIND, C-MOVE, C-GET and DIMSE-N services) to send, query and receive studies from a PACS, modality or AI node. Includes ready-made command-line apps such as echoscu, storescu, storescp, findscu, movescu and getscu
@@ -722,7 +722,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/pydicom/pynetdicom
 - Page: https://hounsfieldlab.com/tools/pynetdicom.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, CPAISD
 
 ### DCMTK
 - What it is: Comprehensive set of DICOM libraries and tools (C++)
@@ -805,7 +805,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/ImagingDataCommons/highdicom
 - Page: https://hounsfieldlab.com/tools/highdicom.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, CPAISD
 
 ## Tools: Pathology
 
@@ -1093,6 +1093,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Added: 2026-10-18
 - Last checked: 2026-11-11
 - Page: https://hounsfieldlab.com/datasets/breast-cancer-screening-dbt-bcs-dbt.html
+
+### BREAST-DIAGNOSIS
+- What it is: Breast MRI cases that are high-risk normals, DCIS, fibroids, and lobular carcinomas. Each case has 3 or more MR pulse sequences from a Phillips 1.5 T scanner (usual labels are T2, STIR, and BLISS, and other sequences occur), sometimes with a digital mammogram of the tumor specimen. Multiple time points on the same patient are possible
+- Source: https://www.cancerimagingarchive.net/collection/breast-diagnosis/
+- Area: breast
+- Modality: MR; PT; CT; MG
+- Normals included: partial
+- Format: DICOM
+- Size: 88 subjects, 148 studies, 429 series, 105,050 images. Version 2 image download 60.86 GB, plus a 21.72 kB XLSX of clinical, pathology, and BIRADS features.
+- License: CC BY 3.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Open the TCIA collection page. The images row is public and downloads with the TCIA Data Retriever; no application. The supporting XLSX (clinical, pathology, radiologist-report BIRADS features, ER/PR/HER2 and Oncotype where available; spreadsheet updated 7/16/11) is a separate download on the same page. Read the Citations & Data Usage Policy tab. CC BY 3.0 permits commercial use with attribution.
+- Limitations: Version 2 (updated 2026-12-01) corrected all files and changed Series Instance UIDs. Version 1 is deprecated, so do not mix v1 and v2 UIDs or annotations keyed to v1 UIDs. The collection page describes the MR as coming from a Phillips 1.5 T scanner and lists 88 subjects. Per the TCIA page, Magnevist (Bayer) gadolinium volume in ml was 10% of patient weight in pounds, while the DICOM PatientWeight tag is in kilograms (the page's example is 150 lb, 15 ml, and a tag of 68). Injection is into the brachial vein over 6 or 7 seconds at 3 cc per second, and the first dynamic sequence starts 1 minute after injection starts. Related analysis results on TCIA: DICOM-SR-Breast-Clinical and DI-Cubed-Reports.
+- Citation: Yes. Bloch, B., Jain, A., Jaffe, C. (2015). Data From BREAST-DIAGNOSIS (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/k9/tcia.2015.sdnrqxxr . The collection page prints the third name in lowercase (jaffe, c.); the wiki citation is Bloch, B. Nicolas, Jain, Ashali, and Jaffe, C. Carl. Follow the TCIA Data Usage Policy.
+- Status: VERIFIED
+- Added: 2026-12-09
+- Last checked: 2026-12-09
+- Page: https://hounsfieldlab.com/datasets/breast-diagnosis.html
 
 ### Burdenko-GBM-Progression
 - What it is: Glioblastoma radiotherapy planning and follow-up, with RTSTRUCT/RTDOSE/RTPLAN
@@ -1752,12 +1771,31 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use allowed: yes
 - Access: open
 - How to access: Open the collection page and use the download control in the Data Access table (TCIA Data Retriever or Aspera, whichever that row names). A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use. The full NLST clinical dataset is still requested through the Cancer Data Access System (CDAS). TCIA hosts the CT images and a public subset of the clinical data.
-- Limitations: The TCIA copy is the public imaging release and a limited clinical subset, not every NLST variable. Screening CTs are low-dose and include a large majority of examinations without cancer. Histopathology slides are a separate download. Cite NLST as well as TCIA.
+- Limitations: The TCIA copy is the public imaging release and a limited clinical subset, not every NLST variable. Screening CTs are low-dose and include a large majority of examinations without cancer. Histopathology slides are a separate download. Cite NLST as well as TCIA. DICOM SEG and SR annotations of these CT series are listed separately as NLST DICOM annotations in IDC (NLSTSeg, NLST-Sybil, TotalSegmentator-CT-Segmentations).
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy. Also cite the NLST trial when you use the cohort.
 - Status: VERIFIED
 - Added: 2026-10-18
 - Last checked: 2026-11-11
 - Page: https://hounsfieldlab.com/datasets/nlst-tcia-imaging-subset.html
+
+### NLST DICOM annotations in IDC (NLSTSeg, NLST-Sybil, TotalSegmentator-CT-Segmentations)
+- What it is: Annotations on NLST low-dose screening CT, with no new images. NLSTSeg: expert volumetric lung-cancer lesion segmentations with radiomics (601 patients, 705 lesions, 601 series). NLST-Sybil: expert per-slice bounding boxes of lesions (970 series, 9,280 boxes, 581 patients). TotalSegmentator-CT-Segmentations: automated multi-organ segmentations with radiomics (126,051 series, 26,194 patients). The TotalSegmentator set covers most of the NLST CT cohort, which is mostly examinations without cancer. The two lesion sets are cancer cases
+- Source: https://doi.org/10.1038/s41597-026-08883-9
+- Area: chest
+- Modality: CT; SEG; SR
+- Normals included: yes
+- Format: DICOM
+- Size: DICOM SEG and DICOM SR TID1500. Per the descriptor: NLST-Sybil 970 SR instances; TotalSegmentator-CT-Segmentations 126,051 SEG and 252,102 SR instances; NLSTSeg 601 SEG series (radiomics SR for 600 of those patients).
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Read the Scientific Data descriptor, published 2026-12-01. Browse the IDC portal with no registration: NLSTSeg https://portal.imaging.datacommons.cancer.gov/explore/filters/?analysis_results_id=NLSTSeg ; NLST-Sybil https://portal.imaging.datacommons.cancer.gov/explore/filters/?analysis_results_id=NLST-Sybil ; TotalSegmentator-CT-Segmentations https://portal.imaging.datacommons.cancer.gov/explore/filters/?analysis_results_id=TotalSegmentator-CT-Segmentations . Download with idc-index or the Zenodo cloud-bucket manifests (GCS and AWS). The CT images are the NLST collection, already listed as NLST (TCIA imaging subset). These annotation objects reference those series by UID.
+- Limitations: Annotations only, with no new images. The NLST CT series come from IDC or TCIA, where the CT images are CC BY 4.0. TotalSegmentator masks are automated (v1.5.6) and were not manually corrected. NLST-Sybil boxes are slice-level bounding boxes, not volumes; some source entries lacked boxes and were skipped. NLSTSeg conversion dropped 4 patients for data inconsistencies (605 patients in the source NIfTI release, 601 kept, 705 lesions). Radiomics extraction failed for 1 of those 601 patients, so the SR features cover 600. 37 series were removed in the TotalSegmentator conversion for geometry issues (126,088 series selected, 126,051 kept). NLST-Sybil and NLSTSeg follow cancer-enriched inclusion rules and are not a random draw from the trial.
+- Citation: Yes. Krishnaswamy, D., Thiriveedhi, V., Pai, S., Clunie, D., Octaviano, I., Bridge, C. P., Pieper, S., Kikinis, R., Fedorov, A. (2026). DICOM-harmonized anatomy and pathology annotations for the National Lung Screening Trial cohort. Scientific Data. https://doi.org/10.1038/s41597-026-08883-9 . Also cite the Zenodo record used, IDC, and the NLST collection (https://doi.org/10.7937/TCIA.HMQ8-J677). NLSTSeg https://doi.org/10.5281/zenodo.17362625 . NLST-Sybil https://doi.org/10.5281/zenodo.15643335 . TotalSegmentator-CT-Segmentations current version (v3, published 2024-10-07) https://doi.org/10.5281/zenodo.13900142 . The article reference list cites v1 of that Zenodo concept, https://doi.org/10.5281/zenodo.8347012 . The concept DOI https://doi.org/10.5281/zenodo.8347011 resolves to the latest version. Each of those Zenodo records is CC BY 4.0.
+- Status: VERIFIED
+- Added: 2026-12-09
+- Last checked: 2026-12-09
+- Page: https://hounsfieldlab.com/datasets/nlst-dicom-annotations-in-idc-nlstseg-nlst-sybil-totalsegmentator-ct-segmentations.html
 
 ### NYU fastMRI
 - What it is: Raw k-space and reconstructed MRI from clinical knee, brain, prostate, and breast exams, built for accelerated MRI reconstruction research
