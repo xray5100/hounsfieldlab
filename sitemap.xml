@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://hounsfieldlab.com/</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/directory.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/pipeline-orthanc-mercure.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/about.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/suggest.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/contact.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/privacy.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/newsletter.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/pillar-0.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/pillar-0.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/pillar-0-pretraining.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/rate.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/merlin.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -21,7 +21,7 @@
 <url><loc>https://hounsfieldlab.com/tools/medvtok.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/monai.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/monai-label.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/nnu-net.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/nnu-net.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/totalsegmentator.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/totalspineseg.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/cxas.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -43,12 +43,12 @@
 <url><loc>https://hounsfieldlab.com/tools/brain2vec.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/torchio.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/pyradiomics.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/3d-slicer.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/ohif-viewer.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/3d-slicer.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/ohif-viewer.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/itk.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/mitk.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/pydicom.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/pynetdicom.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/pydicom.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/pynetdicom.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/dcmtk.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/orthanc.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/mercure.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -73,7 +73,7 @@
 <url><loc>https://hounsfieldlab.com/tools/neuro-vl.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/lingsante-3-1-air-vl.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/dcm2niix.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/highdicom.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/highdicom.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/fastsurfer.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/torchxrayvision.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/simpleitk.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -82,13 +82,14 @@
 <url><loc>https://hounsfieldlab.com/datasets/amos-abdominal-multi-organ-segmentation.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/b-mode-and-ceus-liver.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/brainmetshare.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/breast-cancer-screening-dbt-bcs-dbt.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/breast-cancer-screening-dbt-bcs-dbt.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/breast-diagnosis.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/burdenko-gbm-progression.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/c4kc-kits.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/cbis-ddsm.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/cbis-ddsm.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/cfb-gbm.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/chexpert-plus.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/cmmd.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/cmmd.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/coca.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/colorectal-liver-metastases.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/cpaisd.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -97,7 +98,7 @@
 <url><loc>https://hounsfieldlab.com/datasets/ct-ich.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/ct-org.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/ct4harmonization-multicentric.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/duke-breast-cancer-mri.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/duke-breast-cancer-mri.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/echonet-dynamic.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/fdg-pet-ct-lesions-autopet.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/healthy-total-body-cts.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -107,7 +108,7 @@
 <url><loc>https://hounsfieldlab.com/datasets/ldct-and-projection-data.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/lera.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/lidc-idri.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/mama-miaai-here-we-go-again.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/mama-miaai-here-we-go-again.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/medical-segmentation-decathlon.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/merlin-abdominal-ct.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/midrc.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -117,7 +118,8 @@
 <url><loc>https://hounsfieldlab.com/datasets/mura.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/nci-imaging-data-commons.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/nih-chestx-ray14.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/nlst-tcia-imaging-subset.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/nlst-tcia-imaging-subset.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/nlst-dicom-annotations-in-idc-nlstseg-nlst-sybil-totalsegmentator-ct-segmentations.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/nyu-fastmri.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/open-pocus.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/openneuro.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -136,7 +138,7 @@
 <url><loc>https://hounsfieldlab.com/datasets/rsna-intracranial-hemorrhage-detection.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/rsna-knee-abnormality-detection-2026.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/rsna-pneumonia-detection-challenge.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/rsna-screening-mammography-breast-cancer-detection.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/rsna-screening-mammography-breast-cancer-detection.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/rsna-miccai-brain-tumor-radiogenomic-classification.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/rsna-str-pulmonary-embolism-detection.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/siim-acr-pneumothorax-segmentation.html</loc><lastmod>2026-12-08</lastmod></url>
