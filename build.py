@@ -285,7 +285,7 @@ def ds_card(d):
 # Related tools for a dataset, by area and file format. A tool with a modality set only
 # relates to datasets that include one of those modalities.
 AREA_TOOLS = {"neuro":["hd-bet","fastsurfer","freesurfer","brainchop","neuro-vl","dcm2niix"],
- "chest":["torchxrayvision","cxas","chexagent","medrax","pillar-0","totalsegmentator","nv-segment-ct","lingsante-3-1-air-vl"],
+ "chest":["torchxrayvision","cxas","chexagent","medrax","pillar-0","totalsegmentator","nv-segment-ct","lingsante-3-1-air-vl","ctlink"],
  "body":["totalsegmentator","nv-segment-ct","impact-seg","fennecseg","merlin","pillar-0","nnu-net"],
  "msk":["totalsegmentator","totalspineseg","nv-segment-ct","nnu-net","3d-slicer"],
  "breast":["pillar-0","nnu-net","3d-slicer"],
@@ -294,7 +294,7 @@ AREA_TOOLS = {"neuro":["hd-bet","fastsurfer","freesurfer","brainchop","neuro-vl"
  "cardiac":["monai","nnu-net","3d-slicer"]}
 FORMAT_TOOLS = {"DICOM":["pydicom","highdicom","pynetdicom","ohif-viewer","orthanc"],"NIfTI":["torchio","simpleitk","itk"]}
 TOOL_MODS = {"hd-bet":{"MR"},"fastsurfer":{"MR"},"freesurfer":{"MR"},"brainchop":{"MR"},"dcm2niix":{"MR","CT"},
- "torchxrayvision":{"DX","CR"},"chexagent":{"DX","CR"},"medrax":{"DX","CR"},"pillar-0":{"CT","MR"},"merlin":{"CT"},"totalsegmentator":{"CT","MR"},"totalspineseg":{"CT","MR"},"nv-segment-ct":{"CT"},"holoct":{"CT"},"cxas":{"DX","CR"},"neuro-vl":{"CT","MR"},"lingsante-3-1-air-vl":{"DX","CR"},"impact-seg":{"CT","MR"},"fennecseg":{"CT"}}
+ "torchxrayvision":{"DX","CR"},"chexagent":{"DX","CR"},"medrax":{"DX","CR"},"pillar-0":{"CT","MR"},"merlin":{"CT"},"totalsegmentator":{"CT","MR"},"totalspineseg":{"CT","MR"},"nv-segment-ct":{"CT"},"holoct":{"CT"},"cxas":{"DX","CR"},"neuro-vl":{"CT","MR"},"lingsante-3-1-air-vl":{"DX","CR"},"impact-seg":{"CT","MR"},"fennecseg":{"CT"},"ctlink":{"CT"}}
 TOOL_SLUGS = set()
 
 def tools_for_dataset(d):

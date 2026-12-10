@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 69 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-09.
+> Hounsfield Lab is a directory of 70 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-07; dataset list last updated 2026-12-09.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -81,17 +81,17 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 
 ### MedGemma
-- What it is: Google's open medical model family; repo has notebooks and code
+- What it is: Google's open medical model family. MedGemma 2 (Dec 3, 2026), built on Gemma 4, comes as a 4B multimodal model (E4B, 128K context, also transcribes medical audio) and a 26B mixture-of-experts model (about 4B active parameters, 256K context), with native tool calling for FHIR, SQL and Python, grounded answers from supplied sources, and long-record EHR reading; it takes 2D images and CT/MRI as ordered slices. MedGemma 1.5 4B stays available and Google still recommends it for some image classification tasks. The GitHub repo has notebooks, fine-tuning and deployment code
 - Type: Foundation model
 - Modality/specialty: Multimodal medical (imaging + text)
 - Maintainer: Google Health
 - License: Apache-2.0 (code)
 - Commercial use: Verify
-- License note: Code is Apache-2.0. Weights on Hugging Face are under the Health AI Developer Foundations terms: https://developers.google.com/health-ai-developer-foundations/terms
+- License note: Code is Apache-2.0. Weights on Hugging Face (google/medgemma-2-E4B-it, google/medgemma-2-26B-A4B-it and earlier versions) are gated and under the Health AI Developer Foundations terms: https://developers.google.com/health-ai-developer-foundations/terms
 - Access: free public source repository
 - Last repository update: 2026-12-03 (Maintained)
 - Last checked: 2026-12-07
-- Links: https://github.com/Google-Health/medgemma
+- Links: https://github.com/Google-Health/medgemma, https://huggingface.co/google/medgemma-2-26B-A4B-it, https://huggingface.co/google/medgemma-2-E4B-it
 - Page: https://hounsfieldlab.com/tools/medgemma.html
 
 ### CheXagent
@@ -342,17 +342,17 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Page: https://hounsfieldlab.com/tools/flashsegmentator.html
 
 ### FennecSeg
-- What it is: Compact 3D CT segmentation models, one small residual-encoder U-Net (18M parameters, 72 MB) per group of structures: abdomen14 (14 abdominal organs and vessels), thorax7 (five lung lobes, trachea, heart), spine26 (C1 to L6 and sacrum) and ribs26 (24 ribs, sternum, costal cartilages). Runs entirely on the GPU without TotalSegmentator or nnU-Net installed; reads NIfTI, DICOM series, NRRD or MHA at any spacing and orientation, writes labels on the input grid, can emit TotalSegmentator label ids, and loads versioned models by name from Hugging Face. The authors report Dice within 0.005 of TotalSegmentator v3.1 on the 109-scan TotalSegmentator test split at about 1.1 to 1.2 s per scan on an RTX 4070
+- What it is: Compact 3D CT segmentation models, one small residual-encoder U-Net per group of structures. Eight free models: abdomen14 (14 abdominal organs and vessels), thorax7 (five lung lobes, trachea, heart), vessels14, spine26 (C1 to L6 and sacrum), ribs26 (24 ribs, sternum, costal cartilages), skeleton11, muscles10 and organs9 (brain, spinal cord, thyroid, bowel, bladder, prostate, kidney cysts). Runs on the GPU without TotalSegmentator or nnU-Net installed; reads NIfTI, DICOM series, NRRD or MHA at any spacing and orientation, writes labels on the input grid, can emit TotalSegmentator label ids, and loads versioned models by name from Hugging Face. A 3D Slicer extension (SlicerFennecSeg) runs the same models. On the 109-scan TotalSegmentator v3 test split the authors report Dice within 0.005 of TotalSegmentator v3.1 for abdomen, thorax and spine at about 1.1 to 1.2 s per scan on an RTX 4070; the later models trail it slightly (organs9 0.724 vs 0.787)
 - Type: Segmentation
-- Modality/specialty: Radiology: CT (abdomen, thorax, spine, ribs)
+- Modality/specialty: Radiology: CT (abdomen, thorax, vessels, spine, ribs, skeleton, muscles, other organs)
 - Maintainer: PYCAD (Mohammed El Amine Mokhtari, Nour Islam Mokhtari)
-- License: Apache-2.0
+- License: Apache-2.0 (code and free models)
 - Commercial use: Permissive
-- License note: Repo LICENSE is Apache-2.0, and the README states the released model weights are Apache-2.0 too; the Hugging Face model repo (amine0110/fennecseg) is tagged apache-2.0 and is not gated. The models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default (--min-mm3 0 keeps them). Paper: arXiv 2611.38223 (Nov 27, 2026).
+- License note: Repo LICENSE is Apache-2.0, and the README states the free model weights (Hugging Face amine0110/fennecseg, not gated) are Apache-2.0 too. Premium models (currently limbs28, arm, hand, leg and foot bones) are in gated Hugging Face repos under a commercial license by agreement with PYCAD and are not covered by this listing. The free models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default, and organs9 does the same for brain, bladder and prostate only (--min-mm3 0 turns this off). Paper: arXiv 2611.38223 (Nov 27, 2026); ribs26 and the later models were released after the paper and benchmarked on the same test split.
 - Access: free public source repository
-- Last repository update: 2026-12-07 (Maintained)
+- Last repository update: 2026-12-08 (Maintained)
 - Last checked: 2026-12-07
-- Links: https://github.com/pycadd/FennecSeg, https://huggingface.co/amine0110/fennecseg, https://arxiv.org/abs/2611.38223
+- Links: https://github.com/pycadd/FennecSeg, https://huggingface.co/amine0110/fennecseg, https://arxiv.org/abs/2611.38223, https://github.com/pycadd/SlicerFennecSeg
 - Page: https://hounsfieldlab.com/tools/fennecseg.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 
@@ -424,6 +424,21 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-07
 - Links: https://github.com/MIC-DKFZ/nnInteractive, https://huggingface.co/MIC-DKFZ/nnInteractive, https://arxiv.org/abs/2503.08373
 - Page: https://hounsfieldlab.com/tools/nninteractive.html
+
+### CTLink
+- What it is: Text-prompted 3D chest CT segmentation: give it a CT and sentences from the report ("Two nodules in the right lower lobe") and it returns one 3D mask per sentence, on the input grid. Fine-tuned from DKFZ's VoxTell v1.1 on ReXGroundingCT and ReXGroundingCTv2. An optional TotalSegmentator mask restricts each finding to the lobes its sentence names, and a seven-model ensemble is included. The authors report a 0.816 hit rate on the ReXGrounding challenge validation set (VoxTell 0.533) and a 0.782 hit rate with the ensemble on the challenge test set. Training scripts are included
+- Type: Segmentation
+- Modality/specialty: Radiology: chest CT (report-to-image grounding)
+- Maintainer: Rajpurkar Lab (rajpurkarlab)
+- License: Apache-2.0 (code); CC BY-NC-SA 4.0 (weights)
+- Commercial use: Non-commercial
+- License note: Repo LICENSE is Apache-2.0; the README states the model weights (Hugging Face rajpurkarlab/CTLink, not gated) and the ReXGroundingCT data are CC BY-NC-SA 4.0, so the released weights are for non-commercial use. Inference also needs the VoxTell v1.1 checkpoint (Hugging Face mrokuss/VoxTell, CC BY-NC-SA 4.0). The single model drops predicted components under 10 voxels by default; the paper's single-model test results used --min_size 50. Paper: Baharoon et al., arXiv 2611.31222 (2026).
+- Access: free public source repository
+- Last repository update: 2026-12-05 (Maintained)
+- Last checked: 2026-12-07
+- Links: https://github.com/rajpurkarlab/CTLink, https://huggingface.co/rajpurkarlab/CTLink, https://arxiv.org/abs/2611.31222
+- Page: https://hounsfieldlab.com/tools/ctlink.html
+- Related datasets: NLST (TCIA imaging subset), NLST DICOM annotations in IDC (NLSTSeg, NLST-Sybil, TotalSegmentator-CT-Segmentations), COCA, INSPECT, RSNA-STR Pulmonary Embolism Detection, LDCT-and-Projection-data
 
 ### TorchIO
 - What it is: Medical image loading, preprocessing and augmentation for PyTorch
