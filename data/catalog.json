@@ -221,6 +221,24 @@
    "security_note": "Versions up to 0.8.5 have a critical path-traversal flaw ([CVE-2026-133968](https://osv.dev/vulnerability/CVE-2026-133968), CVSS 9.8) in the datastore and session upload endpoints that allows remote file writes and code execution; authentication is off by default, and it has been exploited in the wild. Upgrade to [0.8.6](https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6) or later (released Nov 21, 2026; requires Python 3.11+), don't expose the server to untrusted networks, enable authentication, and run it as an unprivileged user."
   },
   {
+   "name": "Yggdrasil",
+   "slug": "yggdrasil",
+   "group": "Segmentation & frameworks",
+   "category": "Annotation",
+   "modality_specialty": "Medical imaging (2D and 3D: DICOM and NIfTI; CT, MRI, CBCT, PET/CT; video)",
+   "what_it_does": "Self-hosted web platform from AImageLab (University of Modena and Reggio Emilia) to collect, view, annotate and export 2D and 3D medical images. Files are de-identified and encrypted in the browser, so the server stores only ciphertext. A versioned project manifest sets modalities, annotation tasks and reading guides; the viewer is built on Cornerstone3D; exports include DICOM SEG, NIfTI and nnU-Net layouts. Algorithms can join a project as annotators through a processor SDK, with nnInteractive-assisted, SAM click, defacing and captioning processors in the repository. Its authors used it for a reader study comparing automated and expert segmentation on 360 scans (arXiv 2612.04626)",
+   "license": "AGPL-3.0",
+   "license_note": "Repo LICENSE is the GNU Affero GPL v3 (README: AGPL-3.0-only). The README says AImageLab can agree a separate licence case by case for uses the AGPL does not fit, such as shipping it inside a closed product. Processors that call nnInteractive use its official checkpoint, which is CC BY-NC-SA 4.0 (non-commercial). New project (first commit November 2026); the paper is a preprint and has not been peer reviewed. Development needs Node, pnpm, uv and Docker Compose.",
+   "commercial": "Copyleft",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-14",
+   "maintainer": "AImageLab, University of Modena and Reggio Emilia",
+   "urls": [
+    "https://github.com/AImageLab-zip/yggdrasil4",
+    "https://arxiv.org/abs/2612.04626"
+   ]
+  },
+  {
    "name": "nnU-Net",
    "slug": "nnu-net",
    "group": "Segmentation & frameworks",

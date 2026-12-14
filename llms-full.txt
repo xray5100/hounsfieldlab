@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 70 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-14; dataset list last updated 2026-12-09.
+> Hounsfield Lab is a directory of 71 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-14; dataset list last updated 2026-12-09.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -253,6 +253,20 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Links: https://github.com/Project-MONAI/MONAILabel
 - Page: https://hounsfieldlab.com/tools/monai-label.html
 - Related datasets: B-mode-and-CEUS-Liver, Prostate-MRI-US-Biopsy, EchoNet-Dynamic, Open POCUS, Thyroid Ultrasound Cine-clip
+
+### Yggdrasil
+- What it is: Self-hosted web platform from AImageLab (University of Modena and Reggio Emilia) to collect, view, annotate and export 2D and 3D medical images. Files are de-identified and encrypted in the browser, so the server stores only ciphertext. A versioned project manifest sets modalities, annotation tasks and reading guides; the viewer is built on Cornerstone3D; exports include DICOM SEG, NIfTI and nnU-Net layouts. Algorithms can join a project as annotators through a processor SDK, with nnInteractive-assisted, SAM click, defacing and captioning processors in the repository. Its authors used it for a reader study comparing automated and expert segmentation on 360 scans (arXiv 2612.04626)
+- Type: Annotation
+- Modality/specialty: Medical imaging (2D and 3D: DICOM and NIfTI; CT, MRI, CBCT, PET/CT; video)
+- Maintainer: AImageLab, University of Modena and Reggio Emilia
+- License: AGPL-3.0
+- Commercial use: Copyleft
+- License note: Repo LICENSE is the GNU Affero GPL v3 (README: AGPL-3.0-only). The README says AImageLab can agree a separate licence case by case for uses the AGPL does not fit, such as shipping it inside a closed product. Processors that call nnInteractive use its official checkpoint, which is CC BY-NC-SA 4.0 (non-commercial). New project (first commit November 2026); the paper is a preprint and has not been peer reviewed. Development needs Node, pnpm, uv and Docker Compose.
+- Access: free public source repository
+- Last repository update: 2026-12-14 (Maintained)
+- Last checked: 2026-12-14
+- Links: https://github.com/AImageLab-zip/yggdrasil4, https://arxiv.org/abs/2612.04626
+- Page: https://hounsfieldlab.com/tools/yggdrasil.html
 
 ### nnU-Net
 - What it is: Self-configuring segmentation framework
