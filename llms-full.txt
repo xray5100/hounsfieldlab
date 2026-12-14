@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 71 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-14; dataset list last updated 2026-12-09.
+> Hounsfield Lab is a directory of 71 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-14; dataset list last updated 2026-12-14.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -1044,7 +1044,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Yiheng Tan, Jing Zhao, Jiaming Wang, Yuping Sun, Chuyang Ye, Jax Luo, Fan Zhang, Wenya Linda Bi, Reinoud P. H. Bokkers, and Shun Yao. A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis. Scientific Data (2026). https://doi.org/10.1038/s41597-026-08901-w . The article lists Tan, Zhao, and Wang as equal contributors and Yao as corresponding author. Also cite Yao, S., Tan, Y. & Wang, J. A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis. Zenodo https://doi.org/10.5281/zenodo.17486320 (2025). CC BY 4.0 requires attribution.
 - Status: VERIFIED
 - Added: 2026-11-25
-- Last checked: 2026-11-25
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/a-paired-head-ct-mri-dataset-for-cross-modality-image-synthesis.html
 
 ### AMOS (abdominal multi-organ segmentation)
@@ -1063,7 +1063,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Ji et al., AMOS: A Large-Scale Abdominal Multi-Organ Benchmark for Versatile Medical Image Segmentation, NeurIPS 2022 (arXiv:2206.08023), and the Zenodo DOI 10.5281/zenodo.7262581. CC BY 4.0 requires attribution.
 - Status: VERIFIED
 - Added: 2026-10-26
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/amos-abdominal-multi-organ-segmentation.html
 
 ### B-mode-and-CEUS-Liver
@@ -1082,7 +1082,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/b-mode-and-ceus-liver.html
 
 ### BrainMetShare
@@ -1101,7 +1101,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. DOI 10.71718/z66c-qr59, as printed on the AIMI BrainMetShare page.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/brainmetshare.html
 
 ### Breast-Cancer-Screening-DBT (BCS-DBT)
@@ -1120,7 +1120,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/breast-cancer-screening-dbt-bcs-dbt.html
 
 ### BREAST-DIAGNOSIS
@@ -1139,7 +1139,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Bloch, B., Jain, A., Jaffe, C. (2015). Data From BREAST-DIAGNOSIS (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/k9/tcia.2015.sdnrqxxr . The collection page prints the third name in lowercase (jaffe, c.); the wiki citation is Bloch, B. Nicolas, Jain, Ashali, and Jaffe, C. Carl. Follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-12-09
-- Last checked: 2026-12-09
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/breast-diagnosis.html
 
 ### Burdenko-GBM-Progression
@@ -1158,7 +1158,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy. Imaging access is governed by the NIH policy, not only by CC BY.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/burdenko-gbm-progression.html
 
 ### C4KC-KiTS
@@ -1177,7 +1177,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/c4kc-kits.html
 
 ### CBIS-DDSM
@@ -1196,7 +1196,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/cbis-ddsm.html
 
 ### CFB-GBM
@@ -1215,7 +1215,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page (10.7937/v9pn-2f72, version 4) and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-21
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/cfb-gbm.html
 
 ### CheXpert Plus
@@ -1234,7 +1234,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/chexpert-plus.html
 
 ### CMMD
@@ -1253,7 +1253,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/cmmd.html
 
 ### COCA
@@ -1272,7 +1272,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. DOI 10.71718/ge5g-ds80, as printed on the AIMI COCA page.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/coca.html
 
 ### Colorectal-Liver-Metastases
@@ -1291,7 +1291,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/colorectal-liver-metastases.html
 
 ### CPAISD
@@ -1310,7 +1310,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Umerenkov, Kudin, Peksheva, and Pavlov, CPAISD, Zenodo, https://doi.org/10.5281/zenodo.10892316
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/cpaisd.html
 
 ### CQ500
@@ -1329,7 +1329,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Chilamkurthy et al., Deep learning algorithms for detection of critical findings in head CT scans, The Lancet 2018, and the CC BY-NC-SA 4.0 license.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/cq500.html
 
 ### CT Colonography
@@ -1348,7 +1348,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ct-colonography.html
 
 ### CT-ICH
@@ -1367,7 +1367,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the PhysioNet CT-ICH record (Hssayeni et al.) for the version you download.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ct-ich.html
 
 ### CT-ORG
@@ -1386,7 +1386,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ct-org.html
 
 ### CT4Harmonization-Multicentric
@@ -1405,7 +1405,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Amirian, M., Bach, M., Jimenez del Toro, O., Aberle, C., Schaer, R., Andrearczyk, V., Maestrati, J., Flouris, K., Obmann, M., Dromain, C., Dufour, B., Poletti, P., von Tengg-Kobligk, H., Alkadhi, H., Konukoglu, E., Müller, H., Stieltjes, B., Depeursinge, A. (2025). A Multi-Centric Anthropomorphic 3D CT Phantom-Based Benchmark Dataset for Harmonization (CT4Harmonization-Multicentric) (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/m0pb-bh69 . Follow the TCIA Data Usage Policy. The page's publication citation is Amirian, M., Bach, M., Jimenez-del-Toro, O., Aberle, C., Schaer, R., Andrearczyk, V., Maestrati, J.-F., Asiain, M. M., Flouris, K., Obmann, M., Dromain, C., Dufour, B., Poletti, P.-A. A., von Tengg-Kobligk, H., Hügli, R., Kretzschmar, M., Alkadhi, H., Konukoglu, E., Müller, H., Stieltjes, B., Depeursinge, A. (2025). A Multi-Centric Anthropomorphic 3D CT Phantom-Based Benchmark Dataset for Harmonization (Version 1). arXiv. https://doi.org/10.48550/ARXIV.2507.01539 .
 - Status: VERIFIED
 - Added: 2026-11-25
-- Last checked: 2026-11-25
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ct4harmonization-multicentric.html
 
 ### Duke-Breast-Cancer-MRI
@@ -1424,7 +1424,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/duke-breast-cancer-mri.html
 
 ### EchoNet-Dynamic
@@ -1443,7 +1443,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/echonet-dynamic.html
 
 ### FDG-PET-CT-Lesions (autoPET)
@@ -1462,7 +1462,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/fdg-pet-ct-lesions-autopet.html
 
 ### Healthy-Total-Body-CTs
@@ -1481,7 +1481,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page (10.7937/nc7z-4f76, version 3) and follow the TCIA Data Usage Policy. Imaging access is governed by the NIH policy, not only by CC BY.
 - Status: VERIFIED
 - Added: 2026-10-21
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/healthy-total-body-cts.html
 
 ### INSPECT
@@ -1500,7 +1500,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/inspect.html
 
 ### ISLES'24
@@ -1519,7 +1519,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Riedel et al., ISLES'24, Zenodo. https://doi.org/10.5281/zenodo.16970401
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/isles-24.html
 
 ### IXI
@@ -1538,7 +1538,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Acknowledge the IXI dataset, https://brain-development.org/ixi-dataset/ (EPSRC GR/S21533/02).
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ixi.html
 
 ### LDCT-and-Projection-data
@@ -1557,7 +1557,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. McCollough C, Chen B, Holmes III D, Duan X, Yu Z, Yu L, Leng S, Fletcher J (2020). Low Dose CT Image and Projection Data (LDCT-and-Projection-data) (Version 8). The Cancer Imaging Archive. https://doi.org/10.7937/9npb-2637 . Also cite Moen TR et al., Medical Physics 2020, https://doi.org/10.1002/mp.14594 . Acknowledge NIBIB grants EB017095 and EB017185. Follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-11-11
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ldct-and-projection-data.html
 
 ### LERA
@@ -1576,7 +1576,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/lera.html
 
 ### LIDC-IDRI
@@ -1595,7 +1595,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/lidc-idri.html
 
 ### MAMA-MIAAI (Here We Go Again)
@@ -1614,7 +1614,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Schwarzhans et al., MAMA-MIAAI - Here We Go Again, PhysioNet version 1.0.0, DOI 10.13026/w6wc-jh81, and the MAMA-MIA paper named on that page (Garrucho et al., Scientific Data 2025). CC BY-NC-SA 4.0 requires attribution and share-alike.
 - Status: VERIFIED
 - Added: 2026-11-04
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/mama-miaai-here-we-go-again.html
 
 ### Medical Segmentation Decathlon
@@ -1633,7 +1633,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Simpson et al., A large annotated medical image dataset for the development and evaluation of segmentation algorithms (arXiv:1902.09063), and Antonelli et al., Nature Communications 2022.
 - Status: VERIFIED
 - Added: 2026-10-19
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/medical-segmentation-decathlon.html
 
 ### Merlin Abdominal CT
@@ -1652,7 +1652,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Blankemeier et al., and the Redivis DOI 10.57761/jgnb-5m88.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/merlin-abdominal-ct.html
 
 ### MIDRC
@@ -1671,7 +1671,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Acknowledge MIDRC in presentations and papers, using the wording on https://www.midrc.org/midrc-acknowledgements
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/midrc.html
 
 ### MIDRC-RICORD (1A, 1B, 1C)
@@ -1690,7 +1690,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/midrc-ricord-1a-1b-1c.html
 
 ### MIMIC-CXR
@@ -1709,7 +1709,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Johnson et al., MIMIC-CXR Database (version 2.1.0), PhysioNet. https://doi.org/10.13026/4jqj-jw95
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/mimic-cxr.html
 
 ### MRNet
@@ -1728,7 +1728,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/mrnet.html
 
 ### MURA
@@ -1747,7 +1747,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/mura.html
 
 ### NCI Imaging Data Commons
@@ -1766,7 +1766,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite IDC and the underlying collection.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/nci-imaging-data-commons.html
 
 ### NIH ChestX-ray14
@@ -1785,7 +1785,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. The terms ask you to link the NIH download site, cite Wang et al., ChestX-ray8, IEEE CVPR 2017, and acknowledge the NIH Clinical Center as the data provider.
 - Status: VERIFIED
 - Added: 2026-10-26
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/nih-chestx-ray14.html
 
 ### NLST (TCIA imaging subset)
@@ -1804,7 +1804,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy. Also cite the NLST trial when you use the cohort.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/nlst-tcia-imaging-subset.html
 
 ### NLST DICOM annotations in IDC (NLSTSeg, NLST-Sybil, TotalSegmentator-CT-Segmentations)
@@ -1823,7 +1823,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Krishnaswamy, D., Thiriveedhi, V., Pai, S., Clunie, D., Octaviano, I., Bridge, C. P., Pieper, S., Kikinis, R., Fedorov, A. (2026). DICOM-harmonized anatomy and pathology annotations for the National Lung Screening Trial cohort. Scientific Data. https://doi.org/10.1038/s41597-026-08883-9 . Also cite the Zenodo record used, IDC, and the NLST collection (https://doi.org/10.7937/TCIA.HMQ8-J677). NLSTSeg https://doi.org/10.5281/zenodo.17362625 . NLST-Sybil https://doi.org/10.5281/zenodo.15643335 . TotalSegmentator-CT-Segmentations current version (v3, published 2024-10-07) https://doi.org/10.5281/zenodo.13900142 . The article reference list cites v1 of that Zenodo concept, https://doi.org/10.5281/zenodo.8347012 . The concept DOI https://doi.org/10.5281/zenodo.8347011 resolves to the latest version. Each of those Zenodo records is CC BY 4.0.
 - Status: VERIFIED
 - Added: 2026-12-09
-- Last checked: 2026-12-09
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/nlst-dicom-annotations-in-idc-nlstseg-nlst-sybil-totalsegmentator-ct-segmentations.html
 
 ### NYU fastMRI
@@ -1842,7 +1842,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. The agreement requires citing “NYU fastMRI” and Knoll et al., Radiology: Artificial Intelligence 2020 (doi 10.1148/ryai.2020190007), plus arXiv:1811.08839.
 - Status: VERIFIED
 - Added: 2026-10-19
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/nyu-fastmri.html
 
 ### Open POCUS
@@ -1861,7 +1861,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI. The companion paper is Kumar et al., POCUS Journal 2026.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/open-pocus.html
 
 ### OpenNeuro
@@ -1880,7 +1880,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the version DOI. A HowToAcknowledge field, when present, is the authors’ requested wording. CC0 itself does not legally require attribution.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/openneuro.html
 
 ### Pancreas-CT
@@ -1899,7 +1899,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/pancreas-ct.html
 
 ### Pedi-Cranial-CT-Healthy
@@ -1918,7 +1918,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/pedi-cranial-ct-healthy.html
 
 ### Pediatric-CT-SEG
@@ -1937,7 +1937,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/pediatric-ct-seg.html
 
 ### Prostate-MRI-US-Biopsy
@@ -1956,7 +1956,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/prostate-mri-us-biopsy.html
 
 ### PROTEAS brain metastases dataset
@@ -1975,7 +1975,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Flouri et al., A longitudinal MRI dataset of brain metastases with tumor segmentations, clinical and radiomic data, Scientific Data, https://doi.org/10.1038/s41597-025-06131-0 , and the Zenodo version DOI 10.5281/zenodo.23171182. CC BY 4.0 requires attribution.
 - Status: VERIFIED
 - Added: 2026-11-04
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/proteas-brain-metastases-dataset.html
 
 ### PSMA-PET-CT-Lesions
@@ -1994,7 +1994,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/psma-pet-ct-lesions.html
 
 ### QIN-SARCOMA
@@ -2013,7 +2013,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy. Also acknowledge U01 CA154602.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/qin-sarcoma.html
 
 ### ReMIND (preoperative MRI and intraoperative ultrasound)
@@ -2032,7 +2032,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/remind-preoperative-mri-and-intraoperative-ultrasound.html
 
 ### RSNA 2022 Cervical Spine Fracture Detection
@@ -2051,7 +2051,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA 2022 cervical spine fracture competition. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-2022-cervical-spine-fracture-detection.html
 
 ### RSNA 2023 Abdominal Trauma Detection
@@ -2070,7 +2070,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA 2023 abdominal trauma competition. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-2023-abdominal-trauma-detection.html
 
 ### RSNA 2024 Lumbar Spine Degenerative Classification
@@ -2089,7 +2089,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA 2024 lumbar spine competition. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-2024-lumbar-spine-degenerative-classification.html
 
 ### RSNA Intracranial Aneurysm Detection
@@ -2108,7 +2108,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the Radiological Society of North America Intracranial Aneurysm Detection (RSNA-ICA) Dataset, July 2025. https://mira.rsna.org/dataset/7 . Also cite Correia de Verdier et al., The RSNA Intracranial Aneurysm (RSNA-ICA) Dataset, https://arxiv.org/abs/2610.01135 .
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-18
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-intracranial-aneurysm-detection.html
 
 ### RSNA Intracranial Hemorrhage Detection
@@ -2127,7 +2127,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Flanders et al., Construction of a Machine Learning Dataset through Collaboration: The RSNA 2019 Brain CT Hemorrhage Challenge. Radiology: Artificial Intelligence. https://doi.org/10.1148/ryai.2020190211
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-intracranial-hemorrhage-detection.html
 
 ### RSNA Knee Abnormality Detection (2026)
@@ -2146,7 +2146,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA 2026 Knee Abnormality Detection AI Challenge. Check the rules page for the requested wording. Challenge page: https://www.rsna.org/artificial-intelligence/ai-image-challenge/knee-mri-ai-challenge
 - Status: VERIFIED
 - Added: 2026-11-04
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-knee-abnormality-detection-2026.html
 
 ### RSNA Pneumonia Detection Challenge
@@ -2165,7 +2165,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA Pneumonia Detection Challenge and the NIH ChestX-ray paper it builds on.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-pneumonia-detection-challenge.html
 
 ### RSNA Screening Mammography Breast Cancer Detection
@@ -2184,7 +2184,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA screening mammography competition. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-screening-mammography-breast-cancer-detection.html
 
 ### RSNA-MICCAI Brain Tumor Radiogenomic Classification
@@ -2203,7 +2203,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA-MICCAI brain tumor competition and its dataset paper. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-miccai-brain-tumor-radiogenomic-classification.html
 
 ### RSNA-STR Pulmonary Embolism Detection
@@ -2222,7 +2222,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the RSNA-STR PE competition. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/rsna-str-pulmonary-embolism-detection.html
 
 ### SIIM-ACR Pneumothorax Segmentation
@@ -2241,7 +2241,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the SIIM-ACR pneumothorax segmentation challenge. Check the rules page for the requested wording.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/siim-acr-pneumothorax-segmentation.html
 
 ### Soft-tissue-Sarcoma
@@ -2260,7 +2260,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/soft-tissue-sarcoma.html
 
 ### SPADe
@@ -2279,7 +2279,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/spade.html
 
 ### Spine-Mets-CT-SEG
@@ -2298,7 +2298,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/spine-mets-ct-seg.html
 
 ### Sunnybrook Cardiac Data
@@ -2317,7 +2317,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Requested, not required by CC0. Radau et al., Evaluation Framework for Algorithms Segmenting Short Axis Cardiac MRI. The MIDAS Journal. https://midasjournal.org/browse/publication/658/
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-18
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/sunnybrook-cardiac-data.html
 
 ### TAIR Multimodal Imaging Dataset for Cerebrovascular Disease
@@ -2336,7 +2336,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Lee YZ, de Siqueira Bucci AC, Ho J, Paniagua B, Vicory J, Ravikumar S, Nagler M, Webb JB, Clipp RB. TAIR: Multimodal Imaging Dataset for Cerebrovascular Disease. 2026, v1.0, AWS Registry of Open Data.
 - Status: VERIFIED
 - Added: 2026-11-11
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/tair-multimodal-imaging-dataset-for-cerebrovascular-disease.html
 
 ### Thyroid Ultrasound Cine-clip
@@ -2355,7 +2355,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the dataset DOI or the citation block on the Redivis page, and name Stanford AIMI.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/thyroid-ultrasound-cine-clip.html
 
 ### TotalSegmentator CT dataset
@@ -2374,7 +2374,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. The record asks you to cite Wasserthal et al., TotalSegmentator, Radiology: Artificial Intelligence 2023, and the Zenodo DOI 10.5281/zenodo.22688904.
 - Status: VERIFIED
 - Added: 2026-10-19
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/totalsegmentator-ct-dataset.html
 
 ### UCSD-BMETS-Longitudinal
@@ -2393,7 +2393,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page (10.7937/5ejb-9g94) and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-21
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ucsd-bmets-longitudinal.html
 
 ### UCSF-PDGM
@@ -2412,7 +2412,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI 10.7937/tcia.bdgf-8v37 and Calabrese et al., Radiology: Artificial Intelligence 2022, and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-19
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ucsf-pdgm.html
 
 ### UPENN-GBM
@@ -2431,7 +2431,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/upenn-gbm.html
 
 ### Vestibular-Schwannoma-MC-RC
@@ -2450,7 +2450,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/vestibular-schwannoma-mc-rc.html
 
 ### Vestibular-Schwannoma-SEG
@@ -2469,7 +2469,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/vestibular-schwannoma-seg.html
 
 ### VinDr-CXR
@@ -2488,7 +2488,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite the PhysioNet record and the VinDr-CXR paper named on that page. PhysioNet also asks you to contribute code with publications that use the data.
 - Status: VERIFIED
 - Added: 2026-10-18
-- Last checked: 2026-11-11
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/vindr-cxr.html
 
 ### WAW-TACE-2
@@ -2507,6 +2507,6 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Citation: Yes. Cite Wojtczak, Z., Pierzkała, K., Tsevegmed, B., Łuczak, J., Gibiński, K., Krzysztof, L., Krzysztof, K., Jan, S., Wróblewsk, T., Katarzyna, M., Nyckowski, P., and Bartnik, K. (2026). WAW-TACE-2: A Multiparametric MRI Dataset of Hepatocellular Carcinoma with Tumor Segmentations and Outcomes after Chemoembolization [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24542854 . That wording is the citation Zenodo generates for this version. Several creator names are stored given-name first, and the surname Wróblewsk is truncated on the record, so the initials are not a clean family-name list. CC BY-NC 4.0 requires attribution and does not allow commercial use. The record text also says to cite the associated dataset publication. This version does not link one.
 - Status: VERIFIED
 - Added: 2026-12-02
-- Last checked: 2026-12-02
+- Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/waw-tace-2.html
 
