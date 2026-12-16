@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 71 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-14; dataset list last updated 2026-12-14.
+> Hounsfield Lab is a directory of 71 open-source medical AI software tools and 80 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-14; dataset list last updated 2026-12-16.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -2016,6 +2016,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/qin-sarcoma.html
 
+### RCC-AID (Renal Cell Carcinoma AI Dataset)
+- What it is: Renal cell carcinoma with CT segmentations. 129 annotated CT scans from 91 patients (85 clear cell, 26 papillary, 18 chromophobe) from TCGA-KIRC, TCGA-KIRP, and TCGA-KICH. Voxel labels are kidney, tumor, and cyst. Contrast phase is annotated. Metadata includes RCC subtype and TCIA series IDs
+- Source: https://zenodo.org/records/20719257
+- Area: body
+- Modality: CT
+- Normals included: no
+- Format: NIfTI
+- Size: Zenodo Version 2.0.0: images.zip 4.1 GB, labels.zip 4.1 MB, metadata.csv 72.9 kB, manifest.tcia 8.6 kB
+- License: CC BY 4.0 for segmentation annotations; CC BY 3.0 for images and metadata derived from TCIA source collections
+- Commercial use allowed: yes
+- Access: open
+- How to access: Public, free download. The Zenodo record (no account) is NIfTI (.nii.gz) images and masks, plus metadata.csv and a manifest.tcia that pulls the original DICOM from TCIA with the NBIA Data Retriever. The IDC DICOM SEG version (October 2026, release v25) links those annotations to the source DICOM: https://portal.imaging.datacommons.cancer.gov/analysis_results/rcc_aid/ (https://doi.org/10.5281/zenodo.22284133).
+- Limitations: Version 2.0.0 (2026-06-16) removed scans whose DICOM to NIfTI conversion failed in version 1 (version 1 had 142 CT scans from 101 patients). Annotations cover only a subset of TCGA kidney CT. Not healthy kidneys. The Zenodo release is NIfTI, not DICOM. IDC stores the same annotations as DICOM SEG and codes the segments as kidney, mass, and cyst. A different kidney tumor collection is C4KC-KiTS.
+- Citation: Yes. de Boer, S., Häntze, H., Ziegelmayer, S., Russo, T., van Ginneken, B., Prokop, M., Bressem, K., & Hering, A. (2026). RCC-AID: Renal Cell Carcinoma AI Dataset for Medical Imaging Research (Version 2.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.20719257 . That DOI is Version 2.0.0. The concept DOI for all versions is https://doi.org/10.5281/zenodo.19630297 . The Zenodo page also asks for the MELBA paper (https://doi.org/10.59275/j.melba.2026-2dg2) and the TCGA-KIRC, TCGA-KIRP, and TCGA-KICH collection citations.
+- Status: VERIFIED
+- Added: 2026-12-16
+- Last checked: 2026-12-16
+- Page: https://hounsfieldlab.com/datasets/rcc-aid-renal-cell-carcinoma-ai-dataset.html
+
 ### ReMIND (preoperative MRI and intraoperative ultrasound)
 - What it is: Brain tumors treated with resection, including intraoperative ultrasound
 - Source: https://www.cancerimagingarchive.net/collection/remind/
@@ -2396,6 +2415,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ucsd-bmets-longitudinal.html
 
+### UCSD-VS-Longitudinal (University of California San Diego Longitudinal Vestibular Schwannoma Dataset)
+- What it is: Vestibular schwannoma (benign). 191 subjects and 570 studies, each with 2 to 4 consecutive MRI time points. Longitudinal multimodal MRI, including T1 post-contrast, with tumor segmentations. Management includes observation, radiotherapy, surgery, and combined treatment. Second expert annotations for 38 subjects (118 examinations) support inter-reader variability. A clinical TSV covers demographics, treatment, follow-up, and diagnosis. Version 2 (2026-12-16) expands the clinical metadata with presenting symptoms, treatment timing, interval tumor changes, and neighborhood-level socioeconomic variables
+- Source: https://www.cancerimagingarchive.net/collection/ucsd-vs-longitudinal/
+- Area: neuro
+- Modality: MR
+- Normals included: no
+- Format: NIfTI
+- Size: 191 subjects; 570 studies; about 40 GB
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Public, free download from TCIA. Open the collection page and use the download control in the Data Access table. A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use. Images, segmentations, and the second-expert annotations are NIfTI and require the IBM Aspera Connect plugin. The clinical TSV, imaging acquisition TSV, and data dictionary are separate small downloads on the same table.
+- Limitations: NIfTI, not DICOM. Converted from DICOM with dcm2niix and kept in native space, with no atlas registration. Images were defaced. Benign tumor cohort from a single institution (UCSD), not healthy controls. Sequence coverage varies; every examination has a post-contrast T1, which is the segmentation reference. The Version 2 notes include one histologically confirmed mimic. This is a different collection from Vestibular-Schwannoma-SEG and Vestibular-Schwannoma-MC-RC.
+- Citation: Yes. Nguyen, U., Correia de Verdier, M., Saluja, R., Schulte, J., Brandel, M., Suresh, K., Farid, N., Rudie, J. (2026). The University of California San Diego Longitudinal Vestibular Schwannoma Dataset (UCSD-VS-Longitudinal) (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/wefa-cp23 . Also follow the TCIA Data Usage Policy.
+- Status: VERIFIED
+- Added: 2026-12-16
+- Last checked: 2026-12-16
+- Page: https://hounsfieldlab.com/datasets/ucsd-vs-longitudinal-university-of-california-san-diego-longitudinal-vestibular-schwannoma-dataset.html
+
 ### UCSF-PDGM
 - What it is: Preoperative diffuse glioma (WHO grade 2–4) on a standardized 3T protocol, with IDH and MGMT status, BraTS-style tumor segmentations, and diffusion and ASL perfusion
 - Source: https://www.cancerimagingarchive.net/collection/ucsf-pdgm/
@@ -2446,7 +2484,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use allowed: yes
 - Access: open
 - How to access: Open the collection page and use the download control in the Data Access table (TCIA Data Retriever or Aspera, whichever that row names). A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use.
-- Limitations: Disease cohort only. Not every time point has both T1 and T2. This is a different collection from Vestibular-Schwannoma-SEG.
+- Limitations: Disease cohort only. Not every time point has both T1 and T2. This is a different collection from Vestibular-Schwannoma-SEG. A longitudinal UCSD NIfTI collection is UCSD-VS-Longitudinal.
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
@@ -2465,7 +2503,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use allowed: yes
 - Access: open
 - How to access: Open the collection page and use the download control in the Data Access table (TCIA Data Retriever or Aspera, whichever that row names). A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use.
-- Limitations: Single-center radiosurgery cohort (contrast T1 and related RT structures), not a diagnostic screening set and not healthy controls. A separate multi-center set is Vestibular-Schwannoma-MC-RC.
+- Limitations: Single-center radiosurgery cohort (contrast T1 and related RT structures), not a diagnostic screening set and not healthy controls. A separate multi-center set is Vestibular-Schwannoma-MC-RC. A longitudinal UCSD NIfTI collection is UCSD-VS-Longitudinal.
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
