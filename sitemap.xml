@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://hounsfieldlab.com/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://hounsfieldlab.com/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://hounsfieldlab.com/directory.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://hounsfieldlab.com/pipeline-orthanc-mercure.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/about.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/suggest.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -132,6 +132,7 @@
 <url><loc>https://hounsfieldlab.com/datasets/proteas-brain-metastases-dataset.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/psma-pet-ct-lesions.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/qin-sarcoma.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/rcc-aid-renal-cell-carcinoma-ai-dataset.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/remind-preoperative-mri-and-intraoperative-ultrasound.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/rsna-2022-cervical-spine-fracture-detection.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/rsna-2023-abdominal-trauma-detection.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -152,10 +153,11 @@
 <url><loc>https://hounsfieldlab.com/datasets/thyroid-ultrasound-cine-clip.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/totalsegmentator-ct-dataset.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/ucsd-bmets-longitudinal.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/ucsd-vs-longitudinal-university-of-california-san-diego-longitudinal-vestibular-schwannoma-dataset.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/ucsf-pdgm.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/upenn-gbm.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/vestibular-schwannoma-mc-rc.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://hounsfieldlab.com/datasets/vestibular-schwannoma-seg.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/vestibular-schwannoma-mc-rc.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://hounsfieldlab.com/datasets/vestibular-schwannoma-seg.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/vindr-cxr.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets/waw-tace-2.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
