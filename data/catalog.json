@@ -231,7 +231,7 @@
    "license_note": "Repo LICENSE is the GNU Affero GPL v3 (README: AGPL-3.0-only). The README says AImageLab can agree a separate licence case by case for uses the AGPL does not fit, such as shipping it inside a closed product. Processors that call nnInteractive use its official checkpoint, which is CC BY-NC-SA 4.0 (non-commercial). New project (first commit November 2026); the paper is a preprint and has not been peer reviewed. Development needs Node, pnpm, uv and Docker Compose.",
    "commercial": "Copyleft",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "AImageLab, University of Modena and Reggio Emilia",
    "urls": [
     "https://github.com/AImageLab-zip/yggdrasil4",
@@ -249,7 +249,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-07",
+   "last_push_utc": "2026-12-17",
    "maintainer": "DKFZ (MIC)",
    "urls": [
     "https://github.com/MIC-DKFZ/nnUNet"
@@ -266,7 +266,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-02",
+   "last_push_utc": "2026-12-16",
    "maintainer": "J. Wasserthal",
    "urls": [
     "https://github.com/wasserth/TotalSegmentator"
@@ -356,7 +356,7 @@
    "license_note": "Repo LICENSE is Apache-2.0, and the README states the free model weights (Hugging Face amine0110/fennecseg, not gated) are Apache-2.0 too. Premium models (currently limbs28, arm, hand, leg and foot bones) are in gated Hugging Face repos under a commercial license by agreement with PYCAD and are not covered by this listing. The free models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default, and organs9 does the same for brain, bladder and prostate only (--min-mm3 0 turns this off). Paper: arXiv 2611.38223 (Nov 27, 2026); ribs26 and the later models were released after the paper and benchmarked on the same test split.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-16",
    "maintainer": "PYCAD (Mohammed El Amine Mokhtari, Nour Islam Mokhtari)",
    "urls": [
     "https://github.com/pycadd/FennecSeg",
@@ -447,7 +447,7 @@
    "license_note": "Repo LICENSE is Apache-2.0, but the README states the official model checkpoint (Hugging Face MIC-DKFZ/nnInteractive, about 400 MB) is CC BY-NC-SA 4.0, so the released weights are for non-commercial use. Local inference needs PyTorch and an NVIDIA GPU (10 GB VRAM recommended); the separate nninteractive-client package runs without a GPU against a remote server. Paper: Isensee, Rokuss, Kr\u00e4mer et al., arXiv 2503.08373 (2025).",
    "commercial": "Non-commercial",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "DKFZ Division of Medical Image Computing (MIC-DKFZ)",
    "urls": [
     "https://github.com/MIC-DKFZ/nnInteractive",
@@ -520,7 +520,7 @@
    "license_note": "Repo LICENSE.txt is the FreeSurfer Software License Agreement v1.0 (MGH), a custom license.",
    "commercial": "Verify",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-08",
+   "last_push_utc": "2026-12-17",
    "maintainer": "MGH Martinos Center",
    "urls": [
     "https://github.com/freesurfer/freesurfer"
@@ -537,7 +537,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-11",
+   "last_push_utc": "2026-12-16",
    "maintainer": "NiPreps",
    "urls": [
     "https://github.com/nipreps/fmriprep"
@@ -554,7 +554,7 @@
    "license_note": "Repo LICENSE is BSD 3-clause unless individual files say otherwise.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-16",
    "maintainer": "DIPY team",
    "urls": [
     "https://github.com/dipy/dipy"
@@ -571,7 +571,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "nilearn",
    "urls": [
     "https://github.com/nilearn/nilearn"
@@ -588,7 +588,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-11",
+   "last_push_utc": "2026-12-17",
    "maintainer": "ANTsX",
    "urls": [
     "https://github.com/ANTsX/ANTsPy"
@@ -657,7 +657,7 @@
    "license_note": "Repo License.txt describes a BSD-style license with Slicer-specific extensions.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-14",
    "maintainer": "Slicer community",
    "urls": [
     "https://github.com/Slicer/Slicer"
@@ -674,7 +674,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-17",
    "maintainer": "OHIF",
    "urls": [
     "https://github.com/OHIF/Viewers"
@@ -691,7 +691,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "Insight Software Consortium",
    "urls": [
     "https://github.com/InsightSoftwareConsortium/ITK"
@@ -759,7 +759,7 @@
    "license_note": "COPYRIGHT file is a BSD-style license from OFFIS e.V.; some bundled parts carry other notices.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-17",
    "maintainer": "OFFIS",
    "urls": [
     "https://github.com/DCMTK/dcmtk"
@@ -776,7 +776,7 @@
    "license_note": "",
    "commercial": "Copyleft",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-15",
    "maintainer": "Orthanc team",
    "urls": [
     "https://github.com/orthanc-server/orthanc-builder"
@@ -810,7 +810,7 @@
    "license_note": "",
    "commercial": "Copyleft",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "DKFZ",
    "urls": [
     "https://github.com/kaapana/kaapana"
@@ -895,7 +895,7 @@
    "license_note": "",
    "commercial": "Copyleft",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-09",
+   "last_push_utc": "2026-12-17",
    "maintainer": "QuPath team",
    "urls": [
     "https://github.com/qupath/qupath"
@@ -980,7 +980,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "HAPI FHIR",
    "urls": [
     "https://github.com/hapifhir/hapi-fhir"
@@ -1014,7 +1014,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-11-23",
+   "last_push_utc": "2026-12-15",
    "maintainer": "MIT LCP",
    "urls": [
     "https://github.com/MIT-LCP/mimic-code"
@@ -1223,7 +1223,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-14",
+   "last_push_utc": "2026-12-17",
    "maintainer": "SimpleITK / Insight Software Consortium",
    "urls": [
     "https://github.com/SimpleITK/SimpleITK"
@@ -1240,7 +1240,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-17",
    "maintainer": "Cornerstone.js / OHIF",
    "urls": [
     "https://github.com/cornerstonejs/cornerstone3D"
