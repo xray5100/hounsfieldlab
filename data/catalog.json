@@ -350,10 +350,10 @@
    "slug": "fennecseg",
    "group": "Segmentation & frameworks",
    "category": "Segmentation",
-   "modality_specialty": "Radiology: CT (abdomen, thorax, vessels, spine, ribs, skeleton, muscles, other organs)",
-   "what_it_does": "Compact 3D CT segmentation models, one small residual-encoder U-Net per group of structures. Eight free models: abdomen14 (14 abdominal organs and vessels), thorax7 (five lung lobes, trachea, heart), vessels14, spine26 (C1 to L6 and sacrum), ribs26 (24 ribs, sternum, costal cartilages), skeleton11, muscles10 and organs9 (brain, spinal cord, thyroid, bowel, bladder, prostate, kidney cysts). Runs on the GPU without TotalSegmentator or nnU-Net installed; reads NIfTI, DICOM series, NRRD or MHA at any spacing and orientation, writes labels on the input grid, can emit TotalSegmentator label ids, and loads versioned models by name from Hugging Face. A 3D Slicer extension (SlicerFennecSeg) runs the same models. On the 109-scan TotalSegmentator v3 test split the authors report Dice within 0.005 of TotalSegmentator v3.1 for abdomen, thorax and spine at about 1.1 to 1.2 s per scan on an RTX 4070; the later models trail it slightly (organs9 0.724 vs 0.787)",
+   "modality_specialty": "Radiology: CT (abdomen, thorax, vessels, spine, ribs, skeleton, muscles, limb bones, other organs)",
+   "what_it_does": "Compact 3D CT segmentation models, one small residual-encoder U-Net per group of structures. Nine free models: abdomen14 (14 abdominal organs and vessels), thorax7 (five lung lobes, trachea, heart), vessels14, spine26 (C1 to L6 and sacrum), ribs26 (24 ribs, sternum, costal cartilages), skeleton11, muscles10, organs9 (brain, spinal cord, thyroid, bowel, bladder, prostate, kidney cysts) and limbs28 (arm, hand, leg and foot bones; free since 2026-12-16). Since 2026-12-13, fennecseg estimate (FennecLens) estimates age, sex, weight and height from an adult CT using measurements from five of the models. Runs on the GPU without TotalSegmentator or nnU-Net installed; reads NIfTI, DICOM series, NRRD or MHA at any spacing and orientation, writes labels on the input grid, can emit TotalSegmentator label ids, and loads versioned models by name from Hugging Face. A 3D Slicer extension (SlicerFennecSeg) runs the same models. On the 109-scan TotalSegmentator v3 test split the authors report Dice within 0.005 of TotalSegmentator v3.1 for abdomen, thorax and spine at about 1.1 to 1.2 s per scan on an RTX 4070; the later models trail it slightly (organs9 0.724 vs 0.787)",
    "license": "Apache-2.0 (code and free models)",
-   "license_note": "Repo LICENSE is Apache-2.0, and the README states the free model weights (Hugging Face amine0110/fennecseg, not gated) are Apache-2.0 too. Premium models (currently limbs28, arm, hand, leg and foot bones) are in gated Hugging Face repos under a commercial license by agreement with PYCAD and are not covered by this listing. The free models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023). The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default, and organs9 does the same for brain, bladder and prostate only (--min-mm3 0 turns this off). Paper: arXiv 2611.38223 (Nov 27, 2026); ribs26 and the later models were released after the paper and benchmarked on the same test split.",
+   "license_note": "Repo LICENSE is Apache-2.0, and the README states that the code and all model weights (Hugging Face amine0110/fennecseg, not gated) are Apache-2.0. limbs28 (arm, hand, leg and foot bones) was a gated premium model under a commercial license until December 2026; since 2026-12-16 it is free in the same repository under Apache-2.0. The free models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023); limbs28 is also trained on ENHANCE.PET 1.6k, and FennecLens on age, sex, weight and height from ten TCIA collections. The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default, and organs9 does the same for brain, bladder and prostate only (--min-mm3 0 turns this off). FennecLens (lens 0.2.0) is for adults only; on datasets it never saw, the README reports mean errors of 7.7 years for age, 10.3 kg for weight and 6.9 cm for height, and sex correct in 89% of scans. Paper: arXiv 2611.38223 (Nov 27, 2026); ribs26 and the later models were released after the paper.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
    "last_push_utc": "2026-12-16",
@@ -442,9 +442,9 @@
    "group": "Segmentation & frameworks",
    "category": "Segmentation",
    "modality_specialty": "3D imaging (CT, MRI, PET and other volumetric modalities)",
-   "what_it_does": "3D promptable (interactive) segmentation from the nnU-Net team at DKFZ: points, scribbles, bounding boxes and lasso prompts drawn on 2D slices produce full 3D masks of any structure. Trained on more than 120 diverse 3D datasets; won first place in the CVPR 2025 Challenge on Interactive 3D Segmentation. Ships as a Python backend with an official napari plugin and MITK integration, plus community 3D Slicer, ITK-SNAP and OHIF integrations, and an HTTP inference server (Docker image) so a GPU-less workstation can drive a remote GPU",
+   "what_it_does": "3D promptable (interactive) segmentation from the nnU-Net team at DKFZ: points, scribbles, bounding boxes and lasso prompts drawn on 2D slices produce full 3D masks of any structure. The default model since 2026-12-16 is nnInteractive v2.0, which the README says was trained on 221 datasets (the original model was trained on more than 120); won first place in the CVPR 2025 Challenge on Interactive 3D Segmentation. Ships as a Python backend with an official napari plugin and MITK integration, plus community 3D Slicer, ITK-SNAP and OHIF integrations, and an HTTP inference server (Docker image) so a GPU-less workstation can drive a remote GPU",
    "license": "Apache-2.0 (code); CC BY-NC-SA 4.0 (weights)",
-   "license_note": "Repo LICENSE is Apache-2.0, but the README states the official model checkpoint (Hugging Face MIC-DKFZ/nnInteractive, about 400 MB) is CC BY-NC-SA 4.0, so the released weights are for non-commercial use. Local inference needs PyTorch and an NVIDIA GPU (10 GB VRAM recommended); the separate nninteractive-client package runs without a GPU against a remote server. Paper: Isensee, Rokuss, Kr\u00e4mer et al., arXiv 2503.08373 (2025).",
+   "license_note": "Repo LICENSE is Apache-2.0, but the README states the official model checkpoint (Hugging Face MIC-DKFZ/nnInteractive, about 400 MB) is CC BY-NC-SA 4.0, so the released weights are for non-commercial use. The v2.0 weights added on 2026-12-15 are also CC BY-NC-SA 4.0. Local inference needs PyTorch and an NVIDIA GPU (10 GB VRAM recommended); the separate nninteractive-client package runs without a GPU against a remote server. Paper: Isensee, Rokuss, Kr\u00e4mer et al., arXiv 2503.08373 (2025).",
    "commercial": "Non-commercial",
    "maintenance": "Maintained",
    "last_push_utc": "2026-12-17",
@@ -1244,6 +1244,63 @@
    "maintainer": "Cornerstone.js / OHIF",
    "urls": [
     "https://github.com/cornerstonejs/cornerstone3D"
+   ]
+  },
+  {
+   "name": "Segmento",
+   "slug": "segmento",
+   "group": "Segmentation & frameworks",
+   "category": "Segmentation",
+   "modality_specialty": "3D biomedical imaging (CT, MRI and other volumetric modalities; human and non-human)",
+   "what_it_does": "Training-free, in-context multi-label segmentation of 3D volumes from MIT CSAIL and MGH. You give it a context set of a few annotated volumes (dense masks or scribbles) and it segments the same labels in new volumes without fine-tuning, including structures and modalities not seen in training. Reads NIfTI, MGH or NRRD, which may differ in orientation and spacing, and writes the prediction on the target's voxel grid. The weights (94.6M parameters, 378 MB) download from Hugging Face on first use; an in-browser demo runs ONNX versions of the model on the project page. The authors report higher average Dice than in-context segmentation baselines across 13 datasets unseen during training",
+   "license": "Apache-2.0 (code and weights)",
+   "license_note": "Repo LICENSE is Apache-2.0 (also declared in pyproject.toml), and the Hugging Face weights (halleewong/segmento) are tagged apache-2.0 and not gated. By default the prediction keeps only the k largest connected components of each label, where k is the most components seen in the context set (cc_filter). Whether an image is CT, which sets the intensity clipping, is detected from the first volume and can be overridden. Paper: Wong et al., arXiv 2612.18696 (preprint, 2026-12-11); code and weights published 2026-12-14.",
+   "commercial": "Permissive",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-16",
+   "maintainer": "MIT CSAIL and Massachusetts General Hospital (Wong, Chollet, Dey, Hoopes, Guttag, Dalca)",
+   "urls": [
+    "https://github.com/halleewong/Segmento",
+    "https://huggingface.co/halleewong/segmento",
+    "https://segmento.csail.mit.edu",
+    "https://arxiv.org/abs/2612.18696"
+   ]
+  },
+  {
+   "name": "LesionParse",
+   "slug": "lesionparse",
+   "group": "Segmentation & frameworks",
+   "category": "Segmentation",
+   "modality_specialty": "Radiology: CT (lesion segmentation)",
+   "what_it_does": "3D vision-language model for semantic lesion segmentation in CT from Microsoft, Providence and DKFZ. Ask for a finding or an organ (for example 'liver lesion' or 'kidney') and it returns one mask with all matching lesions plus a text answer. It was trained on 21.7K annotated CT volumes and 315K CT-report pairs from 70K cancer patients, building on VoxTell. Command-line (lesionparse-predict) and Python inference; weights download on first use. The authors report state-of-the-art results on seven held-out CT cohorts (+9.8 mean Dice over the previous best model)",
+   "license": "Apache-2.0 (code); CC BY-NC-SA 4.0 (weights)",
+   "license_note": "Repo LICENSE is Apache-2.0; the README and the Hugging Face model card (prov-lesionparse/LesionParse) state the weights are CC BY-NC-SA 4.0, so they are for non-commercial use. The model is initialized from VoxTell, whose weights are also CC BY-NC-SA 4.0. It does semantic, not instance, segmentation: a prompt such as 'the largest liver lesion' still returns all liver lesions, and it is not made for grounding individual report findings. Needs an NVIDIA GPU with 16 GB (12 GB with --low-memory). The README says it is a research model, not a medical device. Paper: Rokuss et al., arXiv 2612.19815 (preprint, 2026-12-12).",
+   "commercial": "Non-commercial",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-15",
+   "maintainer": "Microsoft, Providence and DKFZ (Rokuss et al.)",
+   "urls": [
+    "https://github.com/prov-lesionparse/LesionParse",
+    "https://huggingface.co/prov-lesionparse/LesionParse",
+    "https://arxiv.org/abs/2612.19815"
+   ]
+  },
+  {
+   "name": "OHIF-AI",
+   "slug": "ohif-ai",
+   "group": "Viewers & toolkits",
+   "category": "Viewer (web)",
+   "modality_specialty": "Radiology DICOM (CT, MRI); DICOM SEG output",
+   "what_it_does": "Open-source extension of the OHIF Viewer from CCI Bonn that adds interactive AI segmentation and report generation in the browser. Segmentation uses visual prompts (points, scribbles, lassos, bounding boxes) with nnInteractive, SAM2, MedSAM2 or SAM3, or text prompts with VoxTell, with live inference and 3D propagation; brush and eraser tools refine results. Report generation uses local MedGemma, provider APIs (Gemini, GPT, Claude), the Hugging Face inference router, or a self-hosted OpenAI-compatible server such as vLLM. Runs with Docker Compose, MONAI Label as the inference server and an NVIDIA GPU. Several browsers can share one nnInteractive model through lease tokens and a GPU lock",
+   "license": "Apache-2.0 (code); model weights under their own licenses",
+   "license_note": "Repo LICENSE is Apache-2.0. The segmentation and report models it downloads keep their own terms: nnInteractive weights are CC BY-NC-SA 4.0 (non-commercial), VoxTell weights are CC BY-NC-SA 4.0, MedSAM2 is CC BY-SA 4.0, SAM2 is Apache-2.0, SAM3 uses Meta's SAM License, and MedGemma uses Google's Health AI Developer Foundations terms. Report generation through provider APIs sends image data to an outside service, so check that before using it with clinical images. Needs Docker, the NVIDIA Container Toolkit and CUDA 12.6. Paper: Cho et al., Promptable interactive segmentation for 3D tumour delineation, arXiv 2612.19190 (2026-12-10), which reports nnInteractive as the best of the compared models after one prompt.",
+   "commercial": "Verify",
+   "maintenance": "Maintained",
+   "last_push_utc": "2026-12-17",
+   "maintainer": "Cancer Imaging and AI Lab (CCI Bonn)",
+   "urls": [
+    "https://github.com/CCI-Bonn/OHIF-AI",
+    "https://arxiv.org/abs/2612.19190"
    ]
   }
  ]
