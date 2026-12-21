@@ -67,7 +67,7 @@ LIC = {
  "NV-Segment-CT": ("Apache-2.0 (code); NVIDIA Open Model License (weights)","Verify","Hugging Face LICENSE applies Apache-2.0 to every file except the weights. Weights (model.pt is 872 MB) are under the NVIDIA Open Model License, which says the models are commercially usable; it is a custom license, not an OSI license (https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/, last modified October 24, 2025). The model card limits use to research and says it is not for clinical use. Inference expects a CUDA GPU (Ampere or Hopper). NV-Segment-CTMR is a different, non-commercial model and is not this listing."),
 }
 
-SPDX = {"Apache-2.0","MIT","BSD-3-Clause","GPL-2.0","GPL-3.0","AGPL-3.0","ECL-2.0"}
+SPDX = {"Apache-2.0","MIT","BSD-3-Clause","GPL-2.0","GPL-3.0","LGPL-3.0","AGPL-3.0","ECL-2.0"}
 def lic_url(l):
     k=l.split(' ')[0]
     if k in SPDX: return f"https://spdx.org/licenses/{k}.html"
@@ -116,7 +116,7 @@ def head(title, desc, path, root, og_img="assets/og.png", extra=""):
     url=f"{SITE_URL}/{path}"
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="LpZ3OvHdRFVQAlJ5GIwsO6LPgXwDeOhBBG9iZz2kFro" />
-<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE_URL}/llms.txt">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Hounsfield Lab"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE_URL}/{og_img}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{SITE_URL}/{og_img}">
 <link rel="icon" href="{root}assets/logo.svg" type="image/svg+xml"><link rel="icon" href="{root}assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png"><meta name="theme-color" content="#0b2e6b">{extra}<link rel="stylesheet" href="{root}assets/style.css"></head><body data-root="{root}">
@@ -284,17 +284,17 @@ def ds_card(d):
 
 # Related tools for a dataset, by area and file format. A tool with a modality set only
 # relates to datasets that include one of those modalities.
-AREA_TOOLS = {"neuro":["hd-bet","fastsurfer","freesurfer","brainchop","neuro-vl","dcm2niix"],
- "chest":["torchxrayvision","cxas","chexagent","medrax","pillar-0","totalsegmentator","nv-segment-ct","lingsante-3-1-air-vl","ctlink"],
- "body":["totalsegmentator","nv-segment-ct","impact-seg","fennecseg","merlin","pillar-0","nnu-net"],
- "msk":["totalsegmentator","totalspineseg","nv-segment-ct","nnu-net","3d-slicer"],
+AREA_TOOLS = {"neuro":["hd-bet","fastsurfer","freesurfer","brainchop","neuro-vl","segmento","nninteractive","dcm2niix"],
+ "chest":["torchxrayvision","cxas","chexagent","medrax","pillar-0","totalsegmentator","nv-segment-ct","lingsante-3-1-air-vl","ctlink","lesionparse","holoct","segmento"],
+ "body":["totalsegmentator","nv-segment-ct","impact-seg","fennecseg","lesionparse","holoct","segmento","nninteractive","merlin","pillar-0","nnu-net"],
+ "msk":["totalsegmentator","totalspineseg","nv-segment-ct","segmento","nninteractive","nnu-net","3d-slicer"],
  "breast":["pillar-0","nnu-net","3d-slicer"],
  "nuclear medicine":["totalsegmentator","nv-segment-ct","nnu-net","3d-slicer"],
  "ultrasound":["monai","monai-label","3d-slicer"],
  "cardiac":["monai","nnu-net","3d-slicer"]}
-FORMAT_TOOLS = {"DICOM":["pydicom","highdicom","pynetdicom","ohif-viewer","orthanc"],"NIfTI":["torchio","simpleitk","itk"]}
+FORMAT_TOOLS = {"DICOM":["pydicom","highdicom","pynetdicom","ohif-viewer","ohif-ai","yggdrasil","orthanc"],"NIfTI":["torchio","simpleitk","itk","yggdrasil"]}
 TOOL_MODS = {"hd-bet":{"MR"},"fastsurfer":{"MR"},"freesurfer":{"MR"},"brainchop":{"MR"},"dcm2niix":{"MR","CT"},
- "torchxrayvision":{"DX","CR"},"chexagent":{"DX","CR"},"medrax":{"DX","CR"},"pillar-0":{"CT","MR"},"merlin":{"CT"},"totalsegmentator":{"CT","MR"},"totalspineseg":{"CT","MR"},"nv-segment-ct":{"CT"},"holoct":{"CT"},"cxas":{"DX","CR"},"neuro-vl":{"CT","MR"},"lingsante-3-1-air-vl":{"DX","CR"},"impact-seg":{"CT","MR"},"fennecseg":{"CT"},"ctlink":{"CT"}}
+ "torchxrayvision":{"DX","CR"},"chexagent":{"DX","CR"},"medrax":{"DX","CR"},"pillar-0":{"CT","MR"},"merlin":{"CT"},"totalsegmentator":{"CT","MR"},"totalspineseg":{"CT","MR"},"nv-segment-ct":{"CT"},"holoct":{"CT"},"cxas":{"DX","CR"},"neuro-vl":{"CT","MR"},"lingsante-3-1-air-vl":{"DX","CR"},"impact-seg":{"CT","MR"},"fennecseg":{"CT"},"ctlink":{"CT"},"segmento":{"CT","MR"},"lesionparse":{"CT"},"nninteractive":{"CT","MR"}}
 TOOL_SLUGS = set()
 
 def tools_for_dataset(d):

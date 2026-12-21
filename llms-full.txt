@@ -36,7 +36,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/YalaLab/pillar-finetune, https://huggingface.co/collections/YalaLab/pillar-0
 - Page: https://hounsfieldlab.com/tools/pillar-0.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), BREAST-DIAGNOSIS, C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG
+- Related datasets: BREAST-DIAGNOSIS, Duke-Breast-Cancer-MRI, LIDC-IDRI, MAMA-MIAAI (Here We Go Again), MIDRC-RICORD (1A, 1B, 1C), NLST (TCIA imaging subset)
 
 ### Pillar-0 pretraining
 - What it is: Vision-language pretraining code for Pillar-0
@@ -78,7 +78,6 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/StanfordMIMI/Merlin
 - Page: https://hounsfieldlab.com/tools/merlin.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 
 ### MedGemma
 - What it is: Google's open medical model family. MedGemma 2 (Dec 3, 2026), built on Gemma 4, comes as a 4B multimodal model (E4B, 128K context, also transcribes medical audio) and a 26B mixture-of-experts model (about 4B active parameters, 256K context), with native tool calling for FHIR, SQL and Python, grounded answers from supplied sources, and long-record EHR reading; it takes 2D images and CT/MRI as ordered slices. MedGemma 1.5 4B stays available and Google still recommends it for some image classification tasks. The GitHub repo has notebooks, fine-tuning and deployment code
@@ -192,6 +191,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/alibaba-damo-academy/HoloCT, https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-4B, https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-8B
 - Page: https://hounsfieldlab.com/tools/holoct.html
+- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 
 ### Neuro-VL
 - What it is: Neuroimaging vision-language model (Neuro-VL-8B-Thinking, Qwen3-8B language model with an HLIP visual encoder) that reads complete MRI and CT exams, converses about findings, drafts reports with reasoning traces and compares serial exams; trained on nearly 1 million clinical neuroimaging studies from 450,000 patients; released with the NeuroBench benchmark
@@ -237,7 +237,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/Project-MONAI/MONAI
 - Page: https://hounsfieldlab.com/tools/monai.html
-- Related datasets: B-mode-and-CEUS-Liver, Prostate-MRI-US-Biopsy, ReMIND (preoperative MRI and intraoperative ultrasound), Sunnybrook Cardiac Data, COCA, EchoNet-Dynamic
+- Related datasets: B-mode-and-CEUS-Liver, Prostate-MRI-US-Biopsy, Sunnybrook Cardiac Data, COCA, EchoNet-Dynamic, Open POCUS
 
 ### MONAI Label
 - What it is: AI-assisted image labeling and active learning; integrates with 3D Slicer and OHIF
@@ -252,7 +252,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/Project-MONAI/MONAILabel
 - Page: https://hounsfieldlab.com/tools/monai-label.html
-- Related datasets: B-mode-and-CEUS-Liver, Prostate-MRI-US-Biopsy, EchoNet-Dynamic, Open POCUS, Thyroid Ultrasound Cine-clip
+- Related datasets: B-mode-and-CEUS-Liver, EchoNet-Dynamic, Open POCUS, Thyroid Ultrasound Cine-clip
 
 ### Yggdrasil
 - What it is: Self-hosted web platform from AImageLab (University of Modena and Reggio Emilia) to collect, view, annotate and export 2D and 3D medical images. Files are de-identified and encrypted in the browser, so the server stores only ciphertext. A versioned project manifest sets modalities, annotation tasks and reading guides; the viewer is built on Cornerstone3D; exports include DICOM SEG, NIfTI and nnU-Net layouts. Algorithms can join a project as annotators through a processor SDK, with nnInteractive-assisted, SAM click, defacing and captioning processors in the repository. Its authors used it for a reader study comparing automated and expert segmentation on 360 scans (arXiv 2612.04626)
@@ -267,6 +267,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/AImageLab-zip/yggdrasil4, https://arxiv.org/abs/2612.04626
 - Page: https://hounsfieldlab.com/tools/yggdrasil.html
+- Related datasets: MAMA-MIAAI (Here We Go Again)
 
 ### nnU-Net
 - What it is: Self-configuring segmentation framework
@@ -280,7 +281,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/MIC-DKFZ/nnUNet
 - Page: https://hounsfieldlab.com/tools/nnu-net.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, C4KC-KiTS, CBIS-DDSM, CMMD
+- Related datasets: Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI, FDG-PET-CT-Lesions (autoPET)
 
 ### TotalSegmentator
 - What it is: Segments more than 100 anatomical structures in CT and MR
@@ -438,6 +439,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/MIC-DKFZ/nnInteractive, https://huggingface.co/MIC-DKFZ/nnInteractive, https://arxiv.org/abs/2503.08373
 - Page: https://hounsfieldlab.com/tools/nninteractive.html
+- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24, IXI
 
 ### CTLink
 - What it is: Text-prompted 3D chest CT segmentation: give it a CT and sentences from the report ("Two nodules in the right lower lobe") and it returns one 3D mask per sentence, on the input grid. Fine-tuned from DKFZ's VoxTell v1.1 on ReXGroundingCT and ReXGroundingCTv2. An optional TotalSegmentator mask restricts each finding to the lobes its sentence names, and a seven-model ensemble is included. The authors report a 0.816 hit rate on the ReXGrounding challenge validation set (VoxTell 0.533) and a 0.782 hit rate with the ensemble on the challenge test set. Training scripts are included
@@ -452,7 +454,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/rajpurkarlab/CTLink, https://huggingface.co/rajpurkarlab/CTLink, https://arxiv.org/abs/2611.31222
 - Page: https://hounsfieldlab.com/tools/ctlink.html
-- Related datasets: NLST (TCIA imaging subset), NLST DICOM annotations in IDC (NLSTSeg, NLST-Sybil, TotalSegmentator-CT-Segmentations), COCA, INSPECT, RSNA-STR Pulmonary Embolism Detection, LDCT-and-Projection-data
+- Related datasets: NLST (TCIA imaging subset), NLST DICOM annotations in IDC (NLSTSeg, NLST-Sybil, TotalSegmentator-CT-Segmentations), COCA, INSPECT, RSNA-STR Pulmonary Embolism Detection
 
 ### TorchIO
 - What it is: Medical image loading, preprocessing and augmentation for PyTorch
@@ -466,7 +468,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/TorchIO-project/torchio
 - Page: https://hounsfieldlab.com/tools/torchio.html
-- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, ISLES'24, IXI, MAMA-MIAAI (Here We Go Again), OpenNeuro
+- Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
 
 ### PyRadiomics
 - What it is: Extracts radiomics features from 2D/3D images
@@ -507,7 +509,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/mlmed/torchxrayvision
 - Page: https://hounsfieldlab.com/tools/torchxrayvision.html
-- Related datasets: LIDC-IDRI, MIDRC-RICORD (1A, 1B, 1C), NCI Imaging Data Commons, NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge
+- Related datasets: LIDC-IDRI, MIDRC-RICORD (1A, 1B, 1C), NIH ChestX-ray14, CheXpert Plus, RSNA Pneumonia Detection Challenge, SIIM-ACR Pneumothorax Segmentation
 
 ### Segmento
 - What it is: Training-free, in-context multi-label segmentation of 3D volumes from MIT CSAIL and MGH. You give it a context set of a few annotated volumes (dense masks or scribbles) and it segments the same labels in new volumes without fine-tuning, including structures and modalities not seen in training. Reads NIfTI, MGH or NRRD, which may differ in orientation and spacing, and writes the prediction on the target's voxel grid. The weights (94.6M parameters, 378 MB) download from Hugging Face on first use; an in-browser demo runs ONNX versions of the model on the project page. The authors report higher average Dice than in-context segmentation baselines across 13 datasets unseen during training
@@ -522,6 +524,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/halleewong/Segmento, https://huggingface.co/halleewong/segmento, https://segmento.csail.mit.edu, https://arxiv.org/abs/2612.18696
 - Page: https://hounsfieldlab.com/tools/segmento.html
+- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, AMOS (abdominal multi-organ segmentation), C4KC-KiTS, CFB-GBM, Colorectal-Liver-Metastases, CPAISD
 
 ### LesionParse
 - What it is: 3D vision-language model for semantic lesion segmentation in CT from Microsoft, Providence and DKFZ. Ask for a finding or an organ (for example 'liver lesion' or 'kidney') and it returns one mask with all matching lesions plus a text answer. It was trained on 21.7K annotated CT volumes and 315K CT-report pairs from 70K cancer patients, building on VoxTell. Command-line (lesionparse-predict) and Python inference; weights download on first use. The authors report state-of-the-art results on seven held-out CT cohorts (+9.8 mean Dice over the previous best model)
@@ -536,6 +539,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/prov-lesionparse/LesionParse, https://huggingface.co/prov-lesionparse/LesionParse, https://arxiv.org/abs/2612.19815
 - Page: https://hounsfieldlab.com/tools/lesionparse.html
+- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 
 ## Tools: Neuroimaging
 
@@ -694,7 +698,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/OHIF/Viewers
 - Page: https://hounsfieldlab.com/tools/ohif-viewer.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, CPAISD
+- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI
 
 ### ITK
 - What it is: C++/Python toolkit for segmentation and registration
@@ -708,7 +712,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/InsightSoftwareConsortium/ITK
 - Page: https://hounsfieldlab.com/tools/itk.html
-- Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
+- Related datasets: MAMA-MIAAI (Here We Go Again), CT-ICH
 
 ### MITK
 - What it is: Medical Imaging Interaction Toolkit for building imaging applications
@@ -735,7 +739,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/SimpleITK/SimpleITK
 - Page: https://hounsfieldlab.com/tools/simpleitk.html
-- Related datasets: MAMA-MIAAI (Here We Go Again), WAW-TACE-2, CT-ICH
+- Related datasets: MAMA-MIAAI (Here We Go Again), CT-ICH
 
 ### Cornerstone3D
 - What it is: JavaScript libraries for web-based medical image rendering, tools and segmentation; the imaging engine behind the OHIF Viewer
@@ -763,6 +767,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/CCI-Bonn/OHIF-AI, https://arxiv.org/abs/2612.19190
 - Page: https://hounsfieldlab.com/tools/ohif-ai.html
+- Related datasets: Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, RSNA Screening Mammography Breast Cancer Detection
 
 ## Tools: DICOM/PACS & deployment
 
@@ -821,7 +826,6 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/orthanc-server/orthanc-builder
 - Page: https://hounsfieldlab.com/tools/orthanc.html
-- Related datasets: Breast-Cancer-Screening-DBT (BCS-DBT), CBIS-DDSM, CMMD, CPAISD, CQ500, RSNA Intracranial Hemorrhage Detection
 
 ### mercure
 - What it is: DICOM orchestrator that routes studies to AI processing pipelines
@@ -862,7 +866,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/rordenlab/dcm2niix
 - Page: https://hounsfieldlab.com/tools/dcm2niix.html
-- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24, IXI
+- Related datasets: CPAISD, CQ500, Pedi-Cranial-CT-Healthy, RSNA Intracranial Hemorrhage Detection, CT-ICH, LDCT-and-Projection-data
 
 ### highdicom
 - What it is: High-level Python API on pydicom for reading images and writing AI results as DICOM Segmentation, Structured Report, parametric map and annotation objects
