@@ -1609,6 +1609,46 @@
    "date_added": "2026-12-16",
    "date_last_checked": "2026-12-16",
    "slug": "rcc-aid-renal-cell-carcinoma-ai-dataset"
+  },
+  {
+   "name": "A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions",
+   "url": "https://zenodo.org/records/25245227",
+   "area": "msk",
+   "modality": "CT",
+   "pathology": "Knee CT with manually refined bone segmentations and surface meshes of the femur, tibia, fibula, and patella. 57 patients and 112 series, 55 bilateral and two unilateral. Clinical diagnoses are not provided",
+   "normals": "partial",
+   "format": "DICOM",
+   "size": "57 patients; 112 series; 195,946 DICOM files; Zenodo files total about 124.83 GB",
+   "license": "CC BY 4.0",
+   "commercial": "yes",
+   "access": "open",
+   "how_to_access": "Public, free download from the Zenodo record. No account. Each patient is a ZIP archive. Each available side contains de-identified DICOM CT images, an NRRD volume, a segmentation NRRD, a 3D Slicer scene, and STL meshes of the four bones.",
+   "limitations": "Single center and a single scanner. The README says individual clinical diagnoses and indications are not provided, so the record does not say whether any knee is normal. Bone masks may exclude low-density internal regions. Research use, not clinical decision-making. Acquired in December 2025 and published 2026-12-20.",
+   "citation": "Yes. Askhatova, A.; Aidarkhan, A.; Moldagazyyev, R.; Niyetkaliyev, A.; Jamwal, P. (2026). A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions. Zenodo. https://doi.org/10.5281/zenodo.25245227 . The concept DOI for all versions is https://doi.org/10.5281/zenodo.25245225 .",
+   "status": "VERIFIED",
+   "date_added": "2026-12-23",
+   "date_last_checked": "2026-12-23",
+   "slug": "a-knee-ct-imaging-dataset-with-manual-bone-segmentations-and-three-dimensional-reconstructions"
+  },
+  {
+   "name": "Yale-Brain-Mets-Longitudinal",
+   "url": "https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/",
+   "area": "neuro",
+   "modality": "MR",
+   "pathology": "Brain metastases, longitudinal MRI. 1,430 patients and 11,892 studies with clinically confirmed brain metastases. Sequences include T1 pre-contrast, T1 post-contrast, T2, and FLAIR, released as NIfTI, with a clinical and scanner spreadsheet",
+   "normals": "no",
+   "format": "NIfTI",
+   "size": "1,430 subjects; 11,892 studies; about 43 GB",
+   "license": "CC BY 4.0",
+   "commercial": "yes",
+   "access": "open",
+   "how_to_access": "Open the collection page and use the download control in the Data Access table. A public Creative Commons row does not need an application. Read the Citations and Data Usage Policy tab before use. The MRI package is NIfTI, not DICOM, and that row requires the IBM Aspera Connect plugin. The clinical and scanner spreadsheet is a separate small download on the same table.",
+   "limitations": "Not DICOM. Not healthy controls. Every included patient had confirmed brain metastases. Images were brain-extracted with HD-BET, which the collection page says removed identifiable facial features. The page states anonymization, anonymous patient identifiers, and anonymized study date-times. The clinical sheet includes age, sex, and study date. A study may have up to four sequence files. The collection page was updated 2025-05-30, with a June 2025 clinical-sheet correction. The descriptor paper was published 2026-12-19. A different longitudinal brain-metastasis collection is UCSD-BMETS-Longitudinal.",
+   "citation": "Yes. Chadha, S., Weiss, D., Janas, A., Ramakrishnan, D., Hager, T., Osenberg, K., Willms, K., Zhu, J., Chiang, V., Bakas, S., Maleki, N., Sritharan, D. V., Schoenherr, S., Westerhoff, M., Zawalich, M., Davis, M., Malhotra, A., Bousabarah, K., Deusch, C., Lin, M., Aneja, S., & Aboian, M. S. (2025). Yale longitudinal dataset of brain metastases on MRI with associated clinical data (Yale-Brain-Mets-Longitudinal) (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/3YAT-E768 . Also follow the TCIA Data Usage Policy. The descriptor is Chadha et al., Scientific Data, published 2026-12-19, https://doi.org/10.1038/s41597-026-08759-y .",
+   "status": "VERIFIED",
+   "date_added": "2026-12-23",
+   "date_last_checked": "2026-12-23",
+   "slug": "yale-brain-mets-longitudinal"
   }
  ]
 }
