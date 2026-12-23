@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 74 open-source medical AI software tools and 78 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-21; dataset list last updated 2026-12-14.
+> Hounsfield Lab is a directory of 74 open-source medical AI software tools and 82 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-21; dataset list last updated 2026-12-23.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -281,7 +281,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/MIC-DKFZ/nnUNet
 - Page: https://hounsfieldlab.com/tools/nnu-net.html
-- Related datasets: Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI, FDG-PET-CT-Lesions (autoPET)
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI
 
 ### TotalSegmentator
 - What it is: Segments more than 100 anatomical structures in CT and MR
@@ -295,7 +295,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/wasserth/TotalSegmentator
 - Page: https://hounsfieldlab.com/tools/totalsegmentator.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG
 
 ### TotalSpineSeg
 - What it is: Two-stage nnU-Net tool that segments and individually labels every vertebra and intervertebral disc plus the spinal cord and canal, using an odd/even vertebra scheme and landmark discs (C2-C3, C7-T1, T12-L1, L5-S) to avoid fused or split vertebrae; works on localizers and short-FOV scans; peer-reviewed in European Radiology (Nov 7, 2026)
@@ -310,7 +310,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/neuropoly/totalspineseg, https://link.springer.com/article/10.1007/s00330-026-13008-2
 - Page: https://hounsfieldlab.com/tools/totalspineseg.html
-- Related datasets: Spine-Mets-CT-SEG, MRNet, NYU fastMRI, RSNA 2022 Cervical Spine Fracture Detection, RSNA 2024 Lumbar Spine Degenerative Classification, RSNA Knee Abnormality Detection (2026)
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, Spine-Mets-CT-SEG, MRNet, NYU fastMRI, RSNA 2022 Cervical Spine Fracture Detection, RSNA 2024 Lumbar Spine Degenerative Classification
 
 ### CXAS
 - What it is: Chest X-ray anatomy segmentation (Mask2Former models: 187 frontal and 177 lateral classes) plus 132 named landmarks and landmark-based measurements such as cardiothoracic ratio, costophrenic angle, Cobb angle and the Haller index, in mm for DICOM input; cxas_idc writes one multi-segment DICOM SEG and a TID 1500 SR per radiograph; trained on PAXRay++ CT-projected radiographs
@@ -384,7 +384,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://huggingface.co/nvidia/NV-Segment-CT, https://github.com/NVIDIA-Medtech/NV-Segment-CTMR
 - Page: https://hounsfieldlab.com/tools/nv-segment-ct.html
-- Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG
 
 ### SlimFormer++
 - What it is: Lightweight (5.98M-parameter) 3D segmentation network packaged as an nnU-Net v2 trainer, with pretrained weights for ACDC (cardiac MRI), AbdomenCT-1K and AMOS2022 CT and a 3D Slicer extension for 15 abdominal organs in CT
@@ -439,7 +439,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/MIC-DKFZ/nnInteractive, https://huggingface.co/MIC-DKFZ/nnInteractive, https://arxiv.org/abs/2503.08373
 - Page: https://hounsfieldlab.com/tools/nninteractive.html
-- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24, IXI
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24
 
 ### CTLink
 - What it is: Text-prompted 3D chest CT segmentation: give it a CT and sentences from the report ("Two nodules in the right lower lobe") and it returns one 3D mask per sentence, on the input grid. Fine-tuned from DKFZ's VoxTell v1.1 on ReXGroundingCT and ReXGroundingCTv2. An optional TotalSegmentator mask restricts each finding to the lobes its sentence names, and a seven-model ensemble is included. The authors report a 0.816 hit rate on the ReXGrounding challenge validation set (VoxTell 0.533) and a 0.782 hit rate with the ensemble on the challenge test set. Training scripts are included
@@ -524,7 +524,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/halleewong/Segmento, https://huggingface.co/halleewong/segmento, https://segmento.csail.mit.edu, https://arxiv.org/abs/2612.18696
 - Page: https://hounsfieldlab.com/tools/segmento.html
-- Related datasets: A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, AMOS (abdominal multi-organ segmentation), C4KC-KiTS, CFB-GBM, Colorectal-Liver-Metastases, CPAISD
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, AMOS (abdominal multi-organ segmentation), C4KC-KiTS, CFB-GBM, Colorectal-Liver-Metastases
 
 ### LesionParse
 - What it is: 3D vision-language model for semantic lesion segmentation in CT from Microsoft, Providence and DKFZ. Ask for a finding or an organ (for example 'liver lesion' or 'kidney') and it returns one mask with all matching lesions plus a text answer. It was trained on 21.7K annotated CT volumes and 315K CT-report pairs from 70K cancer patients, building on VoxTell. Command-line (lesionparse-predict) and Python inference; weights download on first use. The authors report state-of-the-art results on seven held-out CT cohorts (+9.8 mean Dice over the previous best model)
@@ -684,7 +684,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-21
 - Links: https://github.com/Slicer/Slicer
 - Page: https://hounsfieldlab.com/tools/3d-slicer.html
-- Related datasets: B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD, Duke-Breast-Cancer-MRI
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, B-mode-and-CEUS-Liver, Breast-Cancer-Screening-DBT (BCS-DBT), BREAST-DIAGNOSIS, CBIS-DDSM, CMMD
 
 ### OHIF Viewer
 - What it is: Zero-footprint web DICOM viewer
@@ -1073,6 +1073,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Page: https://hounsfieldlab.com/tools/ohdsi-whiterabbit.html
 
 ## Imaging datasets
+
+### A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions
+- What it is: Knee CT with manually refined bone segmentations and surface meshes of the femur, tibia, fibula, and patella. 57 patients and 112 series, 55 bilateral and two unilateral. Clinical diagnoses are not provided
+- Source: https://zenodo.org/records/25245227
+- Area: msk
+- Modality: CT
+- Normals included: partial
+- Format: DICOM
+- Size: 57 patients; 112 series; 195,946 DICOM files; Zenodo files total about 124.83 GB
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Public, free download from the Zenodo record. No account. Each patient is a ZIP archive. Each available side contains de-identified DICOM CT images, an NRRD volume, a segmentation NRRD, a 3D Slicer scene, and STL meshes of the four bones.
+- Limitations: Single center and a single scanner. The README says individual clinical diagnoses and indications are not provided, so the record does not say whether any knee is normal. Bone masks may exclude low-density internal regions. Research use, not clinical decision-making. Acquired in December 2025 and published 2026-12-20.
+- Citation: Yes. Askhatova, A.; Aidarkhan, A.; Moldagazyyev, R.; Niyetkaliyev, A.; Jamwal, P. (2026). A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions. Zenodo. https://doi.org/10.5281/zenodo.25245227 . The concept DOI for all versions is https://doi.org/10.5281/zenodo.25245225 .
+- Status: VERIFIED
+- Added: 2026-12-23
+- Last checked: 2026-12-23
+- Page: https://hounsfieldlab.com/datasets/a-knee-ct-imaging-dataset-with-manual-bone-segmentations-and-three-dimensional-reconstructions.html
 
 ### A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis
 - What it is: Paired preoperative head CT and MRI from 120 neurosurgical patients (pituitary tumors, meningiomas, vestibular schwannomas, and cerebrovascular disease), released for MRI-to-CT image synthesis and skull-base planning
@@ -2062,6 +2081,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/qin-sarcoma.html
 
+### RCC-AID (Renal Cell Carcinoma AI Dataset)
+- What it is: Renal cell carcinoma with CT segmentations. 129 annotated CT scans from 91 patients (85 clear cell, 26 papillary, 18 chromophobe) from TCGA-KIRC, TCGA-KIRP, and TCGA-KICH. Voxel labels are kidney, tumor, and cyst. Contrast phase is annotated. Metadata includes RCC subtype and TCIA series IDs
+- Source: https://zenodo.org/records/20719257
+- Area: body
+- Modality: CT
+- Normals included: no
+- Format: NIfTI
+- Size: Zenodo Version 2.0.0: images.zip 4.1 GB, labels.zip 4.1 MB, metadata.csv 72.9 kB, manifest.tcia 8.6 kB
+- License: CC BY 4.0 for segmentation annotations; CC BY 3.0 for images and metadata derived from TCIA source collections
+- Commercial use allowed: yes
+- Access: open
+- How to access: Public, free download. The Zenodo record (no account) is NIfTI (.nii.gz) images and masks, plus metadata.csv and a manifest.tcia that pulls the original DICOM from TCIA with the NBIA Data Retriever. The IDC DICOM SEG version (October 2026, release v25) links those annotations to the source DICOM: https://portal.imaging.datacommons.cancer.gov/analysis_results/rcc_aid/ (https://doi.org/10.5281/zenodo.22284133).
+- Limitations: Version 2.0.0 (2026-06-16) removed scans whose DICOM to NIfTI conversion failed in version 1 (version 1 had 142 CT scans from 101 patients). Annotations cover only a subset of TCGA kidney CT. Not healthy kidneys. The Zenodo release is NIfTI, not DICOM. IDC stores the same annotations as DICOM SEG and codes the segments as kidney, mass, and cyst. A different kidney tumor collection is C4KC-KiTS.
+- Citation: Yes. de Boer, S., Häntze, H., Ziegelmayer, S., Russo, T., van Ginneken, B., Prokop, M., Bressem, K., & Hering, A. (2026). RCC-AID: Renal Cell Carcinoma AI Dataset for Medical Imaging Research (Version 2.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.20719257 . That DOI is Version 2.0.0. The concept DOI for all versions is https://doi.org/10.5281/zenodo.19630297 . The Zenodo page also asks for the MELBA paper (https://doi.org/10.59275/j.melba.2026-2dg2) and the TCGA-KIRC, TCGA-KIRP, and TCGA-KICH collection citations.
+- Status: VERIFIED
+- Added: 2026-12-16
+- Last checked: 2026-12-16
+- Page: https://hounsfieldlab.com/datasets/rcc-aid-renal-cell-carcinoma-ai-dataset.html
+
 ### ReMIND (preoperative MRI and intraoperative ultrasound)
 - What it is: Brain tumors treated with resection, including intraoperative ultrasound
 - Source: https://www.cancerimagingarchive.net/collection/remind/
@@ -2442,6 +2480,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/ucsd-bmets-longitudinal.html
 
+### UCSD-VS-Longitudinal (University of California San Diego Longitudinal Vestibular Schwannoma Dataset)
+- What it is: Vestibular schwannoma (benign). 191 subjects and 570 studies, each with 2 to 4 consecutive MRI time points. Longitudinal multimodal MRI, including T1 post-contrast, with tumor segmentations. Management includes observation, radiotherapy, surgery, and combined treatment. Second expert annotations for 38 subjects (118 examinations) support inter-reader variability. A clinical TSV covers demographics, treatment, follow-up, and diagnosis. Version 2 (2026-12-16) expands the clinical metadata with presenting symptoms, treatment timing, interval tumor changes, and neighborhood-level socioeconomic variables
+- Source: https://www.cancerimagingarchive.net/collection/ucsd-vs-longitudinal/
+- Area: neuro
+- Modality: MR
+- Normals included: no
+- Format: NIfTI
+- Size: 191 subjects; 570 studies; about 40 GB
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Public, free download from TCIA. Open the collection page and use the download control in the Data Access table. A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use. Images, segmentations, and the second-expert annotations are NIfTI and require the IBM Aspera Connect plugin. The clinical TSV, imaging acquisition TSV, and data dictionary are separate small downloads on the same table.
+- Limitations: NIfTI, not DICOM. Converted from DICOM with dcm2niix and kept in native space, with no atlas registration. Images were defaced. Benign tumor cohort from a single institution (UCSD), not healthy controls. Sequence coverage varies; every examination has a post-contrast T1, which is the segmentation reference. The Version 2 notes include one histologically confirmed mimic. This is a different collection from Vestibular-Schwannoma-SEG and Vestibular-Schwannoma-MC-RC.
+- Citation: Yes. Nguyen, U., Correia de Verdier, M., Saluja, R., Schulte, J., Brandel, M., Suresh, K., Farid, N., Rudie, J. (2026). The University of California San Diego Longitudinal Vestibular Schwannoma Dataset (UCSD-VS-Longitudinal) (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/wefa-cp23 . Also follow the TCIA Data Usage Policy.
+- Status: VERIFIED
+- Added: 2026-12-16
+- Last checked: 2026-12-16
+- Page: https://hounsfieldlab.com/datasets/ucsd-vs-longitudinal-university-of-california-san-diego-longitudinal-vestibular-schwannoma-dataset.html
+
 ### UCSF-PDGM
 - What it is: Preoperative diffuse glioma (WHO grade 2–4) on a standardized 3T protocol, with IDH and MGMT status, BraTS-style tumor segmentations, and diffusion and ASL perfusion
 - Source: https://www.cancerimagingarchive.net/collection/ucsf-pdgm/
@@ -2492,7 +2549,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use allowed: yes
 - Access: open
 - How to access: Open the collection page and use the download control in the Data Access table (TCIA Data Retriever or Aspera, whichever that row names). A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use.
-- Limitations: Disease cohort only. Not every time point has both T1 and T2. This is a different collection from Vestibular-Schwannoma-SEG.
+- Limitations: Disease cohort only. Not every time point has both T1 and T2. This is a different collection from Vestibular-Schwannoma-SEG. A longitudinal UCSD NIfTI collection is UCSD-VS-Longitudinal.
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
@@ -2511,7 +2568,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Commercial use allowed: yes
 - Access: open
 - How to access: Open the collection page and use the download control in the Data Access table (TCIA Data Retriever or Aspera, whichever that row names). A public Creative Commons row does not need an application. Read the Citations & Data Usage Policy tab before use.
-- Limitations: Single-center radiosurgery cohort (contrast T1 and related RT structures), not a diagnostic screening set and not healthy controls. A separate multi-center set is Vestibular-Schwannoma-MC-RC.
+- Limitations: Single-center radiosurgery cohort (contrast T1 and related RT structures), not a diagnostic screening set and not healthy controls. A separate multi-center set is Vestibular-Schwannoma-MC-RC. A longitudinal UCSD NIfTI collection is UCSD-VS-Longitudinal.
 - Citation: Yes. Cite the collection DOI on the TCIA page and follow the TCIA Data Usage Policy.
 - Status: VERIFIED
 - Added: 2026-10-18
@@ -2555,4 +2612,23 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Added: 2026-12-02
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/waw-tace-2.html
+
+### Yale-Brain-Mets-Longitudinal
+- What it is: Brain metastases, longitudinal MRI. 1,430 patients and 11,892 studies with clinically confirmed brain metastases. Sequences include T1 pre-contrast, T1 post-contrast, T2, and FLAIR, released as NIfTI, with a clinical and scanner spreadsheet
+- Source: https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
+- Area: neuro
+- Modality: MR
+- Normals included: no
+- Format: NIfTI
+- Size: 1,430 subjects; 11,892 studies; about 43 GB
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Open the collection page and use the download control in the Data Access table. A public Creative Commons row does not need an application. Read the Citations and Data Usage Policy tab before use. The MRI package is NIfTI, not DICOM, and that row requires the IBM Aspera Connect plugin. The clinical and scanner spreadsheet is a separate small download on the same table.
+- Limitations: Not DICOM. Not healthy controls. Every included patient had confirmed brain metastases. Images were brain-extracted with HD-BET, which the collection page says removed identifiable facial features. The page states anonymization, anonymous patient identifiers, and anonymized study date-times. The clinical sheet includes age, sex, and study date. A study may have up to four sequence files. The collection page was updated 2025-05-30, with a June 2025 clinical-sheet correction. The descriptor paper was published 2026-12-19. A different longitudinal brain-metastasis collection is UCSD-BMETS-Longitudinal.
+- Citation: Yes. Chadha, S., Weiss, D., Janas, A., Ramakrishnan, D., Hager, T., Osenberg, K., Willms, K., Zhu, J., Chiang, V., Bakas, S., Maleki, N., Sritharan, D. V., Schoenherr, S., Westerhoff, M., Zawalich, M., Davis, M., Malhotra, A., Bousabarah, K., Deusch, C., Lin, M., Aneja, S., & Aboian, M. S. (2025). Yale longitudinal dataset of brain metastases on MRI with associated clinical data (Yale-Brain-Mets-Longitudinal) (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/3YAT-E768 . Also follow the TCIA Data Usage Policy. The descriptor is Chadha et al., Scientific Data, published 2026-12-19, https://doi.org/10.1038/s41597-026-08759-y .
+- Status: VERIFIED
+- Added: 2026-12-23
+- Last checked: 2026-12-23
+- Page: https://hounsfieldlab.com/datasets/yale-brain-mets-longitudinal.html
 
