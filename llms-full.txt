@@ -246,7 +246,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Maintainer: Project MONAI
 - License: Apache-2.0
 - Commercial use: Permissive
-- Security: Versions up to 0.8.5 have a critical path-traversal flaw (CVE-2026-133968 (https://osv.dev/vulnerability/CVE-2026-133968), CVSS 9.8) in the datastore and session upload endpoints that allows remote file writes and code execution; authentication is off by default, and it has been exploited in the wild. Upgrade to 0.8.6 (https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6) or later (released Nov 21, 2026; requires Python 3.11+), don't expose the server to untrusted networks, enable authentication, and run it as an unprivileged user.
+- Security: Versions up to 0.8.5 have a critical path-traversal flaw (CVE-2026-133968 (https://osv.dev/vulnerability/CVE-2026-133968), CVSS 9.8) in the datastore and session upload endpoints that allows remote file writes and code execution; authentication is off by default, and it has been exploited in the wild. Upgrade to 0.8.6 (https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6) or later (released Nov 21, 2026; requires Python 3.11+), don't expose the server to untrusted networks, enable authentication, and run it as an unprivileged user. Later releases: 0.8.9 (2026-12-17) fixes two critical flaws (an unauthenticated server listening on all interfaces by default, and local datastore access outside the storage directories) and several high-severity ones; with authentication disabled, start_server now binds to 127.0.0.1 by default. 0.8.10 (2026-12-18) turns off HTTP model uploads by default and keeps training tracking destinations under server control. Update the server and the Python, 3D Slicer and CellProfiler clients to 0.8.10 (https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.10) or later.
 - Access: free public source repository
 - Last repository update: 2026-12-18 (Maintained)
 - Last checked: 2026-12-21
@@ -261,11 +261,11 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Maintainer: AImageLab, University of Modena and Reggio Emilia
 - License: AGPL-3.0
 - Commercial use: Copyleft
-- License note: Repo LICENSE is the GNU Affero GPL v3 (README: AGPL-3.0-only). The README says AImageLab can agree a separate licence case by case for uses the AGPL does not fit, such as shipping it inside a closed product. Processors that call nnInteractive use its official checkpoint, which is CC BY-NC-SA 4.0 (non-commercial). New project (first commit November 2026); the paper is a preprint and has not been peer reviewed. Development needs Node, pnpm, uv and Docker Compose.
+- License note: Repo LICENSE is the GNU Affero GPL v3 (README: AGPL-3.0-only). The README says AImageLab can agree a separate licence case by case for uses the AGPL does not fit, such as shipping it inside a closed product. Processors that call nnInteractive use its official checkpoint, which is CC BY-NC-SA 4.0 (non-commercial). New project (first commit November 2026); the paper is a preprint and has not been peer reviewed. Development needs Node, pnpm, uv and Docker Compose. The repository moved from AImageLab-zip/yggdrasil4 to AImageLab-zip/Yggdrasil on 2026-12-23; the old repository is archived. Release v4.0.0 (2026-12-23) describes Yggdrasil 4 as rewritten from scratch, with no automatic migration from version 3, and notes that its cryptography was reviewed by AI reviewers, not by a human or third-party auditor.
 - Access: free public source repository
-- Last repository update: 2026-12-21 (Maintained)
+- Last repository update: 2026-12-24 (Maintained)
 - Last checked: 2026-12-21
-- Links: https://github.com/AImageLab-zip/yggdrasil4, https://arxiv.org/abs/2612.04626
+- Links: https://github.com/AImageLab-zip/Yggdrasil, https://arxiv.org/abs/2612.04626
 - Page: https://hounsfieldlab.com/tools/yggdrasil.html
 - Related datasets: MAMA-MIAAI (Here We Go Again)
 
@@ -363,11 +363,11 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Maintainer: PYCAD (Mohammed El Amine Mokhtari, Nour Islam Mokhtari)
 - License: Apache-2.0 (code and free models)
 - Commercial use: Permissive
-- License note: Repo LICENSE is Apache-2.0, and the README states that the code and all model weights (Hugging Face amine0110/fennecseg, not gated) are Apache-2.0. limbs28 (arm, hand, leg and foot bones) was a gated premium model under a commercial license until December 2026; since 2026-12-16 it is free in the same repository under Apache-2.0. The free models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023); limbs28 is also trained on ENHANCE.PET 1.6k, and FennecLens on age, sex, weight and height from ten TCIA collections. The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default, and organs9 does the same for brain, bladder and prostate only (--min-mm3 0 turns this off). FennecLens (lens 0.2.0) is for adults only; on datasets it never saw, the README reports mean errors of 7.7 years for age, 10.3 kg for weight and 6.9 cm for height, and sex correct in 89% of scans. Paper: arXiv 2611.38223 (Nov 27, 2026); ribs26 and the later models were released after the paper.
+- License note: Repo LICENSE is Apache-2.0, and the README states that the code and all model weights (Hugging Face amine0110/fennecseg, not gated) are Apache-2.0. limbs28 (arm, hand, leg and foot bones) was a gated premium model under a commercial license until December 2026; since 2026-12-16 it is free in the same repository under Apache-2.0. The free models were trained on the TotalSegmentator dataset (CC BY 4.0), which asks for attribution (Wasserthal et al., Radiology: AI 2023); limbs28 is also trained on ENHANCE.PET 1.6k, and FennecLens on age, sex, weight and height from ten TCIA collections. The README says it is a research tool, not a medical device. abdomen14 0.3.0 removes predicted pieces smaller than 337.5 mm3 by default, and organs9 does the same for brain, bladder and prostate only (--min-mm3 0 turns this off). FennecLens is for adults only. FennecSeg 0.4.0 (2026-12-18) brings FennecLens 0.3, which adds an image model and 'unknown' flags; on a locked test of 1,991 adult PET/CT scans, the FennecLens paper (arXiv 2612.31303, 2026-12-18) reports mean absolute errors of 5.2 years for age, 4.4 cm for height and 5.0 kg for weight, and sex correct for 99.2% of scans. The dental CBCT model (dental39) is available on request only, not in the free release. Paper: arXiv 2611.38223 (Nov 27, 2026); ribs26 and the later models were released after the paper.
 - Access: free public source repository
 - Last repository update: 2026-12-21 (Maintained)
 - Last checked: 2026-12-21
-- Links: https://github.com/pycadd/FennecSeg, https://huggingface.co/amine0110/fennecseg, https://arxiv.org/abs/2611.38223, https://github.com/pycadd/SlicerFennecSeg
+- Links: https://github.com/pycadd/FennecSeg, https://huggingface.co/amine0110/fennecseg, https://arxiv.org/abs/2611.38223, https://github.com/pycadd/SlicerFennecSeg, https://arxiv.org/abs/2612.31303
 - Page: https://hounsfieldlab.com/tools/fennecseg.html
 - Related datasets: AMOS (abdominal multi-organ segmentation), C4KC-KiTS, Colorectal-Liver-Metastases, CT Colonography, CT-ORG, CT4Harmonization-Multicentric
 

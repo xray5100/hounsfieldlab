@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://hounsfieldlab.com/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://hounsfieldlab.com/directory.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://hounsfieldlab.com/directory.html</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://hounsfieldlab.com/datasets.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hounsfieldlab.com/pipeline-orthanc-mercure.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://hounsfieldlab.com/about.html</loc><lastmod>2026-12-21</lastmod></url>
@@ -20,15 +20,15 @@
 <url><loc>https://hounsfieldlab.com/tools/radfinder.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/medvtok.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/monai.html</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/monai-label.html</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/yggdrasil.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/monai-label.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/yggdrasil.html</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/nnu-net.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/totalsegmentator.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/totalspineseg.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/cxas.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/impact-seg.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/flashsegmentator.html</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://hounsfieldlab.com/tools/fennecseg.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://hounsfieldlab.com/tools/fennecseg.html</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/nv-segment-ct.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/slimformer-plus-plus.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://hounsfieldlab.com/tools/medsam.html</loc><lastmod>2026-12-21</lastmod></url>
