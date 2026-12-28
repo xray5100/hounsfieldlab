@@ -231,7 +231,7 @@
    "license_note": "Repo LICENSE is the GNU Affero GPL v3 (README: AGPL-3.0-only). The README says AImageLab can agree a separate licence case by case for uses the AGPL does not fit, such as shipping it inside a closed product. Processors that call nnInteractive use its official checkpoint, which is CC BY-NC-SA 4.0 (non-commercial). New project (first commit November 2026); the paper is a preprint and has not been peer reviewed. Development needs Node, pnpm, uv and Docker Compose. The repository moved from AImageLab-zip/yggdrasil4 to AImageLab-zip/Yggdrasil on 2026-12-23; the old repository is archived. Release v4.0.0 (2026-12-23) describes Yggdrasil 4 as rewritten from scratch, with no automatic migration from version 3, and notes that its cryptography was reviewed by AI reviewers, not by a human or third-party auditor.",
    "commercial": "Copyleft",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-24",
+   "last_push_utc": "2026-12-28",
    "maintainer": "AImageLab, University of Modena and Reggio Emilia",
    "urls": [
     "https://github.com/AImageLab-zip/Yggdrasil",
@@ -249,7 +249,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-28",
    "maintainer": "DKFZ (MIC)",
    "urls": [
     "https://github.com/MIC-DKFZ/nnUNet"
@@ -266,7 +266,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-16",
+   "last_push_utc": "2026-12-22",
    "maintainer": "J. Wasserthal",
    "urls": [
     "https://github.com/wasserth/TotalSegmentator"
@@ -448,7 +448,7 @@
    "license_note": "Repo LICENSE is Apache-2.0, but the README states the official model checkpoint (Hugging Face MIC-DKFZ/nnInteractive, about 400 MB) is CC BY-NC-SA 4.0, so the released weights are for non-commercial use. The v2.0 weights added on 2026-12-15 are also CC BY-NC-SA 4.0. Local inference needs PyTorch and an NVIDIA GPU (10 GB VRAM recommended); the separate nninteractive-client package runs without a GPU against a remote server. Paper: Isensee, Rokuss, Kr\u00e4mer et al., arXiv 2503.08373 (2025).",
    "commercial": "Non-commercial",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-17",
+   "last_push_utc": "2026-12-25",
    "maintainer": "DKFZ Division of Medical Image Computing (MIC-DKFZ)",
    "urls": [
     "https://github.com/MIC-DKFZ/nnInteractive",
@@ -504,7 +504,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-20",
+   "last_push_utc": "2026-12-25",
    "maintainer": "neuroneural",
    "urls": [
     "https://github.com/neuroneural/brainchop"
@@ -521,7 +521,7 @@
    "license_note": "Repo LICENSE.txt is the FreeSurfer Software License Agreement v1.0 (MGH), a custom license.",
    "commercial": "Verify",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-28",
    "maintainer": "MGH Martinos Center",
    "urls": [
     "https://github.com/freesurfer/freesurfer"
@@ -555,7 +555,7 @@
    "license_note": "Repo LICENSE is BSD 3-clause unless individual files say otherwise.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-23",
    "maintainer": "DIPY team",
    "urls": [
     "https://github.com/dipy/dipy"
@@ -606,7 +606,7 @@
    "license_note": "The repo LICENSE points to the UPenn CBICA non-commercial software agreement (https://www.med.upenn.edu/cbica/software-agreement-non-commercial.html). Weights on Hugging Face (cbica/Brain2Vec) are gated with manual approval and tagged CC BY-NC-ND 4.0. Inputs must be skull-stripped and linearly registered to the provided template; the repo added a preprocessing pipeline for this on Oct 27, 2026 (NiChart_DLMUSE skull-stripping, then FSL flirt). Paper: arXiv 2610.28411 (Oct 20, 2026).",
    "commercial": "Non-commercial",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-08",
+   "last_push_utc": "2026-12-24",
    "maintainer": "UPenn CBICA (Davatzikos lab)",
    "urls": [
     "https://github.com/CBICA/Brain2Vec",
@@ -624,7 +624,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-11-13",
+   "last_push_utc": "2026-12-22",
    "maintainer": "TorchIO project",
    "urls": [
     "https://github.com/TorchIO-project/torchio"
@@ -658,7 +658,7 @@
    "license_note": "Repo License.txt describes a BSD-style license with Slicer-specific extensions.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-25",
    "maintainer": "Slicer community",
    "urls": [
     "https://github.com/Slicer/Slicer"
@@ -675,7 +675,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-25",
    "maintainer": "OHIF",
    "urls": [
     "https://github.com/OHIF/Viewers"
@@ -692,7 +692,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-28",
    "maintainer": "Insight Software Consortium",
    "urls": [
     "https://github.com/InsightSoftwareConsortium/ITK"
@@ -760,7 +760,7 @@
    "license_note": "COPYRIGHT file is a BSD-style license from OFFIS e.V.; some bundled parts carry other notices.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-20",
+   "last_push_utc": "2026-12-28",
    "maintainer": "OFFIS",
    "urls": [
     "https://github.com/DCMTK/dcmtk"
@@ -794,7 +794,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-28",
    "maintainer": "mercure (NYU origin)",
    "urls": [
     "https://github.com/mercure-imaging/mercure"
@@ -811,7 +811,7 @@
    "license_note": "",
    "commercial": "Copyleft",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-28",
    "maintainer": "DKFZ",
    "urls": [
     "https://github.com/kaapana/kaapana"
@@ -930,7 +930,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-13",
+   "last_push_utc": "2026-12-23",
    "maintainer": "medspaCy",
    "urls": [
     "https://github.com/medspacy/medspacy"
@@ -981,7 +981,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-22",
    "maintainer": "HAPI FHIR",
    "urls": [
     "https://github.com/hapifhir/hapi-fhir"
@@ -1015,7 +1015,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-18",
+   "last_push_utc": "2026-12-22",
    "maintainer": "MIT LCP",
    "urls": [
     "https://github.com/MIT-LCP/mimic-code"
@@ -1156,7 +1156,7 @@
    "license_note": "license.txt is a BSD-style license (Chris Rorden). Bundled parts such as the NIfTI headers, miniz, OpenJPEG, CharLS, zlib and Jasper carry their own licenses. The file states the software is for research purposes only and is not a clinical tool.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-19",
+   "last_push_utc": "2026-12-28",
    "maintainer": "Chris Rorden (rordenlab)",
    "urls": [
     "https://github.com/rordenlab/dcm2niix"
@@ -1173,7 +1173,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-20",
+   "last_push_utc": "2026-12-28",
    "maintainer": "Imaging Data Commons (highdicom developers)",
    "urls": [
     "https://github.com/ImagingDataCommons/highdicom"
@@ -1190,7 +1190,7 @@
    "license_note": "Repo LICENSE is Apache-2.0. The surface pipeline calls FreeSurfer binaries and needs a FreeSurfer license file (free, separate terms). The README says results are for research and not for clinical decision support.",
    "commercial": "Verify",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-18",
+   "last_push_utc": "2026-12-28",
    "maintainer": "Deep-MI (DZNE)",
    "urls": [
     "https://github.com/Deep-MI/FastSurfer"
@@ -1224,7 +1224,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-25",
    "maintainer": "SimpleITK / Insight Software Consortium",
    "urls": [
     "https://github.com/SimpleITK/SimpleITK"
@@ -1241,7 +1241,7 @@
    "license_note": "",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-27",
    "maintainer": "Cornerstone.js / OHIF",
    "urls": [
     "https://github.com/cornerstonejs/cornerstone3D"
@@ -1258,7 +1258,7 @@
    "license_note": "Repo LICENSE is Apache-2.0 (also declared in pyproject.toml), and the Hugging Face weights (halleewong/segmento) are tagged apache-2.0 and not gated. By default the prediction keeps only the k largest connected components of each label, where k is the most components seen in the context set (cc_filter). Whether an image is CT, which sets the intensity clipping, is detected from the first volume and can be overridden. Paper: Wong et al., arXiv 2612.18696 (preprint, 2026-12-11); code and weights published 2026-12-14.",
    "commercial": "Permissive",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-16",
+   "last_push_utc": "2026-12-26",
    "maintainer": "MIT CSAIL and Massachusetts General Hospital (Wong, Chollet, Dey, Hoopes, Guttag, Dalca)",
    "urls": [
     "https://github.com/halleewong/Segmento",
@@ -1297,7 +1297,7 @@
    "license_note": "Repo LICENSE is Apache-2.0. The segmentation and report models it downloads keep their own terms: nnInteractive weights are CC BY-NC-SA 4.0 (non-commercial), VoxTell weights are CC BY-NC-SA 4.0, MedSAM2 is CC BY-SA 4.0, SAM2 is Apache-2.0, SAM3 uses Meta's SAM License, and MedGemma uses Google's Health AI Developer Foundations terms. Report generation through provider APIs sends image data to an outside service, so check that before using it with clinical images. Needs Docker, the NVIDIA Container Toolkit and CUDA 12.6. Paper: Cho et al., Promptable interactive segmentation for 3D tumour delineation, arXiv 2612.19190 (2026-12-10), which reports nnInteractive as the best of the compared models after one prompt.",
    "commercial": "Verify",
    "maintenance": "Maintained",
-   "last_push_utc": "2026-12-21",
+   "last_push_utc": "2026-12-28",
    "maintainer": "Cancer Imaging and AI Lab (CCI Bonn)",
    "urls": [
     "https://github.com/CCI-Bonn/OHIF-AI",

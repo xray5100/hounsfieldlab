@@ -10,7 +10,7 @@ BEEHIIV_FORM = "ac9b5485-be11-4149-9a23-58c583248e6a"
 ARCHIVE_URL = "https://hounsfieldlab.beehiiv.com"
 FORM_ENDPOINT = "https://api.web3forms.com/submit"  # Web3Forms
 W3F_KEY = "9ab769a2-b3a6-4d3d-a287-1261fafbc278"
-SNAPSHOT = date(2026, 12, 21)  # repository metadata refreshed from the GitHub API
+SNAPSHOT = date(2026, 12, 28)  # repository metadata refreshed from the GitHub API
 TODAY = date.today()
 ROOT = Path(__file__).parent
 E = html.escape
@@ -141,7 +141,7 @@ def bh_embed(lazy=False):
     return f'<div class="bh-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{BEEHIIV_FORM}"></script></div>'
 
 def newsletter(root):
-    return f'''<section id="newsletter"><div class="wrap"><div class="signup"><h2>The weekly open medical AI briefing</h2><p>New open models, weights and tools worth knowing, in five minutes. Free, and you can unsubscribe anytime.</p>
+    return f'''<section id="newsletter"><div class="wrap"><div class="signup"><h2>The open medical AI briefing, every two weeks</h2><p>New open models, weights and tools worth knowing, in about a minute. Free, and you can unsubscribe anytime.</p>
 {bh_embed(lazy=True)}<p class="note">Read past issues in the <a href="{ARCHIVE_URL}" target="_blank" rel="noopener">archive</a> · <a href="{root}newsletter.html">What you get</a> · <a href="{root}privacy.html">Privacy</a></p></div></div></section>'''
 
 def badges(t):
@@ -517,10 +517,10 @@ def main():
 <form class="live-form stack" action="'''+FORM_ENDPOINT+'''" method="post" data-endpoint="'''+FORM_ENDPOINT+'''"><input type="hidden" name="access_key" value="'''+W3F_KEY+'''"><input type="hidden" name="subject" value="Hounsfield Lab: contact message"><input type="hidden" name="form" value="contact"><div class="hp" aria-hidden="true"><label>Leave this empty<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
 <label>Name<input type="text" name="name" autocomplete="name" required maxlength="200"></label><label>Email<input name="email" type="email" autocomplete="email" required></label><label>Message<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
 <button class="btn" type="submit">Send message</button><p class="note">By submitting you agree to our <a href="privacy.html">privacy notice</a>.</p><p class="note formmsg" role="status" aria-live="polite"></p></form></div></section>'''+foot('')
-    pages['newsletter.html']=head('Newsletter: the weekly open medical AI briefing · Hounsfield Lab','A free weekly email on new open-source medical AI models, weights and tools, curated by a practicing neuroradiologist.','newsletter.html','')+f'''
-<section><div class="wrap prose"><div class="curator">Curated by a practicing neuroradiologist</div><h1 class="h2">The weekly open medical AI briefing</h1>
-<p class="lead">A free, five-minute email for people building medical AI with open-source tools.</p>
-<h2 class="h3">What you get each week</h2><ul class="links"><li><strong>New and notable releases:</strong> open models, weights, toolkits and infrastructure worth knowing, with links to the source.</li>
+    pages['newsletter.html']=head('Open medical AI newsletter, every two weeks · Hounsfield Lab','A free email every two weeks on new open-source medical AI models, weights and tools, curated by a practicing neuroradiologist.','newsletter.html','')+f'''
+<section><div class="wrap prose"><div class="curator">Curated by a practicing neuroradiologist</div><h1 class="h2">The open medical AI briefing, every two weeks</h1>
+<p class="lead">A free, one-minute email for people building medical AI with open-source tools.</p>
+<h2 class="h3">What you get in each issue</h2><ul class="links"><li><strong>New and notable releases:</strong> open models, weights, toolkits and infrastructure worth knowing, with links to the source.</li>
 <li><strong>Directory updates:</strong> tools added to Hounsfield Lab, plus changes in license or maintenance status.</li><li><strong>One practical pick:</strong> a tool, workflow or pipeline tip with a short, honest verdict.</li>
 <li><strong>Clear labels:</strong> any sponsored content is always marked as sponsored.</li></ul>
 <div class="signup" style="margin-top:24px"><h2>Subscribe</h2>{bh_embed()}<p class="note">Unsubscribe anytime with the link in every email. See our <a href="privacy.html">privacy notice</a>.</p></div>
