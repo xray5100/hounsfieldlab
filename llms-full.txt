@@ -1,6 +1,6 @@
 # Hounsfield Lab
 
-> Hounsfield Lab is a directory of 74 open-source medical AI software tools and 82 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-28; dataset list last updated 2026-12-23.
+> Hounsfield Lab is a directory of 74 open-source medical AI software tools and 85 public imaging datasets, curated by a practicing neuroradiologist. Radiology first, plus pathology, clinical NLP and EHR tooling. Tool repository metadata last refreshed 2026-12-28; dataset list last updated 2026-12-30.
 
 Key facts:
 - Tool entries record license, commercial-use class, last repository push (UTC) and maintenance status.
@@ -310,7 +310,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-28
 - Links: https://github.com/neuropoly/totalspineseg, https://link.springer.com/article/10.1007/s00330-026-13008-2
 - Page: https://hounsfieldlab.com/tools/totalspineseg.html
-- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, Spine-Mets-CT-SEG, MRNet, NYU fastMRI, RSNA 2022 Cervical Spine Fracture Detection, RSNA 2024 Lumbar Spine Degenerative Classification
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, Human femur fracture by mechanical compression: pre-fracture 3D surface scans and post-fracture CT images of eight femurs, Medical Lumbar Spine 3D Axial MRI Dataset for Stenosis Detection, Severity Classification, and Anatomical Segmentation, Spine-Mets-CT-SEG, MRNet, NYU fastMRI
 
 ### CXAS
 - What it is: Chest X-ray anatomy segmentation (Mask2Former models: 187 frontal and 177 lateral classes) plus 132 named landmarks and landmark-based measurements such as cardiothoracic ratio, costophrenic angle, Cobb angle and the Haller index, in mm for DICOM input; cxas_idc writes one multi-segment DICOM SEG and a TID 1500 SR per radiograph; trained on PAXRay++ CT-projected radiographs
@@ -439,7 +439,7 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-28
 - Links: https://github.com/MIC-DKFZ/nnInteractive, https://huggingface.co/MIC-DKFZ/nnInteractive, https://arxiv.org/abs/2503.08373
 - Page: https://hounsfieldlab.com/tools/nninteractive.html
-- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, ISLES'24
+- Related datasets: A Knee CT Imaging Dataset with Manual Bone Segmentations and Three-Dimensional Reconstructions, A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis, CFB-GBM, CPAISD, CQ500, Human femur fracture by mechanical compression: pre-fracture 3D surface scans and post-fracture CT images of eight femurs
 
 ### CTLink
 - What it is: Text-prompted 3D chest CT segmentation: give it a CT and sentences from the report ("Two nodules in the right lower lobe") and it returns one 3D mask per sentence, on the input grid. Fine-tuned from DKFZ's VoxTell v1.1 on ReXGroundingCT and ReXGroundingCTv2. An optional TotalSegmentator mask restricts each finding to the lobes its sentence names, and a seven-model ensemble is included. The authors report a 0.816 hit rate on the ReXGrounding challenge validation set (VoxTell 0.533) and a 0.782 hit rate with the ensemble on the challenge test set. Training scripts are included
@@ -1549,6 +1549,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/healthy-total-body-cts.html
 
+### Human femur fracture by mechanical compression: pre-fracture 3D surface scans and post-fracture CT images of eight femurs
+- What it is: Experimentally induced femur fractures in dried human bone specimens
+- Source: https://zenodo.org/records/25608988
+- Area: msk
+- Modality: CT
+- Normals included: partial
+- Format: DICOM
+- Size: 8 femurs; 7,240 CT images
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Download the files from the Zenodo record. Open access, no registration required.
+- Limitations: Very small ex vivo dataset of dried bone specimens, not in vivo clinical scans. Seven femurs were scanned after fracture; one was not tested and remains intact. The source states that the CT files were de-identified and contain no personal information.
+- Citation: Yes. Cite https://doi.org/10.5281/zenodo.25608988 and the related article https://doi.org/10.1016/j.compbiomed.2023.107249 .
+- Status: VERIFIED
+- Added: 2026-12-30
+- Last checked: 2026-12-30
+- Page: https://hounsfieldlab.com/datasets/human-femur-fracture-by-mechanical-compression-pre-fracture-3d-surface-scans-and-post-fracture-ct-images-of-eight-femurs.html
+
 ### INSPECT
 - What it is: Pulmonary embolism cohort with CT, report sections, and structured EHR
 - Source: https://stanford.redivis.com/datasets/2n96-d71hggrbf
@@ -1681,6 +1700,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Added: 2026-11-04
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/mama-miaai-here-we-go-again.html
+
+### Medical Lumbar Spine 3D Axial MRI Dataset for Stenosis Detection, Severity Classification, and Anatomical Segmentation
+- What it is: Lumbar spinal stenosis, with localization, severity grades, and anatomical segmentations
+- Source: https://data.mendeley.com/datasets/wjxkrkxhb8/2
+- Area: msk
+- Modality: MR
+- Normals included: partial
+- Format: DICOM
+- Size: 500 patients; about 2.9 GB
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Download the archive from the Mendeley Data page. Open access. Version 2 was published 2026-12-30.
+- Limitations: T2-weighted axial lumbar MRI only, from one hospital. Includes PNG annotation images and segmentation masks, which were generated by AI and then manually refined and validated. The source describes all DICOM files as anonymized. Some annotated regions are graded normal; the archive is not described as a separate healthy control cohort.
+- Citation: Yes. Cite Mendeley Data version 2, https://doi.org/10.17632/wjxkrkxhb8.2 , and Kwon et al., Scientific Data (2026), https://doi.org/10.1038/s41597-026-09105-y .
+- Status: VERIFIED
+- Added: 2026-12-30
+- Last checked: 2026-12-30
+- Page: https://hounsfieldlab.com/datasets/medical-lumbar-spine-3d-axial-mri-dataset-for-stenosis-detection-severity-classification-and-anatomical-segmentation.html
 
 ### Medical Segmentation Decathlon
 - What it is: Ten segmentation tasks: brain tumor, hippocampus, lung tumor, liver tumor, pancreas tumor, colon cancer, hepatic vessels, spleen, prostate, and left atrium
@@ -2536,6 +2574,25 @@ Badges: LIC = license (license files reviewed by hand where GitHub could not det
 - Added: 2026-10-18
 - Last checked: 2026-12-14
 - Page: https://hounsfieldlab.com/datasets/upenn-gbm.html
+
+### UTSW-Glioma (University of Texas Southwestern Glioma MRI Dataset)
+- What it is: Glioma, preoperative four-contrast MRI with tumor segmentations and molecular markers
+- Source: https://www.cancerimagingarchive.net/collection/utsw-glioma/
+- Area: neuro
+- Modality: MR
+- Normals included: no
+- Format: NIfTI
+- Size: 625 subjects; 22.9 GB
+- License: CC BY 4.0
+- Commercial use allowed: yes
+- Access: open
+- How to access: Download from the Data Access table on the TCIA collection page. Public download; the image package requires the IBM Aspera Connect plugin.
+- Limitations: Not DICOM. Only patients with glioma. Images were registered to the SRI24 atlas and skull-stripped; only skull-stripped images are provided. Manually refined tumor segmentations are available for 362 of 625 cases. Version 2 (2026-12-29) corrected segmentations affected by interpolation errors.
+- Citation: Yes. Cite TCIA, DOI 10.7937/dfae-1b86: https://doi.org/10.7937/dfae-1b86 . Also Reddy et al., Scientific Data (2026), https://doi.org/10.1038/s41597-026-07274-4 .
+- Status: VERIFIED
+- Added: 2026-12-30
+- Last checked: 2026-12-30
+- Page: https://hounsfieldlab.com/datasets/utsw-glioma-university-of-texas-southwestern-glioma-mri-dataset.html
 
 ### Vestibular-Schwannoma-MC-RC
 - What it is: Sporadic vestibular schwannoma, longitudinal MRI from multiple UK sites
